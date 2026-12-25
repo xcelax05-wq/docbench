@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocBench — Adversarial synthetic invoices, bills &amp; receipts for OCR / VLM evaluation</title>
+<meta name="description" content="DocBench is a free 100-document adversarial synthetic mini-set with an open grader, plus a paid 1,000-document holdout pack. Built to catch where OCR and VLM extraction silently fails on totals, tax, and line items.">
+<meta name="robots" content="index,follow">
+<!-- Cloudflare Pages ready: single self-contained file, no external requests.
+     TODO before launch: replace every [TBD: ...] placeholder (checkout links, email, repo/dataset URLs). -->
+<style>
+:root{
+  --paper:#f6f1e7; --paper2:#efe7d7; --card:#fffdf7; --ink:#171310; --ink2:#2a241d;
+  --body:#453c31; --mute:#7a6f5f; --line:rgba(23,19,16,.14); --line2:rgba(23,19,16,.28);
+  --red:#c93a2c; --red-soft:#fbe9e5; --green:#1d6b45; --green-soft:#e4f0e6;
+  --amber:#9a6410; --amber-soft:#f7ecd2; --dark:#171310; --dark2:#221c16;
+  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --r:14px; --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--body);font-family:var(--sans);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,table{max-width:100%}
+::selection{background:var(--red);color:#fff}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{color:var(--ink);line-height:1.12;letter-spacing:-.015em}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:700;overflow-wrap:break-word}
+.mono{font-family:var(--mono)}
+/* ---------- nav ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(246,241,231,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:28px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:19px;letter-spacing:-.02em}
+.logo-mark{width:30px;height:30px;border:2px solid var(--ink);border-radius:6px;display:grid;place-items:center;font-family:var(--mono);font-size:13px;font-weight:800;background:var(--card);position:relative}
+.logo-mark::after{content:"✓";position:absolute;right:-7px;top:-9px;color:var(--red);font-size:15px;font-weight:900;transform:rotate(8deg)}
+.logo small{font-family:var(--mono);font-weight:400;font-size:11px;color:var(--mute);letter-spacing:.08em}
+.nav nav{display:flex;gap:22px;margin-left:auto}
+.nav nav a{text-decoration:none;font-size:14.5px;font-weight:600;color:var(--body)}
+.nav nav a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;
+  padding:12px 20px;border-radius:10px;border:2px solid var(--ink);transition:transform .12s ease,box-shadow .12s ease}
+.btn-primary{background:var(--ink);color:var(--paper);box-shadow:4px 4px 0 var(--red)}
+.btn-primary:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--red)}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{background:var(--card)}
+.btn-sm{padding:8px 14px;font-size:14px}
+.nav .btn{margin-left:6px}
+.menu-btn{display:none;margin-left:auto;background:none;border:2px solid var(--ink);border-radius:8px;padding:6px 12px;font:inherit;font-weight:700;cursor:pointer;color:var(--ink)}
+/* ---------- hero ---------- */
+.hero{padding:72px 0 64px;border-bottom:1px solid var(--line);
+  background:radial-gradient(900px 420px at 85% -10%,rgba(201,58,44,.09),transparent 60%),
+             radial-gradient(700px 380px at -10% 110%,rgba(29,107,69,.08),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+.hero-grid>*{min-width:0}
+.hero h1{font-family:var(--serif);font-size:clamp(40px,5.4vw,64px);font-weight:700;margin:16px 0 20px}
+.hero h1 .strike{position:relative;white-space:nowrap}
+.hero h1 .strike::after{content:"";position:absolute;left:-2px;right:-2px;top:56%;height:5px;background:var(--red);border-radius:3px;transform:rotate(-1.6deg)}
+.hero h1 em{font-style:italic;color:var(--red)}
+.lede{font-size:19px;line-height:1.55;max-width:34em}
+.lede strong{color:var(--ink)}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 16px}
+.hero-note{font-size:13.5px;color:var(--mute);font-family:var(--mono)}
+.hero-note b{color:var(--amber)}
+/* specimen */
+.specimen{position:relative;min-width:0}
+.doc{background:var(--card);border:1px solid var(--line2);border-radius:6px;padding:26px 28px 40px;
+  box-shadow:0 24px 50px rgba(23,19,16,.16),0 3px 10px rgba(23,19,16,.10);transform:rotate(-1.2deg);
+  font-family:var(--mono);color:var(--ink2);position:relative;overflow:hidden}
+.doc::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 27px,rgba(23,19,16,.028) 27px 28px);pointer-events:none}
+.doc-head{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:12px}
+.doc-head .vendor{font-weight:800;font-size:15px;letter-spacing:.02em}
+.doc-head .meta{font-size:11.5px;color:var(--mute);text-align:right;line-height:1.5}
+.doc table{width:100%;border-collapse:collapse;font-size:13px}
+.doc td,.doc th{padding:5px 0;text-align:left;vertical-align:top}
+.doc td.r,.doc th.r{text-align:right}
+.doc th{font-size:10.5px;letter-spacing:.12em;color:var(--mute);border-bottom:1px dashed var(--line2)}
+.doc .totals{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.doc .grand{font-size:16px;font-weight:800;border-top:2px solid var(--ink);padding-top:8px;margin-top:6px}
+.stamp{position:absolute;right:22px;top:196px;border:3px solid var(--red);color:var(--red);border-radius:6px;
+  padding:3px 10px;font-weight:800;letter-spacing:.14em;font-size:13px;transform:rotate(-9deg);opacity:.82;
+  mix-blend-mode:multiply;text-transform:uppercase}
+.hand{font-family:"Segoe Script","Bradley Hand",cursive;color:#27407c;font-size:16px;transform:rotate(-2deg)}
+.circle{position:relative;display:inline-block;padding:0 4px}
+.circle::after{content:"";position:absolute;inset:-5px -7px;border:2.5px solid var(--red);border-radius:50%;transform:rotate(-3deg);opacity:.85}
+.specimen-tag{position:absolute;left:-10px;top:-14px;background:var(--ink);color:var(--paper);font-family:var(--mono);
+  font-size:11px;letter-spacing:.1em;padding:5px 10px;border-radius:6px;transform:rotate(-2deg);z-index:2}
+.json-panel{background:var(--dark);color:#e8e0cf;border-radius:10px;padding:18px 20px;font-family:var(--mono);
+  font-size:12.8px;line-height:1.65;box-shadow:0 18px 40px rgba(23,19,16,.28);transform:rotate(.6deg);
+  margin:-18px 0 0 34px;position:relative;z-index:2;overflow-x:auto;white-space:pre;max-width:calc(100% - 10px)}
+.json-panel .k{color:#9fc7a8}.json-panel .s{color:#f0c987}.json-panel .n{color:#f2a49b}.json-panel .c{color:#8d8271}
+.json-panel .bad{background:rgba(201,58,44,.28);border-radius:3px;padding:0 3px}
+/* ---------- honesty strip ---------- */
+.strip{background:var(--dark);color:#d8cdb8}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:10px 34px;padding-top:16px;padding-bottom:16px;font-family:var(--mono);font-size:13px}
+.strip b{color:#fff}
+.strip .dot{color:var(--red);font-weight:900}
+/* ---------- sections ---------- */
+section{padding:76px 0}
+section.alt{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:46em;margin-bottom:42px}
+.sec-head h2{font-family:var(--serif);font-size:clamp(30px,3.6vw,42px);margin:12px 0 14px}
+.sec-head p{font-size:17.5px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.card h3{font-size:18.5px;margin-bottom:9px}
+.card p{font-size:15px}
+.card .tag{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);display:block;margin-bottom:12px}
+.card.good{border-top:4px solid var(--green)} .card.bad{border-top:4px solid var(--red)}
+ul.ticks{list-style:none}
+ul.ticks li{padding:7px 0 7px 28px;position:relative;font-size:15.5px;border-bottom:1px dashed var(--line)}
+ul.ticks li:last-child{border-bottom:none}
+ul.ticks li::before{position:absolute;left:2px;font-weight:900}
+ul.yes li::before{content:"✓";color:var(--green)}
+ul.no li::before{content:"✕";color:var(--red)}
+/* edge cases */
+.edge-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.edge{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;position:relative}
+.edge .num{font-family:var(--mono);font-size:11px;color:var(--red);font-weight:800;letter-spacing:.1em}
+.edge h3{font-size:16px;margin:8px 0 7px}
+.edge p{font-size:13.8px;line-height:1.55;color:var(--body)}
+.edge .trap{margin-top:11px;font-family:var(--mono);font-size:11.5px;background:var(--red-soft);color:#8c271b;border-radius:6px;padding:6px 9px;line-height:1.45}
+/* steps / code */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:26px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.step .n{width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--mono);font-weight:800;margin-bottom:14px}
+.step h3{font-size:17px;margin-bottom:8px}.step p{font-size:14.8px}
+.codeblock{background:var(--dark);color:#e8e0cf;border-radius:12px;padding:22px 24px;font-family:var(--mono);font-size:13.5px;line-height:1.75;overflow-x:auto;white-space:pre}
+.codeblock .c{color:#8d8271}.codeblock .p{color:#f2a49b}.codeblock .g{color:#9fc7a8}
+.metrics{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{font-family:var(--mono);font-size:12.5px;background:var(--card);border:1px solid var(--line2);border-radius:999px;padding:6px 13px;color:var(--ink2)}
+.chip b{color:var(--red)}
+/* leaderboard */
+.lb-wrap{overflow-x:auto;border:1px solid var(--line2);border-radius:var(--r);background:var(--card)}
+table.lb{width:100%;border-collapse:collapse;font-size:14.5px;min-width:720px}
+table.lb th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-align:left;
+  padding:14px 16px;border-bottom:2px solid var(--ink);color:var(--mute);background:var(--paper)}
+table.lb td{padding:15px 16px;border-bottom:1px solid var(--line);color:var(--body)}
+table.lb tr:last-child td{border-bottom:none}
+.tbd{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--amber);background:var(--amber-soft);border-radius:5px;padding:2px 8px;white-space:nowrap}
+.lb-note{display:flex;gap:12px;align-items:flex-start;background:var(--amber-soft);border:1px solid rgba(154,100,16,.35);
+  border-radius:12px;padding:16px 18px;margin-top:18px;font-size:14.8px;color:#5f430d}
+.lb-note b{color:#463106}
+/* pricing */
+.price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
+.price{background:var(--card);border:1px solid var(--line2);border-radius:16px;padding:28px 24px;display:flex;flex-direction:column;position:relative}
+.price.featured{border:2.5px solid var(--ink);box-shadow:6px 6px 0 var(--red)}
+.price .flag{position:absolute;top:-13px;left:22px;background:var(--red);color:#fff;font-family:var(--mono);
+  font-size:11px;font-weight:800;letter-spacing:.1em;padding:4px 10px;border-radius:6px;text-transform:uppercase}
+.price h3{font-size:17px}
+.price .amount{font-family:var(--serif);font-size:42px;color:var(--ink);margin:12px 0 2px;line-height:1;white-space:nowrap}
+.price .amount-sm{font-size:34px;padding-top:6px}
+.price .amount small{font-size:15px;font-family:var(--sans);color:var(--mute)}
+.price .for{font-size:13.8px;color:var(--mute);margin-bottom:16px;min-height:3.2em}
+.price ul{list-style:none;flex:1;margin-bottom:22px}
+.price li{font-size:14.3px;padding:6px 0 6px 24px;position:relative;border-bottom:1px dashed var(--line)}
+.price li:last-child{border-bottom:none}
+.price li::before{content:"✓";position:absolute;left:2px;color:var(--green);font-weight:900}
+.price .btn{justify-content:center;width:100%}
+.price .fine{font-size:12px;color:var(--mute);text-align:center;margin-top:10px;font-family:var(--mono)}
+/* faq */
+.faq{max-width:820px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+summary{cursor:pointer;padding:19px 22px;font-weight:700;color:var(--ink);font-size:16.5px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--mono);color:var(--red);font-size:22px;font-weight:800;flex:none}
+details[open] summary::after{content:"–"}
+details .a{padding:0 22px 20px;font-size:15.3px}
+details .a p+p{margin-top:10px}
+/* cta + footer */
+.final{background:var(--dark);color:#d8cdb8;text-align:center;padding:84px 0}
+.final h2{color:#fff;font-family:var(--serif);font-size:clamp(30px,4vw,46px);max-width:18em;margin:14px auto 16px}
+.final p{max-width:38em;margin:0 auto 30px;font-size:17px}
+.final .btn-primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.final .btn-ghost{color:var(--paper);border-color:rgba(246,241,231,.5)}
+.final .hero-note{color:#9a8d76;margin-top:18px}
+footer{padding:38px 0 46px;font-size:13.8px;color:var(--mute)}
+.foot{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}
+footer .mono{font-size:12.5px}
+/* responsive */
+@media(max-width:1020px){
+  .edge-grid{grid-template-columns:repeat(3,1fr)}
+  .price-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:48px}
+  .specimen{max-width:560px}
+}
+@media(max-width:760px){
+  .nav nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--paper);
+    flex-direction:column;padding:18px 24px 22px;border-bottom:1px solid var(--line);gap:16px}
+  .nav nav.open{display:flex}
+  .menu-btn{display:block}
+  .nav .btn{display:none}
+  .grid2,.grid3,.steps{grid-template-columns:1fr}
+  .edge-grid{grid-template-columns:1fr 1fr}
+  section{padding:56px 0}
+  .hero{padding:48px 0 52px}
+  .json-panel{margin-left:10px;font-size:11.8px}
+  .doc{padding:20px 18px}
+  .stamp{top:auto;bottom:74px}
+}
+@media(max-width:760px){
+  table.lb{min-width:0;font-size:12.5px}
+  table.lb th,table.lb td{padding:10px 8px}
+  table.lb th:nth-child(4),table.lb td:nth-child(4),
+  table.lb th:nth-child(9),table.lb td:nth-child(9){display:none}
+}
+@media(max-width:520px){
+  .edge-grid,.price-grid{grid-template-columns:1fr}
+  .hero-ctas .btn{width:100%;justify-content:center}
+  .wrap{padding:0 18px}
+  .price .for{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="logo-mark">D</span>DocBench <small>v0.1 · SYNTHETIC</small></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav id="mainNav">
+      <a href="#edge-cases">Edge cases</a>
+      <a href="#grader">Grader</a>
+      <a href="#leaderboard">Leaderboard</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#pricing">Get the free mini-set</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Adversarial document-extraction benchmark</p>
+      <h1>Your OCR model is <span class="strike">lying</span> <em>guessing</em> on totals.</h1>
+      <p class="lede">Clean demo invoices prove nothing. <strong>DocBench</strong> is a set of adversarial
+      synthetic invoices, bills, and receipts — faded thermal paper, overlapping stamps, handwritten tips,
+      split tables, tax traps — with exact JSON ground truth and a strict open grader, so you can see
+      precisely where your extraction pipeline silently breaks <strong>before your customers do</strong>.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#pricing">Download the free 100-doc mini-set</a>
+        <a class="btn btn-ghost" href="#edge-cases">See the traps ↓</a>
+      </div>
+      <p class="hero-note">FREE MINI-SET + GRADER · NO SIGNUP WALL PLANNED · <b>[TBD: download / repo link]</b></p>
+    </div>
+
+    <div class="specimen" aria-label="Illustrative synthetic specimen document with ground-truth JSON">
+      <span class="specimen-tag">SPECIMEN — SYNTHETIC, NOT A MODEL RESULT</span>
+      <div class="doc">
+        <div class="doc-head">
+          <div>
+            <div class="vendor">NORTHWIND SUPPLY CO.</div>
+            <div style="font-size:11.5px;color:var(--mute)">Invoice INV-2026-0417 · Net 30</div>
+          </div>
+          <div class="meta">Issued 04/12/2026<br>Due 03/01/2027<br>USD</div>
+        </div>
+        <table>
+          <tr><th>Item</th><th class="r">Qty</th><th class="r">Unit</th><th class="r">Amount</th></tr>
+          <tr><td>Thermal paper rolls (case)</td><td class="r">12</td><td class="r">18.40</td><td class="r">220.80</td></tr>
+          <tr><td>Label stock 4×6</td><td class="r">3</td><td class="r">41.25</td><td class="r">123.75</td></tr>
+          <tr><td>Freight — partial shipment</td><td class="r">1</td><td class="r">27.50</td><td class="r">27.50</td></tr>
+        </table>
+        <div class="totals">
+          <table>
+            <tr><td>Subtotal</td><td class="r">372.05</td></tr>
+            <tr><td>Tax 8.25% (on goods only)</td><td class="r">28.43</td></tr>
+            <tr><td>Discount −5% (pre-tax)</td><td class="r">−17.23</td></tr>
+          </table>
+          <table class="grand"><tr><td>TOTAL DUE</td><td class="r"><span class="circle">$383.25</span></td></tr></table>
+          <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:10px">
+            <span class="hand">paid part in cash — R.</span>
+            <span style="font-size:11px;color:var(--mute)">balance ≠ total due ↑</span>
+          </div>
+        </div>
+        <div class="stamp">Received</div>
+      </div>
+      <div class="json-panel" aria-hidden="true"><span class="c">// ground truth (exact, by construction)</span>
+{
+  <span class="k">"total_due"</span>: <span class="n">383.25</span>,
+  <span class="k">"tax_base"</span>: <span class="s">"goods_only"</span>,
+  <span class="k">"discount_timing"</span>: <span class="s">"pre_tax"</span>,
+  <span class="k">"edge_tags"</span>: [<span class="s">"stamp-overlap"</span>, <span class="s">"handwriting"</span>,
+                <span class="s">"tax-trap"</span>, <span class="s">"partial-payment"</span>]
+}</div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= HONESTY STRIP ================= -->
+<div class="strip">
+  <div class="wrap">
+    <span><span class="dot">●</span> <b>100% synthetic</b> — generated 25 Dec 2026</span>
+    <span><span class="dot">●</span> <b>Not</b> a public dataset, not scraped</span>
+    <span><span class="dot">●</span> Holdout pack <b>never published</b></span>
+    <span><span class="dot">●</span> Leaderboard: <b>locally-run models only</b></span>
+  </div>
+</div>
+
+<!-- ================= WHAT / WHO ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What this is</p>
+      <h2>An eval harness you don't have to spend two days building.</h2>
+      <p>Public datasets (SROIE, CORD, FUNSD, DocVQA) are useful — and heavily represented in model
+      pretraining, mostly clean, and light on the arithmetic traps that cost real money in accounts payable.
+      DocBench is the opposite bet: freshly generated, deliberately nasty documents with ground truth that is
+      exact by construction, graded by rules that check the math, not just the text.</p>
+    </div>
+    <div class="grid2">
+      <div class="card good">
+        <span class="tag">Built for</span>
+        <h3>ML &amp; applied-AI engineers shipping extraction</h3>
+        <ul class="ticks yes">
+          <li>Early AP-automation, bookkeeping, and vertical-SaaS teams choosing between VLMs / OCR engines</li>
+          <li>Anyone who needs an <b>uncontaminated holdout</b> — documents no model has seen in training</li>
+          <li>Teams regression-testing a prompt, model swap, or preprocessing change before release</li>
+          <li>Founders who need a defensible accuracy number for a customer or investor conversation</li>
+        </ul>
+      </div>
+      <div class="card bad">
+        <span class="tag">Not built for</span>
+        <h3>Honest non-fits, so you don't waste money</h3>
+        <ul class="ticks no">
+          <li>Training data at scale — this is an evaluation set, sized for measurement, not fine-tuning</li>
+          <li>Real customer documents — every vendor, person, and amount here is invented</li>
+          <li>Academic leaderboard-chasing — no paper, no citations game, just reproducible grading</li>
+          <li>Enterprise procurement theatre — no SOC 2, no SLA, no sales calls; written-only</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDGE CASES ================= -->
+<section class="alt" id="edge-cases">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">The traps</p>
+      <h2>Twelve ways extraction fails quietly.</h2>
+      <p>Every document carries machine-readable <span class="mono">edge_tags</span>, so a failure is never
+      just a score — it's a diagnosis. Slice results by tag and you know exactly what to fix next.</p>
+    </div>
+    <div class="edge-grid">
+      <div class="edge"><span class="num">01</span><h3>Faded thermal receipts</h3><p>Low-contrast, creased, partially bleached print — the classic café / fuel receipt.</p><p class="trap">trap: faint digits read as plausible wrong digits</p></div>
+      <div class="edge"><span class="num">02</span><h3>Skewed phone photos</h3><p>Perspective distortion, shadows, glare, and cropped corners, as users actually upload them.</p><p class="trap">trap: row/column misalignment in tables</p></div>
+      <div class="edge"><span class="num">03</span><h3>Overlapping stamps</h3><p>PAID / RECEIVED / APPROVED stamps and signatures sitting directly on top of totals.</p><p class="trap">trap: total read from the stamp, or dropped</p></div>
+      <div class="edge"><span class="num">04</span><h3>Multi-page split tables</h3><p>Line items continuing across pages, with repeated headers and carried subtotals.</p><p class="trap">trap: duplicated or missing line items</p></div>
+      <div class="edge"><span class="num">05</span><h3>Handwritten tips &amp; notes</h3><p>Pen-written tip, corrected total, “paid part in cash”, initials — real ink, not a font.</p><p class="trap">trap: printed total vs. corrected total</p></div>
+      <div class="edge"><span class="num">06</span><h3>Tax &amp; subtotal traps</h3><p>Tax on goods only, pre- vs post-tax discounts, rounding per line vs. per invoice, mixed rates.</p><p class="trap">trap: math that almost reconciles</p></div>
+      <div class="edge"><span class="num">07</span><h3>Currency &amp; date formats</h3><p>04/12 vs 12/04, 1.234,56 vs 1,234.56, symbols vs ISO codes, ambiguous years.</p><p class="trap">trap: confident, normalised, wrong</p></div>
+      <div class="edge"><span class="num">08</span><h3>Look-alike characters</h3><p>0/O, 1/l/I, 5/S, 8/B in invoice numbers, SKUs, and tax IDs under scan noise.</p><p class="trap">trap: IDs that fail downstream matching</p></div>
+      <div class="edge"><span class="num">09</span><h3>Negative &amp; credit lines</h3><p>Returns, credits, deposits, and partial payments mixed into otherwise normal invoices.</p><p class="trap">trap: sign errors that double the damage</p></div>
+      <div class="edge"><span class="num">10</span><h3>Duplicate-looking rows</h3><p>Same item, same price, different quantities — and near-identical vendor names.</p><p class="trap">trap: deduplication that deletes real rows</p></div>
+      <div class="edge"><span class="num">11</span><h3>Rotated &amp; noisy scans</h3><p>90°/180° rotation, speckle, bleed-through, fax-style binarisation artefacts.</p><p class="trap">trap: preprocessing that destroys thin strokes</p></div>
+      <div class="edge"><span class="num">12</span><h3>Missing &amp; null fields</h3><p>No due date, no tax line, no PO number — absent on purpose, labelled as absent.</p><p class="trap">trap: hallucinated values for empty fields</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GRADER ================= -->
+<section id="grader">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Free mini-set + open grader</p>
+      <h2>Benchmark your pipeline in about ten minutes.</h2>
+      <p>The free tier is the real thing, not a teaser: 100 adversarial documents across invoices, bills,
+      and receipts, full JSON ground truth, and the same grader used for the paid holdout. Run your model,
+      emit JSON in the documented schema, get a field-level report sliced by edge tag.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Download the mini-set</h3><p>100 documents (PDF + rendered page images), ground-truth JSON per document, schema doc, and the grader. <span class="mono">[TBD: repo / dataset link]</span></p></div>
+      <div class="step"><div class="n">2</div><h3>Run your extractor</h3><p>Any OCR engine, VLM, or hosted API. Your code writes one prediction JSON per document — no SDK lock-in, no phoning home.</p></div>
+      <div class="step"><div class="n">3</div><h3>Grade &amp; slice</h3><p>One command produces precision/recall per field, line-item F1, math-check pass rate, and a per-edge-tag failure breakdown.</p></div>
+    </div>
+    <div class="codeblock"><span class="c"># illustrative CLI — final flags ship with the mini-set</span>
+<span class="p">$</span> docbench grade <span class="g">--truth</span> ./mini-set/truth <span class="g">--pred</span> ./my-predictions <span class="g">--slice-by</span> edge_tags
+
+<span class="c"># → report.json + report.md: field P/R · line-item F1 · math checks · failures by tag</span></div>
+    <div class="metrics" aria-label="What the grader measures">
+      <span class="chip"><b>field</b> precision / recall</span>
+      <span class="chip"><b>line-item</b> F1 (matched rows)</span>
+      <span class="chip"><b>math</b> subtotal · tax · total reconciliation</span>
+      <span class="chip"><b>normalisation</b> currency · dates · numbers</span>
+      <span class="chip"><b>nulls</b> hallucination rate on absent fields</span>
+      <span class="chip"><b>slices</b> score per edge tag</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LEADERBOARD ================= -->
+<section class="alt" id="leaderboard">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Leaderboard</p>
+      <h2>Real local runs. Receipts are where OCR breaks.</h2>
+      <p>First leaderboard, run locally by us on <b>2026-12-25</b> against the free
+      <b>mini-100</b> set — nothing copied from vendor marketing, nothing estimated.
+      Both rows are OCR engines feeding the same transparent regex parser
+      (<span class="mono">leaderboard/extract.py</span>), so they measure
+      <b>OCR + parser pipelines</b>, not pure models. Raw OCR output, predictions,
+      grader reports and timings ship with the mini-set so you can re-grade every number.</p>
+    </div>
+    <div class="lb-wrap">
+      <table class="lb">
+        <thead><tr>
+          <th>Model / engine</th><th>Version</th><th>Run date</th><th>Set</th>
+          <th>Overall</th><th>Field F1</th><th>Line-item F1</th><th>Math pass</th><th>Notes</th>
+        </tr></thead>
+        <tbody>
+          <tr><td><b>OCRia-nano</b> (LlamaIndex) + parser</td><td>liteparse 2.26.0 · ocria-nano@1.5.2</td><td>2026-12-25</td><td>mini-100</td><td><b>96.89</b></td><td>0.968</td><td>0.973</td><td>87/96</td><td>~1.0s/doc CPU · receipts 0.968 field F1</td></tr>
+          <tr><td><b>Indra OCR</b> (Datalab) + parser</td><td>indra-ocr 1.3.1 · model v1.2.0</td><td>2026-12-25</td><td>mini-100</td><td><b>94.38</b></td><td>0.938</td><td>0.957</td><td>79/89</td><td>~2.2s/doc CPU · perfect bill line items, weak on faded receipts (0.851)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="lb-note"><span aria-hidden="true">⚠</span>
+      <p><b>How to read the math column:</b> 9 mini-100 documents deliberately print a total that
+      does not reconcile (<span class="mono">tax_discrepancy</span>). Faithful transcription
+      <i>should</i> fail the math check there — all 9 of OCRia's math failures are exactly those
+      documents (100% on math-consistent docs). A pipeline that silently "fixes" totals scores
+      worse, by design. Full methodology, per-tag slices and limitations:
+      <span class="mono">LEADERBOARD.md</span> in the download. Want your model or pipeline
+      included? Send predictions we can re-grade — <span class="mono">xcelax05@gmail.com</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Pricing</p>
+      <h2>Free to evaluate. Paid to trust the number.</h2>
+      <p>The mini-set is public, so models will eventually absorb it — that's fine, it's for development.
+      The paid packs are a <b>private holdout</b>: never published, never posted, so your score stays honest.
+      One-time payment, commercial licence, no subscription.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price">
+        <h3>Mini-set</h3>
+        <p class="amount">$0</p>
+        <p class="for">For trying the grader and seeing the traps on your own pipeline.</p>
+        <ul>
+          <li>100 adversarial documents</li>
+          <li>Invoices, bills &amp; receipts</li>
+          <li>Full JSON ground truth</li>
+          <li>Open grader + schema doc</li>
+          <li>Public set — expect contamination over time</li>
+        </ul>
+        <a class="btn btn-ghost" href="#faq" data-placeholder="free-download-link">Download free</a>
+        <p class="fine">[TBD: repo / dataset link]</p>
+      </div>
+      <div class="price">
+        <h3>Starter holdout</h3>
+        <p class="amount">$79 <small>one-time</small></p>
+        <p class="for">For a first private regression set your model has never seen.</p>
+        <ul>
+          <li>400 private holdout documents</li>
+          <li>Same edge-tag distribution as full pack</li>
+          <li>JSON ground truth + grader</li>
+          <li>Commercial licence (one company)</li>
+          <li>Upgrade credit toward Full</li>
+        </ul>
+        <a class="btn btn-ghost" href="#faq" data-placeholder="dodo-checkout-starter">Buy Starter — $79</a>
+        <p class="fine">[TBD: Dodo checkout link]</p>
+      </div>
+      <div class="price featured">
+        <span class="flag">Full holdout</span>
+        <h3>Full pack</h3>
+        <p class="amount">$149 <small>one-time</small></p>
+        <p class="for">For teams making a model decision they'll have to defend.</p>
+        <ul>
+          <li><b>1,000 private holdout documents</b></li>
+          <li>All 12 edge-case families, tagged</li>
+          <li>Multi-page &amp; handwriting subsets</li>
+          <li>JSON ground truth + grader + report templates</li>
+          <li>Commercial licence (one company)</li>
+          <li>Free corrected re-issue if we ship a labelling bug</li>
+        </ul>
+        <a class="btn btn-primary" href="#faq" data-placeholder="dodo-checkout-full">Buy Full pack — $149</a>
+        <p class="fine">[TBD: Dodo checkout link]</p>
+      </div>
+      <div class="price">
+        <h3>Custom schema pack</h3>
+        <p class="amount amount-sm">$399–499 <small>one-time</small></p>
+        <p class="for">For your exact document type and your exact JSON schema.</p>
+        <ul>
+          <li>500–1,000 documents in your domain</li>
+          <li>Your schema, your fields, your formats</li>
+          <li>e.g. freight BOLs, medical EOBs, EU VAT invoices</li>
+          <li>Written-only intake &amp; delivery</li>
+          <li>Private holdout, commercial licence</li>
+        </ul>
+        <a class="btn btn-ghost" href="#faq" data-placeholder="custom-intake-link">Request custom pack</a>
+        <p class="fine">xcelax05@gmail.com</p>
+      </div>
+    </div>
+    <p style="margin-top:22px;font-size:14.5px;color:var(--mute)">
+      Checkout via Dodo Payments (merchant of record) once links above go live. Prices in USD; taxes handled at checkout where applicable.
+      Refund terms are in the FAQ — read them before buying, they're short and plain.</p>
+  </div>
+</section>
+
+<!-- ================= WHAT'S IN FULL PACK ================= -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Inside the full pack</p>
+      <h2>What $149 actually contains.</h2>
+    </div>
+    <div class="grid3">
+      <div class="card"><span class="tag">Documents</span><h3>1,000 documents, 3 types</h3>
+        <p>~450 invoices, ~300 bills, ~250 receipts — including multi-page documents. Delivered as PDF plus
+        rendered page images, so you can test both your PDF pipeline and your image pipeline.</p></div>
+      <div class="card"><span class="tag">Ground truth</span><h3>Exact JSON per document</h3>
+        <p>Vendor, dates, currency, line items, quantities, unit prices, discounts, tax breakdown, totals,
+        payment state — plus <span class="mono">edge_tags</span> and explicit nulls for absent fields.</p></div>
+      <div class="card"><span class="tag">Grader</span><h3>Strict, math-aware scoring</h3>
+        <p>Field precision/recall, line-item F1, subtotal/tax/total reconciliation checks, currency and date
+        normalisation, hallucination rate on null fields, sliced by edge tag.</p></div>
+      <div class="card"><span class="tag">Licence</span><h3>Commercial, one company</h3>
+        <p>Use it internally to evaluate, regression-test, and report accuracy. Don't redistribute the
+        documents or publish them — that protects your holdout as much as ours. Full terms ship in the zip.</p></div>
+      <div class="card"><span class="tag">Delivery</span><h3>One zip, documented</h3>
+        <p>Organised folders by type, a manifest with per-document tags, schema documentation, grader source,
+        and a README that gets you to a first score without a support ticket.</p></div>
+      <div class="card"><span class="tag">Honesty</span><h3>Synthetic, and labelled so</h3>
+        <p>Generated 25 Dec 2026 from our own generator. No real businesses, people, or transactions.
+        If a labelling bug is ever found, affected buyers get a corrected re-issue free.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">FAQ</p>
+      <h2>Straight answers.</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Are these real documents?</summary>
+        <div class="a"><p>No — and that's stated everywhere on purpose. Every DocBench document is
+        <b>synthetic</b>, generated on 25 Dec 2026 by our own generator. Vendors, people, addresses, and
+        amounts are invented. Nothing is scraped, and no public dataset (SROIE, CORD, FUNSD, DocVQA, etc.)
+        is included or repackaged.</p>
+        <p>Synthetic is the point for a holdout: ground truth is exact by construction, there are no privacy
+        issues, and no model has memorised these documents in pretraining.</p></div>
+      </details>
+      <details>
+        <summary>What about contamination — won't models just learn the set?</summary>
+        <div class="a"><p>The free 100-doc mini-set is public, so assume it will eventually be absorbed into
+        training data. Use it for development and grader integration.</p>
+        <p>The paid Starter and Full packs are a <b>private holdout</b>: never published, never posted as
+        samples, and licensed against redistribution. That's what keeps a paid-pack score meaningful.
+        Custom packs are generated for your schema and likewise stay private.</p></div>
+      </details>
+      <details>
+        <summary>Why pay when free datasets and DIY generation exist?</summary>
+        <div class="a"><p>If clean, public, possibly-memorised documents are enough for your decision, don't pay —
+        use the free mini-set or a public dataset. Pay when you need (a) documents your model provably hasn't
+        seen, (b) adversarial edge cases public sets mostly lack, and (c) a strict grader that checks tax/total
+        math and null-field hallucination, without spending ~2 engineering days building all three yourself.</p></div>
+      </details>
+      <details>
+        <summary>What's the licence?</summary>
+        <div class="a"><p>Free mini-set: free to use for evaluation and development, including commercially;
+        please don't repackage it as your own paid dataset. Paid packs: a commercial licence for one company —
+        internal evaluation, regression testing, and reporting derived scores (including publicly, e.g.
+        “we score X on DocBench Full”) are allowed. Redistributing, reselling, or publishing the documents
+        themselves is not, because that destroys the holdout for everyone, including you.</p>
+        <p>The full licence text ships inside every download; this summary doesn't replace it.</p></div>
+      </details>
+      <details>
+        <summary>Refunds?</summary>
+        <div class="a"><p>Digital goods can't be un-downloaded, so the honest policy is: <b>try the free mini-set
+        first</b> — it's representative of the paid packs' style and difficulty. If the paid pack is materially
+        not as described, corrupted, or contains a labelling error that affects your results, contact us within
+        14 days of purchase and we'll fix it or refund you. Change-of-mind refunds after download aren't offered.</p>
+        <p>Exact terms are shown at checkout and in the licence file. <span class="mono">xcelax05@gmail.com</span></p></div>
+      </details>
+      <details>
+        <summary>How does a custom schema pack work?</summary>
+        <div class="a"><p>Written-only, start to finish — no calls. You send: your JSON schema, document type(s),
+        2–3 redacted or invented examples of the layout, locales/currencies/date formats, and the edge cases you
+        care about. We reply with a fixed quote in the $399–499 range, a sample batch for your approval, then
+        deliver the full pack (500–1,000 documents + ground truth + grader configured to your schema) as a zip.</p>
+        <p>Typical timeline: quote within 2 business days of a complete intake; sample batch within 3–5;
+        full delivery within 7–10 business days of sample approval. <span class="mono">xcelax05@gmail.com</span></p></div>
+      </details>
+      <details>
+        <summary>Who makes DocBench?</summary>
+        <div class="a"><p>An independent maker — <span class="mono">Soumik Bose</span> — who builds
+        document-extraction tooling and got tired of benchmarks that only test the easy 80%. Support is
+        written-only (email), answered by the maker, not a support desk. No fake team page, no invented
+        testimonials: this page will earn those or go without.</p></div>
+      </details>
+      <details>
+        <summary>Which models has it been tested on?</summary>
+        <div class="a"><p>See the leaderboard above: rows appear only after we run a model locally ourselves and
+        can state the version, date, and set. Until then it's honestly empty rather than decorated with
+        borrowed numbers. You can run your own pipeline on the free mini-set today and get your own number —
+        that's the one that matters for your decision anyway.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<div class="final">
+  <div class="wrap">
+    <p class="eyebrow">Start free</p>
+    <h2>Find out where your extractor breaks — on our documents, not your customers'.</h2>
+    <p>Download the 100-document mini-set, run the grader, and look at the failure slices.
+    If the number surprises you, the private holdout is how you keep it honest.</p>
+    <div class="hero-ctas" style="justify-content:center;margin:0">
+      <a class="btn btn-primary" href="#pricing" data-placeholder="free-download-link">Get the free mini-set</a>
+      <a class="btn btn-ghost" href="#pricing">See paid packs</a>
+    </div>
+    <p class="hero-note">[TBD: download link] · xcelax05@gmail.com · written-only support</p>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <b style="color:var(--ink)">DocBench</b> — adversarial synthetic document-extraction benchmark.<br>
+      All documents synthetic, generated 25 Dec 2026. No real businesses, people, or transactions.
+    </div>
+    <div class="mono">
+      Soumik Bose, Monoharpur, Gobra, Dankuni, West Bengal, India · xcelax05@gmail.com<br>
+      [TBD: GitHub] · [TBD: Hugging Face] · Licence ships in each download
+    </div>
+  </div>
+</footer>
+
+<script>
+// Mobile nav toggle (only JS on the page; everything works without it except this toggle).
+(function(){
+  var btn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+  if(!btn||!nav) return;
+  btn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){ nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+  });
+})();
+</script>
+</body>
+</html>
