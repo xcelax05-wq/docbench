@@ -7,7 +7,7 @@
 <meta name="description" content="DocBench is a free 100-document adversarial synthetic mini-set with an open grader, plus a paid 1,000-document holdout pack. Built to catch where OCR and VLM extraction silently fails on totals, tax, and line items.">
 <meta name="robots" content="index,follow">
 <!-- Cloudflare Pages ready: single self-contained file, no external requests.
-     TODO before launch: replace every [TBD: ...] placeholder (checkout links, email, repo/dataset URLs). -->
+     Remaining before sales: wire Dodo checkout links into the two Buy buttons (data-placeholder attrs). -->
 <style>
 :root{
   --paper:#f6f1e7; --paper2:#efe7d7; --card:#fffdf7; --ink:#171310; --ink2:#2a241d;
@@ -248,7 +248,7 @@ footer .mono{font-size:12.5px}
         <a class="btn btn-primary" href="#pricing">Download the free 100-doc mini-set</a>
         <a class="btn btn-ghost" href="#edge-cases">See the traps ↓</a>
       </div>
-      <p class="hero-note">FREE MINI-SET + GRADER · NO SIGNUP WALL PLANNED · <b>[TBD: download / repo link]</b></p>
+      <p class="hero-note">FREE MINI-SET + GRADER · NO SIGNUP · <b><a href="https://github.com/xcelax05-wq/docbench">github.com/xcelax05-wq/docbench</a></b></p>
     </div>
 
     <div class="specimen" aria-label="Illustrative synthetic specimen document with ground-truth JSON">
@@ -344,23 +344,23 @@ footer .mono{font-size:12.5px}
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">The traps</p>
-      <h2>Twelve ways extraction fails quietly.</h2>
+      <h2>Ways extraction fails quietly.</h2>
       <p>Every document carries machine-readable <span class="mono">edge_tags</span>, so a failure is never
       just a score — it's a diagnosis. Slice results by tag and you know exactly what to fix next.</p>
     </div>
     <div class="edge-grid">
       <div class="edge"><span class="num">01</span><h3>Faded thermal receipts</h3><p>Low-contrast, creased, partially bleached print — the classic café / fuel receipt.</p><p class="trap">trap: faint digits read as plausible wrong digits</p></div>
-      <div class="edge"><span class="num">02</span><h3>Skewed phone photos</h3><p>Perspective distortion, shadows, glare, and cropped corners, as users actually upload them.</p><p class="trap">trap: row/column misalignment in tables</p></div>
+      <div class="edge"><span class="num">02</span><h3>Skewed scans</h3><p>Pages rotated a few degrees on a grey background, as users actually upload them.</p><p class="trap">trap: row/column misalignment in tables</p></div>
       <div class="edge"><span class="num">03</span><h3>Overlapping stamps</h3><p>PAID / RECEIVED / APPROVED stamps and signatures sitting directly on top of totals.</p><p class="trap">trap: total read from the stamp, or dropped</p></div>
-      <div class="edge"><span class="num">04</span><h3>Multi-page split tables</h3><p>Line items continuing across pages, with repeated headers and carried subtotals.</p><p class="trap">trap: duplicated or missing line items</p></div>
+      <div class="edge"><span class="num">04</span><h3>Split tables</h3><p>Line items continuing in a second block, with totals separated from the rows they sum.</p><p class="trap">trap: duplicated or missing line items</p></div>
       <div class="edge"><span class="num">05</span><h3>Handwritten tips &amp; notes</h3><p>Pen-written tip, corrected total, “paid part in cash”, initials — real ink, not a font.</p><p class="trap">trap: printed total vs. corrected total</p></div>
-      <div class="edge"><span class="num">06</span><h3>Tax &amp; subtotal traps</h3><p>Tax on goods only, pre- vs post-tax discounts, rounding per line vs. per invoice, mixed rates.</p><p class="trap">trap: math that almost reconciles</p></div>
+      <div class="edge"><span class="num">06</span><h3>Tax &amp; subtotal traps</h3><p>Discounts, rounding adjustments, and printed totals that deliberately do not reconcile.</p><p class="trap">trap: math that almost reconciles</p></div>
       <div class="edge"><span class="num">07</span><h3>Currency &amp; date formats</h3><p>04/12 vs 12/04, 1.234,56 vs 1,234.56, symbols vs ISO codes, ambiguous years.</p><p class="trap">trap: confident, normalised, wrong</p></div>
-      <div class="edge"><span class="num">08</span><h3>Look-alike characters</h3><p>0/O, 1/l/I, 5/S, 8/B in invoice numbers, SKUs, and tax IDs under scan noise.</p><p class="trap">trap: IDs that fail downstream matching</p></div>
+      <div class="edge"><span class="num">08</span><h3>Long document numbers</h3><p>Long invoice numbers and account references where one wrong digit fails matching.</p><p class="trap">trap: IDs that fail downstream matching</p></div>
       <div class="edge"><span class="num">09</span><h3>Negative &amp; credit lines</h3><p>Returns, credits, deposits, and partial payments mixed into otherwise normal invoices.</p><p class="trap">trap: sign errors that double the damage</p></div>
       <div class="edge"><span class="num">10</span><h3>Duplicate-looking rows</h3><p>Same item, same price, different quantities — and near-identical vendor names.</p><p class="trap">trap: deduplication that deletes real rows</p></div>
-      <div class="edge"><span class="num">11</span><h3>Rotated &amp; noisy scans</h3><p>90°/180° rotation, speckle, bleed-through, fax-style binarisation artefacts.</p><p class="trap">trap: preprocessing that destroys thin strokes</p></div>
-      <div class="edge"><span class="num">12</span><h3>Missing &amp; null fields</h3><p>No due date, no tax line, no PO number — absent on purpose, labelled as absent.</p><p class="trap">trap: hallucinated values for empty fields</p></div>
+      <div class="edge"><span class="num">11</span><h3>Noisy, creased scans</h3><p>Speckle, blur, JPEG artefacts, creases, and low contrast over thin strokes.</p><p class="trap">trap: preprocessing that destroys thin strokes</p></div>
+      <div class="edge"><span class="num">12</span><h3>Missing &amp; null fields</h3><p>No due date on receipts, no customer on some receipts — absent on purpose, labelled as absent.</p><p class="trap">trap: hallucinated values for empty fields</p></div>
     </div>
   </div>
 </section>
@@ -376,12 +376,12 @@ footer .mono{font-size:12.5px}
       emit JSON in the documented schema, get a field-level report sliced by edge tag.</p>
     </div>
     <div class="steps">
-      <div class="step"><div class="n">1</div><h3>Download the mini-set</h3><p>100 documents (PDF + rendered page images), ground-truth JSON per document, schema doc, and the grader. <span class="mono">[TBD: repo / dataset link]</span></p></div>
+      <div class="step"><div class="n">1</div><h3>Download the mini-set</h3><p>100 documents (PNG page images), ground-truth JSON per document, schema doc, and the grader. <span class="mono"><a href="https://github.com/xcelax05-wq/docbench">github.com/xcelax05-wq/docbench</a></span></p></div>
       <div class="step"><div class="n">2</div><h3>Run your extractor</h3><p>Any OCR engine, VLM, or hosted API. Your code writes one prediction JSON per document — no SDK lock-in, no phoning home.</p></div>
       <div class="step"><div class="n">3</div><h3>Grade &amp; slice</h3><p>One command produces precision/recall per field, line-item F1, math-check pass rate, and a per-edge-tag failure breakdown.</p></div>
     </div>
-    <div class="codeblock"><span class="c"># illustrative CLI — final flags ship with the mini-set</span>
-<span class="p">$</span> docbench grade <span class="g">--truth</span> ./mini-set/truth <span class="g">--pred</span> ./my-predictions <span class="g">--slice-by</span> edge_tags
+    <div class="codeblock"><span class="c"># grader CLI, exactly as shipped</span>
+<span class="p">$</span> python3 grader.py <span class="g">--pred</span> ./my-predictions <span class="g">--gt</span> data/mini100/ground_truth <span class="g">--out</span> report.json <span class="g">--md</span> report.md
 
 <span class="c"># → report.json + report.md: field P/R · line-item F1 · math checks · failures by tag</span></div>
     <div class="metrics" aria-label="What the grader measures">
@@ -454,8 +454,8 @@ footer .mono{font-size:12.5px}
           <li>Open grader + schema doc</li>
           <li>Public set — expect contamination over time</li>
         </ul>
-        <a class="btn btn-ghost" href="#faq" data-placeholder="free-download-link">Download free</a>
-        <p class="fine">[TBD: repo / dataset link]</p>
+        <a class="btn btn-ghost" href="https://github.com/xcelax05-wq/docbench">Download free</a>
+        <p class="fine">Mini-set + grader on GitHub, no signup</p>
       </div>
       <div class="price">
         <h3>Starter holdout</h3>
@@ -468,8 +468,8 @@ footer .mono{font-size:12.5px}
           <li>Commercial licence (one company)</li>
           <li>Upgrade credit toward Full</li>
         </ul>
-        <a class="btn btn-ghost" href="#faq" data-placeholder="dodo-checkout-starter">Buy Starter — $79</a>
-        <p class="fine">[TBD: Dodo checkout link]</p>
+        <a class="btn btn-ghost" href="https://checkout.dodopayments.com/buy/pdt_0Nuvx8mmZnyTjfWTCHrx0?redirect_url=https%3A%2F%2Fdocbench.pages.dev%2F">Buy Starter — $79</a>
+        <p class="fine">Secure checkout via Dodo Payments · instant ZIP delivery by email · tax may apply by country</p>
       </div>
       <div class="price featured">
         <span class="flag">Full holdout</span>
@@ -478,14 +478,14 @@ footer .mono{font-size:12.5px}
         <p class="for">For teams making a model decision they'll have to defend.</p>
         <ul>
           <li><b>1,000 private holdout documents</b></li>
-          <li>All 12 edge-case families, tagged</li>
-          <li>Multi-page &amp; handwriting subsets</li>
+          <li>All edge-case families from the mini-set, tagged</li>
+          <li>Split-table &amp; handwriting subsets</li>
           <li>JSON ground truth + grader + report templates</li>
           <li>Commercial licence (one company)</li>
           <li>Free corrected re-issue if we ship a labelling bug</li>
         </ul>
-        <a class="btn btn-primary" href="#faq" data-placeholder="dodo-checkout-full">Buy Full pack — $149</a>
-        <p class="fine">[TBD: Dodo checkout link]</p>
+        <a class="btn btn-primary" href="https://checkout.dodopayments.com/buy/pdt_0Nuvx8ofgMLPnBLG3jKUi?redirect_url=https%3A%2F%2Fdocbench.pages.dev%2F">Buy Full pack — $149</a>
+        <p class="fine">Secure checkout via Dodo Payments · instant ZIP delivery by email · tax may apply by country</p>
       </div>
       <div class="price">
         <h3>Custom schema pack</h3>
@@ -517,7 +517,7 @@ footer .mono{font-size:12.5px}
     </div>
     <div class="grid3">
       <div class="card"><span class="tag">Documents</span><h3>1,000 documents, 3 types</h3>
-        <p>~450 invoices, ~300 bills, ~250 receipts — including multi-page documents. Delivered as PDF plus
+        <p>400 invoices, 300 bills, 300 receipts, one page each. Delivered as PDF plus
         rendered page images, so you can test both your PDF pipeline and your image pipeline.</p></div>
       <div class="card"><span class="tag">Ground truth</span><h3>Exact JSON per document</h3>
         <p>Vendor, dates, currency, line items, quantities, unit prices, discounts, tax breakdown, totals,
@@ -532,7 +532,7 @@ footer .mono{font-size:12.5px}
         <p>Organised folders by type, a manifest with per-document tags, schema documentation, grader source,
         and a README that gets you to a first score without a support ticket.</p></div>
       <div class="card"><span class="tag">Honesty</span><h3>Synthetic, and labelled so</h3>
-        <p>Generated 25 Dec 2026 from our own generator. No real businesses, people, or transactions.
+        <p>Generated Dec 2026 from our own generator. No real businesses, people, or transactions.
         If a labelling bug is ever found, affected buyers get a corrected re-issue free.</p></div>
     </div>
   </div>
@@ -549,7 +549,7 @@ footer .mono{font-size:12.5px}
       <details>
         <summary>Are these real documents?</summary>
         <div class="a"><p>No — and that's stated everywhere on purpose. Every DocBench document is
-        <b>synthetic</b>, generated on 25 Dec 2026 by our own generator. Vendors, people, addresses, and
+        <b>synthetic</b>, generated in Dec 2026 by our own generator. Vendors, people, addresses, and
         amounts are invented. Nothing is scraped, and no public dataset (SROIE, CORD, FUNSD, DocVQA, etc.)
         is included or repackaged.</p>
         <p>Synthetic is the point for a holdout: ground truth is exact by construction, there are no privacy
@@ -622,10 +622,10 @@ footer .mono{font-size:12.5px}
     <p>Download the 100-document mini-set, run the grader, and look at the failure slices.
     If the number surprises you, the private holdout is how you keep it honest.</p>
     <div class="hero-ctas" style="justify-content:center;margin:0">
-      <a class="btn btn-primary" href="#pricing" data-placeholder="free-download-link">Get the free mini-set</a>
+      <a class="btn btn-primary" href="https://github.com/xcelax05-wq/docbench">Get the free mini-set</a>
       <a class="btn btn-ghost" href="#pricing">See paid packs</a>
     </div>
-    <p class="hero-note">[TBD: download link] · xcelax05@gmail.com · written-only support</p>
+    <p class="hero-note"><a href="https://github.com/xcelax05-wq/docbench">github.com/xcelax05-wq/docbench</a> · xcelax05@gmail.com · written-only support</p>
   </div>
 </div>
 
@@ -639,7 +639,7 @@ footer .mono{font-size:12.5px}
     </div>
     <div class="mono">
       Soumik Bose, Monoharpur, Gobra, Dankuni, West Bengal 712311, India · xcelax05@gmail.com<br>
-      [TBD: GitHub] · [TBD: Hugging Face] · Licence ships in each download
+      <a href="https://github.com/xcelax05-wq/docbench">GitHub</a> · Hugging Face mirror coming soon · Licence ships in each download
     </div>
   </div>
 </footer>
@@ -656,6 +656,43 @@ footer .mono{font-size:12.5px}
   nav.addEventListener('click',function(e){
     if(e.target.tagName==='A'){ nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
   });
+})();
+</script>
+
+<style>
+.pay-overlay{position:fixed;inset:0;z-index:999;background:rgba(12,10,8,.72);display:flex;align-items:center;justify-content:center;padding:20px}
+.pay-card{background:#fbfaf8;color:#171410;max-width:560px;width:100%;border-radius:20px;padding:36px;text-align:center;box-shadow:0 24px 80px rgba(0,0,0,.35);position:relative;z-index:2}
+.pay-card h2{font-size:32px;margin:12px 0}
+.pay-card p{color:#3f3a33;line-height:1.6}
+.pay-icon{width:72px;height:72px;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:800}
+.pay-ok{background:#e3f2e8;color:#1f6b42}.pay-err{background:#fbeae3;color:#b03c1f}
+.pay-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:1000}
+</style>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), st=q.get('status');
+  if(!st) return;
+  var ok=(st==='succeeded'||st==='success');
+  var ov=document.createElement('div'); ov.className='pay-overlay'; ov.setAttribute('role','dialog');
+  ov.innerHTML='<div class="pay-card"><div class="pay-icon '+(ok?'pay-ok':'pay-err')+'">'+(ok?'✓':'!')+'</div>'+
+    '<h2>'+(ok?'Payment successful':'Payment not completed')+'</h2>'+
+    '<p>'+(ok?'Thank you. Dodo Payments has emailed your receipt and secure download links for every part ZIP. Download all parts, unzip them into the same folder, then read the README and licence first. Links expire, so download soon; you can re-access files from the Dodo customer portal / receipt email.':
+    'No charge was completed for this attempt. You can retry checkout, try another payment method, or contact support and we will help in writing.')+'</p>'+
+    '<p class="mono" style="font-size:13px;color:#6b655c">'+(q.get('payment_id')?'Payment ID: '+q.get('payment_id'):'')+'</p>'+
+    '<div class="pay-actions"><a class="btn btn-primary" href="'+(ok?'https://github.com/xcelax05-wq/docbench':'#pricing')+'">'+(ok?'Get the free mini-set too':'Back to pricing')+'</a>'+
+    '<a class="btn btn-ghost" href="mailto:xcelax05@gmail.com">Email support</a>'+
+    '<button class="btn btn-ghost" id="payClose">Close</button></div></div>';
+  document.body.appendChild(ov);
+  document.getElementById('payClose').onclick=function(){ov.remove();history.replaceState(null,'',location.pathname);};
+  if(ok){
+    var c=document.createElement('canvas');c.id='confetti';document.body.appendChild(c);
+    var x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+    var cols=['#d4482b','#2f8f5b','#e8a33d','#171410','#f5f3ef'],ps=[];
+    for(var i=0;i<180;i++)ps.push({x:Math.random()*c.width,y:-20-Math.random()*c.height*.4,w:6+Math.random()*8,h:8+Math.random()*10,vy:2+Math.random()*4,vx:-2+Math.random()*4,r:Math.random()*Math.PI,vr:-.1+Math.random()*.2,col:cols[i%cols.length]});
+    var t0=performance.now();
+    (function anim(t){x.clearRect(0,0,c.width,c.height);ps.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.col;x.fillRect(-p.w/2,-p.h/2,p.w,p.h);x.restore();});if(t-t0<4200)requestAnimationFrame(anim);else c.remove();})(t0);
+  }
 })();
 </script>
 </body>

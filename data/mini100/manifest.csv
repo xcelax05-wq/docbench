@@ -1,0 +1,101 @@
+doc_id,category,image,ground_truth,vendor,currency,date,total,difficulty,edge_case_tags,math_consistent,width,height
+db-001,bill,images/db-001.png,ground_truth/db-001.json,Metro Water Authority,USD,2026-02-23,897.12,medium,negative_credit_line;skew_rotation;split_table,True,1464,1930
+db-002,invoice,images/db-002.png,ground_truth/db-002.json,Acme Supplies Inc,USD,2026-07-11,14862.97,easy,,True,1240,1754
+db-003,invoice,images/db-003.png,ground_truth/db-003.json,Sharma Traders,USD,2026-05-08,7040.13,medium,negative_credit_line;rounding,True,1240,1754
+db-004,bill,images/db-004.png,ground_truth/db-004.json,Metro Water Authority,INR,2026-05-28,147143.18,hard,handwritten_note;handwritten_signature;multi_currency;split_table,True,1240,1754
+db-005,invoice,images/db-005.png,ground_truth/db-005.json,Müller Bau GmbH,USD,2026-02-13,2995.33,easy,,True,1240,1754
+db-006,receipt,images/db-006.png,ground_truth/db-006.json,Burger Barn,GBP,2026-01-06,184.51,medium,handwritten_tip;multi_currency,True,820,1514
+db-007,invoice,images/db-007.png,ground_truth/db-007.json,Greenacre Landscaping,USD,2026-05-11,4991.94,easy,,True,1240,1754
+db-008,receipt,images/db-008.png,ground_truth/db-008.json,Thames Printing Services,USD,2026-08-02,689.56,hard,faded_thermal;handwritten_signature;handwritten_tip;similar_vendor_names;skew_rotation,True,984,1548
+db-009,receipt,images/db-009.png,ground_truth/db-009.json,Hotel Lindenhof,GBP,2026-04-22,953.03,medium,faded_thermal;handwritten_tip;multi_currency,True,820,1558
+db-010,receipt,images/db-010.png,ground_truth/db-010.json,Bakery Sonnenschein,USD,2026-08-31,182.79,easy,,True,820,1382
+db-011,invoice,images/db-011.png,ground_truth/db-011.json,Brightpath Tutoring,USD,2026-11-19,290751.96,medium,long_numbers;noise_blur_jpeg,True,1240,1754
+db-012,invoice,images/db-012.png,ground_truth/db-012.json,Brightpath Tutoring,USD,2026-09-28,4624.43,easy,,True,1240,1754
+db-013,receipt,images/db-013.png,ground_truth/db-013.json,Bloom Florist,INR,2026-03-29,3625.05,hard,creases;duplicate_line_items;low_contrast;multi_currency;rounding,True,820,1662
+db-014,receipt,images/db-014.png,ground_truth/db-014.json,PharmaPlus Chemist,EUR,2026-12-09,464.32,medium,date_format_trap;multi_currency,True,820,1470
+db-015,receipt,images/db-015.png,ground_truth/db-015.json,City Books & Stationery,EUR,2026-07-03,81.78,hard,faded_thermal;handwritten_tip;multi_currency;negative_credit_line,True,820,1426
+db-016,receipt,images/db-016.png,ground_truth/db-016.json,Burger Barn,USD,2026-10-02,235.09,hard,date_format_trap;discount;noise_blur_jpeg;stamp_overlapping_total;tax_discrepancy,False,820,1618
+db-017,receipt,images/db-017.png,ground_truth/db-017.json,Bakery Sonnenschein,EUR,2026-08-02,459.6,hard,date_format_trap;faded_thermal;handwritten_tip;long_numbers;multi_currency;skew_rotation,True,1024,1654
+db-018,invoice,images/db-018.png,ground_truth/db-018.json,Acme Supplies Inc,EUR,2026-07-07,2836.21,hard,creases;date_format_trap;handwritten_note;multi_currency;similar_vendor_names,True,1240,1754
+db-019,receipt,images/db-019.png,ground_truth/db-019.json,Taxi Metro Cab Co,USD,2026-01-21,151.65,hard,creases;faded_thermal;handwritten_note;handwritten_signature;rounding;skew_rotation,True,1042,1760
+db-020,bill,images/db-020.png,ground_truth/db-020.json,Municipal Waste Services,USD,2026-02-02,1288.16,easy,,True,1240,1754
+db-021,bill,images/db-021.png,ground_truth/db-021.json,Vertex Office Goods Ltd,GBP,2026-05-21,1522.04,hard,handwritten_signature;multi_currency;similar_vendor_names;skew_rotation,True,1390,1880
+db-022,invoice,images/db-022.png,ground_truth/db-022.json,Casa Verde Catering,USD,2026-01-06,8740.67,medium,creases;date_format_trap;handwritten_signature,True,1240,1754
+db-023,invoice,images/db-023.png,ground_truth/db-023.json,Harbor Light Studio Ltd,USD,2026-11-19,13111.49,hard,discount;long_numbers;similar_vendor_names;stamp_overlapping_total,True,1240,1754
+db-024,bill,images/db-024.png,ground_truth/db-024.json,Harbor Internet Co,GBP,2026-05-12,1205.15,medium,multi_currency;noise_blur_jpeg;skew_rotation,True,1474,1936
+db-025,receipt,images/db-025.png,ground_truth/db-025.json,Vertex Office Goods,USD,2026-10-03,112.29,hard,date_format_trap;duplicate_line_items;handwritten_note;similar_vendor_names;skew_rotation,True,990,1636
+db-026,invoice,images/db-026.png,ground_truth/db-026.json,Thames Print Services,USD,2026-10-17,7989.25,medium,discount;similar_vendor_names;stamp_overlapping_total,True,1240,1754
+db-027,bill,images/db-027.png,ground_truth/db-027.json,Metro Mobile Services,USD,2026-05-29,1793.33,easy,,True,1240,1754
+db-028,bill,images/db-028.png,ground_truth/db-028.json,Metro Mobile Services,USD,2026-01-02,356.47,hard,creases;date_format_trap;discount;negative_credit_line,True,1240,1754
+db-029,invoice,images/db-029.png,ground_truth/db-029.json,Vertex Office Goods,EUR,2026-09-23,6048.86,hard,handwritten_signature;low_contrast;multi_currency;stamp_overlapping_total,True,1240,1754
+db-030,invoice,images/db-030.png,ground_truth/db-030.json,Greenacre Landscaping,INR,2026-07-02,614684.92,medium,date_format_trap;multi_currency;noise_blur_jpeg,True,1240,1754
+db-031,bill,images/db-031.png,ground_truth/db-031.json,Metro Mobile Services,USD,2026-01-14,2435.14,easy,discount,True,1240,1754
+db-032,bill,images/db-032.png,ground_truth/db-032.json,Punjab Power Distribution,USD,2026-06-16,2117.04,easy,split_table,True,1240,1754
+db-033,invoice,images/db-033.png,ground_truth/db-033.json,Copperline Design Co,EUR,2026-05-31,15141.67,medium,handwritten_signature;multi_currency,True,1240,1754
+db-034,invoice,images/db-034.png,ground_truth/db-034.json,Copperline Design Co,INR,2026-04-19,1419201.12,hard,creases;discount;handwritten_signature;multi_currency;noise_blur_jpeg,True,1240,1754
+db-035,invoice,images/db-035.png,ground_truth/db-035.json,Harborlight Studio Ltd,USD,2026-08-24,10920.58,medium,handwritten_signature;tax_discrepancy,False,1240,1754
+db-036,receipt,images/db-036.png,ground_truth/db-036.json,AutoCare Garage,USD,2026-04-25,732.54,medium,faded_thermal;handwritten_note,True,820,1514
+db-037,bill,images/db-037.png,ground_truth/db-037.json,Municipal Waste Services,USD,2026-02-18,218.41,easy,,True,1240,1754
+db-038,bill,images/db-038.png,ground_truth/db-038.json,Clearwave Telecom,USD,2026-10-26,1717.64,easy,,True,1240,1754
+db-039,bill,images/db-039.png,ground_truth/db-039.json,Northgate Gas Supply,EUR,2026-08-11,1394.69,medium,long_numbers;low_contrast;multi_currency,True,1240,1754
+db-040,invoice,images/db-040.png,ground_truth/db-040.json,Pixelforge Software Inc,USD,2026-02-23,20652.73,easy,,True,1240,1754
+db-041,receipt,images/db-041.png,ground_truth/db-041.json,Sakura Sushi Bar,USD,2026-08-03,1062.77,hard,creases;duplicate_line_items;handwritten_tip;skew_rotation;split_table,True,998,1770
+db-042,invoice,images/db-042.png,ground_truth/db-042.json,Kaveri Textiles Pvt Ltd,EUR,2026-08-27,13110.15,hard,creases;discount;long_numbers;multi_currency;rounding,True,1240,1754
+db-043,bill,images/db-043.png,ground_truth/db-043.json,Müller Bau GmbH,USD,2026-07-01,538.52,medium,handwritten_note;handwritten_signature;similar_vendor_names,True,1240,1754
+db-044,bill,images/db-044.png,ground_truth/db-044.json,Northgate Gas Supply,INR,2026-08-26,49426.68,medium,discount;multi_currency,True,1240,1754
+db-045,bill,images/db-045.png,ground_truth/db-045.json,Northgate Gas Supply,EUR,2026-04-15,2015.09,medium,multi_currency;split_table,True,1240,1754
+db-046,invoice,images/db-046.png,ground_truth/db-046.json,Vertex Office Goods Ltd,INR,2026-07-08,236930.75,hard,date_format_trap;multi_currency;rounding;similar_vendor_names,True,1240,1754
+db-047,bill,images/db-047.png,ground_truth/db-047.json,Thames Water Utilities,EUR,2026-09-11,2133.34,medium,discount;multi_currency,True,1240,1754
+db-048,bill,images/db-048.png,ground_truth/db-048.json,Metro Mobile Services,EUR,2026-02-28,1872.87,medium,multi_currency;skew_rotation,True,1390,1880
+db-049,bill,images/db-049.png,ground_truth/db-049.json,SunGrid Solar Utilities,GBP,2026-10-03,1912.3,medium,low_contrast;multi_currency,True,1240,1754
+db-050,receipt,images/db-050.png,ground_truth/db-050.json,Bakery Sonnenschein,USD,2026-11-08,368.78,easy,,True,820,1382
+db-051,invoice,images/db-051.png,ground_truth/db-051.json,Acme Supplies Inc,EUR,2026-04-13,9377.13,medium,discount;duplicate_line_items;multi_currency,True,1240,1754
+db-052,bill,images/db-052.png,ground_truth/db-052.json,City Power & Light,INR,2026-03-11,23036.63,hard,date_format_trap;handwritten_note;multi_currency;skew_rotation,True,1430,1908
+db-053,receipt,images/db-053.png,ground_truth/db-053.json,Spice Route Restaurant,USD,2026-02-04,89.97,easy,,True,820,1382
+db-054,invoice,images/db-054.png,ground_truth/db-054.json,Copperline Design Co,INR,2026-02-03,926304.89,medium,date_format_trap;multi_currency,True,1240,1754
+db-055,invoice,images/db-055.png,ground_truth/db-055.json,Stonebridge Legal LLP,USD,2026-11-25,1405636.63,medium,discount;long_numbers,True,1240,1754
+db-056,bill,images/db-056.png,ground_truth/db-056.json,Metro Mobile Services,INR,2026-03-30,80633.0,hard,creases;multi_currency;negative_credit_line;rounding;tax_discrepancy,False,1240,1754
+db-057,receipt,images/db-057.png,ground_truth/db-057.json,Spice Route Restaurant,EUR,2026-06-22,136.74,medium,handwritten_note;multi_currency,True,820,1426
+db-058,bill,images/db-058.png,ground_truth/db-058.json,SunGrid Solar Utilities,GBP,2026-06-06,1905.26,medium,duplicate_line_items;multi_currency;split_table,True,1240,1754
+db-059,invoice,images/db-059.png,ground_truth/db-059.json,Müller Bau GmbH,USD,2026-11-08,7349.57,hard,date_format_trap;handwritten_signature;noise_blur_jpeg;stamp_overlapping_total,True,1240,1754
+db-060,invoice,images/db-060.png,ground_truth/db-060.json,Lumière Conseil SAS,USD,2026-01-06,64919.02,hard,date_format_trap;duplicate_line_items;handwritten_note;long_numbers;noise_blur_jpeg;stamp_overlapping_total,True,1240,1754
+db-061,invoice,images/db-061.png,ground_truth/db-061.json,Blue Peak Consulting LLC,USD,2026-06-18,3621.92,hard,discount;noise_blur_jpeg;similar_vendor_names;skew_rotation;split_table,True,1474,1936
+db-062,receipt,images/db-062.png,ground_truth/db-062.json,The Daily Grind Café,USD,2026-06-23,364849.62,hard,handwritten_signature;handwritten_tip;long_numbers;skew_rotation,True,986,1506
+db-063,bill,images/db-063.png,ground_truth/db-063.json,Orbitel Broadband,USD,2026-10-31,1022.55,easy,,True,1240,1754
+db-064,invoice,images/db-064.png,ground_truth/db-064.json,Müller Bau GmbH,USD,2026-01-17,28975.8,medium,low_contrast;noise_blur_jpeg,True,1240,1754
+db-065,invoice,images/db-065.png,ground_truth/db-065.json,Stonebridge Legal LLP,EUR,2026-11-07,17848.99,medium,multi_currency;noise_blur_jpeg,True,1240,1754
+db-066,bill,images/db-066.png,ground_truth/db-066.json,Metro Mobile Services,USD,2026-09-14,3030.87,medium,discount;negative_credit_line;split_table,True,1240,1754
+db-067,invoice,images/db-067.png,ground_truth/db-067.json,Harborlight Studio Ltd,USD,2026-08-06,60460.4,hard,long_numbers;rounding;skew_rotation;split_table;tax_discrepancy,False,1474,1936
+db-068,receipt,images/db-068.png,ground_truth/db-068.json,PharmaPlus Chemist,GBP,2026-01-11,524.71,medium,handwritten_signature;multi_currency;noise_blur_jpeg,True,820,1514
+db-069,receipt,images/db-069.png,ground_truth/db-069.json,Taxi Metro Cab Co,USD,2026-01-06,241.99,hard,creases;date_format_trap;faded_thermal;split_table,True,820,1604
+db-070,invoice,images/db-070.png,ground_truth/db-070.json,Stonebridge Legal LLP,EUR,2026-04-26,27728.49,medium,multi_currency;stamp_overlapping_total,True,1240,1754
+db-071,invoice,images/db-071.png,ground_truth/db-071.json,Atlas Freight Services,USD,2026-08-09,6524.95,medium,date_format_trap;negative_credit_line;skew_rotation,True,1430,1908
+db-072,bill,images/db-072.png,ground_truth/db-072.json,Orbitel Broadband,INR,2026-08-22,73899.88,medium,multi_currency;negative_credit_line,True,1240,1754
+db-073,invoice,images/db-073.png,ground_truth/db-073.json,Vertex Office Goods,INR,2026-06-05,696477.47,medium,multi_currency;similar_vendor_names;tax_discrepancy,False,1240,1754
+db-074,bill,images/db-074.png,ground_truth/db-074.json,Sharma Trading Co,USD,2026-02-13,1337.79,easy,similar_vendor_names,True,1240,1754
+db-075,receipt,images/db-075.png,ground_truth/db-075.json,City Books & Stationery,INR,2026-05-19,3472.39,hard,low_contrast;multi_currency;noise_blur_jpeg;stamp_overlapping_total,True,820,1558
+db-076,receipt,images/db-076.png,ground_truth/db-076.json,Chai Point Kiosk,USD,2026-10-12,362.34,medium,date_format_trap;faded_thermal;tax_discrepancy,False,820,1514
+db-077,invoice,images/db-077.png,ground_truth/db-077.json,Brightpath Tutoring,USD,2026-08-09,10314.07,medium,date_format_trap;split_table,True,1240,1754
+db-078,receipt,images/db-078.png,ground_truth/db-078.json,Burger Barn,USD,2026-09-25,77.12,medium,duplicate_line_items;faded_thermal;tax_discrepancy,False,820,1470
+db-079,receipt,images/db-079.png,ground_truth/db-079.json,Sakura Sushi Bar,USD,2026-07-08,76.5,easy,date_format_trap,True,820,1470
+db-080,invoice,images/db-080.png,ground_truth/db-080.json,Vertex Office Goods,USD,2026-08-21,4663.85,easy,,True,1240,1754
+db-081,receipt,images/db-081.png,ground_truth/db-081.json,Hotel Lindenhof,EUR,2026-10-18,209.32,medium,low_contrast;multi_currency;skew_rotation,True,962,1580
+db-082,invoice,images/db-082.png,ground_truth/db-082.json,Northwind Traders Ltd,USD,2026-01-07,14535.39,hard,date_format_trap;negative_credit_line;noise_blur_jpeg;similar_vendor_names,True,1240,1754
+db-083,receipt,images/db-083.png,ground_truth/db-083.json,Thames Printing Services,USD,2026-06-09,231.98,medium,handwritten_signature;low_contrast;similar_vendor_names,True,820,1470
+db-084,bill,images/db-084.png,ground_truth/db-084.json,Metro Mobile Services,USD,2026-04-05,1138.82,easy,,True,1240,1754
+db-085,bill,images/db-085.png,ground_truth/db-085.json,Thames Water Utilities,GBP,2026-03-24,1460.48,hard,handwritten_note;multi_currency;split_table;stamp_overlapping_total,True,1240,1754
+db-086,bill,images/db-086.png,ground_truth/db-086.json,Punjab Power Distribution,USD,2026-11-15,926.11,medium,handwritten_note;low_contrast,True,1240,1754
+db-087,invoice,images/db-087.png,ground_truth/db-087.json,Vertex Office Goods,EUR,2026-01-18,6897.25,hard,creases;duplicate_line_items;multi_currency;noise_blur_jpeg,True,1240,1754
+db-088,receipt,images/db-088.png,ground_truth/db-088.json,Burger Barn,USD,2026-06-02,438.77,hard,duplicate_line_items;handwritten_tip;skew_rotation;tax_discrepancy,False,992,1680
+db-089,invoice,images/db-089.png,ground_truth/db-089.json,Sharma Traders,GBP,2026-06-20,9300.64,hard,creases;discount;duplicate_line_items;multi_currency;skew_rotation,True,1474,1936
+db-090,receipt,images/db-090.png,ground_truth/db-090.json,Taxi Metro Cab Co,INR,2026-10-15,9718.79,hard,duplicate_line_items;handwritten_signature;handwritten_tip;multi_currency;split_table;stamp_overlapping_total,True,820,1648
+db-091,bill,images/db-091.png,ground_truth/db-091.json,Clearwave Telecom,INR,2026-06-21,138988.7,hard,discount;multi_currency;rounding;skew_rotation;tax_discrepancy,False,1464,1930
+db-092,invoice,images/db-092.png,ground_truth/db-092.json,Stonebridge Legal LLP,GBP,2026-08-01,5525.83,hard,date_format_trap;discount;multi_currency;noise_blur_jpeg,True,1240,1754
+db-093,receipt,images/db-093.png,ground_truth/db-093.json,Bloom Florist,EUR,2026-02-01,847.5,medium,multi_currency;noise_blur_jpeg;rounding,True,820,1486
+db-094,receipt,images/db-094.png,ground_truth/db-094.json,Müller Bau GmbH,USD,2026-01-29,582.75,hard,handwritten_signature;handwritten_tip;rounding;similar_vendor_names,True,820,1530
+db-095,invoice,images/db-095.png,ground_truth/db-095.json,Sharma Traders,USD,2026-05-28,7517.33,easy,negative_credit_line,True,1240,1754
+db-096,invoice,images/db-096.png,ground_truth/db-096.json,Vertex Office Goods,GBP,2026-07-05,18606.97,medium,multi_currency;stamp_overlapping_total,True,1240,1754
+db-097,invoice,images/db-097.png,ground_truth/db-097.json,Lumière Conseil SAS,USD,2026-09-01,6009.75,medium,date_format_trap;low_contrast,True,1240,1754
+db-098,invoice,images/db-098.png,ground_truth/db-098.json,Stonebridge Legal LLP,USD,2026-03-07,1875.74,easy,,True,1240,1754
+db-099,receipt,images/db-099.png,ground_truth/db-099.json,Bakery Sonnenschein,INR,2026-09-17,1920.82,medium,faded_thermal;multi_currency;negative_credit_line,True,820,1426
+db-100,bill,images/db-100.png,ground_truth/db-100.json,City Power & Light,GBP,2026-09-09,13065.31,hard,date_format_trap;duplicate_line_items;handwritten_note;long_numbers;multi_currency;split_table;stamp_overlapping_total,True,1240,1754

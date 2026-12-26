@@ -1,0 +1,59 @@
+{
+  "doc_id": "db-031",
+  "category": "bill",
+  "vendor": "Metro Mobile Services",
+  "customer": "Omar Haddad",
+  "doc_number": "BILL-2026-2235",
+  "date": "2026-01-14",
+  "due_date": "2026-02-13",
+  "currency": "$",
+  "line_items": [
+    {
+      "description": "Broadband fibre 500 Mbps, monthly",
+      "qty": 7.0,
+      "unit_price": 82.47,
+      "amount": 577.29
+    },
+    {
+      "description": "Line rental, monthly",
+      "qty": 2.0,
+      "unit_price": 34.25,
+      "amount": 68.5
+    },
+    {
+      "description": "Sewerage services charge",
+      "qty": 0.75,
+      "unit_price": 19.44,
+      "amount": 14.58
+    },
+    {
+      "description": "Late payment fee",
+      "qty": 0.5,
+      "unit_price": 16.8,
+      "amount": 8.4
+    }
+  ],
+  "subtotal": "$2,646.53",
+  "discount": 396.98,
+  "tax_total": 185.59,
+  "total": 2678.65,
+  "amount_paid": 1217.57,
+  "balance": 1217.57,
+  "edge_case_tags": [
+    "discount"
+  ],
+  "difficulty": "easy",
+  "math_consistent": true,
+  "tax_rate_percent": 8.25,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD Mon YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

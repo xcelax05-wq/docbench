@@ -1,0 +1,79 @@
+{
+  "doc_id": "db-071",
+  "category": "invoice",
+  "vendor": "Atlas Freight Services",
+  "customer": "Felix Wagner",
+  "doc_number": "INV-2026-2346",
+  "date": "2026-08-09",
+  "due_date": "2026-09-08",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Printer paper A4, box of 5 reams",
+      "qty": 2.0,
+      "unit_price": 28.26,
+      "amount": 56.52
+    },
+    {
+      "description": "Software licence, annual seat",
+      "qty": 0.75,
+      "unit_price": 89.0,
+      "amount": 66.75
+    },
+    {
+      "description": "Network switch 24-port gigabit",
+      "qty": 11.0,
+      "unit_price": 278.94,
+      "amount": 3068.34
+    },
+    {
+      "description": "Replacement laptop batteries",
+      "qty": 3.0,
+      "unit_price": 128.86,
+      "amount": 386.58
+    },
+    {
+      "description": "Cloud hosting — monthly plan",
+      "qty": 6.0,
+      "unit_price": 368.81,
+      "amount": 2212.86
+    },
+    {
+      "description": "Office chairs, ergonomic mesh",
+      "qty": 1.0,
+      "unit_price": 394.69,
+      "amount": 394.69
+    },
+    {
+      "description": "Credit: overcharge reversal",
+      "qty": 1.0,
+      "unit_price": -116.02,
+      "amount": -116.02
+    }
+  ],
+  "subtotal": 6069.72,
+  "discount": null,
+  "tax_total": 455.23,
+  "total": 6524.95,
+  "amount_paid": 1631.24,
+  "balance": 4893.71,
+  "edge_case_tags": [
+    "date_format_trap",
+    "negative_credit_line",
+    "skew_rotation"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 7.5,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD/MM/YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

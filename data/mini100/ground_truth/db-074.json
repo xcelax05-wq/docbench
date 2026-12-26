@@ -1,0 +1,53 @@
+{
+  "doc_id": "db-074",
+  "category": "bill",
+  "vendor": "Sharma Trading Co",
+  "customer": "Maple Street Clinic",
+  "doc_number": "BILL-2026-1427",
+  "date": "2026-02-13",
+  "due_date": "2026-02-28",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Water consumption (m³)",
+      "qty": 262.0,
+      "unit_price": 4.12,
+      "amount": 1079.44
+    },
+    {
+      "description": "Late payment fee",
+      "qty": 9.0,
+      "unit_price": 12.89,
+      "amount": 116.01
+    },
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 2.5,
+      "unit_price": 16.15,
+      "amount": 40.38
+    }
+  ],
+  "subtotal": 1235.83,
+  "discount": null,
+  "tax_total": 101.96,
+  "total": 1337.79,
+  "amount_paid": 1337.79,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "similar_vendor_names"
+  ],
+  "difficulty": "easy",
+  "math_consistent": true,
+  "tax_rate_percent": 8.25,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "YYYY-MM-DD",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

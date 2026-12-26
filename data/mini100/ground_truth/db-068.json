@@ -1,0 +1,73 @@
+{
+  "doc_id": "db-068",
+  "category": "receipt",
+  "vendor": "PharmaPlus Chemist",
+  "customer": null,
+  "doc_number": "RCP-2026-8286",
+  "date": "2026-01-11",
+  "due_date": null,
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Masala chai",
+      "qty": 1.0,
+      "unit_price": 36.91,
+      "amount": 36.91
+    },
+    {
+      "description": "Masala dosa",
+      "qty": 4.0,
+      "unit_price": 3.54,
+      "amount": 14.16
+    },
+    {
+      "description": "Engine oil change",
+      "qty": 4.0,
+      "unit_price": 96.13,
+      "amount": 384.52
+    },
+    {
+      "description": "Croissant, butter",
+      "qty": 0.5,
+      "unit_price": 3.26,
+      "amount": 1.63
+    },
+    {
+      "description": "USB-C cable 1m",
+      "qty": 3.0,
+      "unit_price": 19.02,
+      "amount": 57.06
+    },
+    {
+      "description": "Ballpoint pens, pack of 4",
+      "qty": 1.0,
+      "unit_price": 5.44,
+      "amount": 5.44
+    }
+  ],
+  "subtotal": 499.72,
+  "discount": null,
+  "tax_total": 24.99,
+  "total": 524.71,
+  "amount_paid": 524.71,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "handwritten_signature",
+    "multi_currency",
+    "noise_blur_jpeg"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 5.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD Mon YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

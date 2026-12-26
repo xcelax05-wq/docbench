@@ -1,0 +1,75 @@
+{
+  "doc_id": "db-067",
+  "category": "invoice",
+  "vendor": "Harborlight Studio Ltd",
+  "customer": "Lucas Meyer",
+  "doc_number": "INV-20260806-77268790-0",
+  "date": "2026-08-06",
+  "due_date": "2026-08-21",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Freight shipping, palletised goods",
+      "qty": 9.0,
+      "unit_price": 1049.1,
+      "amount": 9441.9
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 3.0,
+      "unit_price": 8652.78,
+      "amount": 25958.34
+    },
+    {
+      "description": "Tutoring sessions, mathematics",
+      "qty": 8.0,
+      "unit_price": 60.84,
+      "amount": 486.72
+    },
+    {
+      "description": "Network switch 24-port gigabit",
+      "qty": 10.0,
+      "unit_price": 423.9,
+      "amount": 4239.0
+    },
+    {
+      "description": "Replacement laptop batteries",
+      "qty": 8.0,
+      "unit_price": 151.25,
+      "amount": 1210.0
+    },
+    {
+      "description": "Brand identity design package",
+      "qty": 11.0,
+      "unit_price": 1238.5,
+      "amount": 13623.5
+    }
+  ],
+  "subtotal": 54959.46,
+  "discount": null,
+  "tax_total": 5495.95,
+  "total": 60460.4,
+  "amount_paid": 0.0,
+  "balance": 60460.4,
+  "edge_case_tags": [
+    "long_numbers",
+    "rounding",
+    "skew_rotation",
+    "split_table",
+    "tax_discrepancy"
+  ],
+  "difficulty": "hard",
+  "math_consistent": false,
+  "tax_rate_percent": 10.0,
+  "rounding_adjustment": -0.01,
+  "discrepancy_amount": 5.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD Mon YYYY",
+  "notes": "Printed fields are truth. Printed total differs from subtotal - discount + tax by discrepancy_amount.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

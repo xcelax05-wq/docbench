@@ -1,0 +1,69 @@
+{
+  "doc_id": "db-084",
+  "category": "bill",
+  "vendor": "Metro Mobile Services",
+  "customer": "Quantum Leap Tutoring",
+  "doc_number": "BILL-2026-4682",
+  "date": "2026-04-05",
+  "due_date": "2026-04-12",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Sewerage services charge",
+      "qty": 1.5,
+      "unit_price": 14.45,
+      "amount": 21.68
+    },
+    {
+      "description": "Water consumption (m³)",
+      "qty": 375.0,
+      "unit_price": 1.83,
+      "amount": 686.25
+    },
+    {
+      "description": "Standing charge, daily",
+      "qty": 8.0,
+      "unit_price": 0.57,
+      "amount": 4.56
+    },
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 5.0,
+      "unit_price": 56.73,
+      "amount": 283.65
+    },
+    {
+      "description": "Equipment rental — router",
+      "qty": 0.75,
+      "unit_price": 11.84,
+      "amount": 8.88
+    },
+    {
+      "description": "Late payment fee",
+      "qty": 3.0,
+      "unit_price": 10.09,
+      "amount": 30.27
+    }
+  ],
+  "subtotal": 1035.29,
+  "discount": null,
+  "tax_total": 103.53,
+  "total": 1138.82,
+  "amount_paid": 1138.82,
+  "balance": 0.0,
+  "edge_case_tags": [],
+  "difficulty": "easy",
+  "math_consistent": true,
+  "tax_rate_percent": 10.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "Month DD, YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

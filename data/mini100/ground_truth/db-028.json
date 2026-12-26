@@ -1,0 +1,68 @@
+{
+  "doc_id": "db-028",
+  "category": "bill",
+  "vendor": "Metro Mobile Services",
+  "customer": "Northgate Logistics",
+  "doc_number": "BILL-2026-7907",
+  "date": "2026-01-02",
+  "due_date": "2026-02-01",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Line rental, monthly",
+      "qty": 3.0,
+      "unit_price": 28.75,
+      "amount": 86.25
+    },
+    {
+      "description": "Sewerage services charge",
+      "qty": 7.0,
+      "unit_price": 30.74,
+      "amount": 215.18
+    },
+    {
+      "description": "Late payment fee",
+      "qty": 0.5,
+      "unit_price": 17.5,
+      "amount": 8.75
+    },
+    {
+      "description": "Solar export credit adjustment",
+      "qty": 1.0,
+      "unit_price": 43.81,
+      "amount": 43.81
+    },
+    {
+      "description": "Credit: service outage refund",
+      "qty": 1.0,
+      "unit_price": -12.87,
+      "amount": -12.87
+    }
+  ],
+  "subtotal": 341.12,
+  "discount": 17.06,
+  "tax_total": 32.41,
+  "total": 356.47,
+  "amount_paid": 0.0,
+  "balance": 356.47,
+  "edge_case_tags": [
+    "creases",
+    "date_format_trap",
+    "discount",
+    "negative_credit_line"
+  ],
+  "difficulty": "hard",
+  "math_consistent": true,
+  "tax_rate_percent": 10.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "MM/DD/YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "doc_id": "db-019",
+  "category": "receipt",
+  "vendor": "Taxi Metro Cab Co",
+  "customer": null,
+  "doc_number": "RCP-2026-2420",
+  "date": "2026-01-21",
+  "due_date": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Notebook A5 ruled",
+      "qty": 2.0,
+      "unit_price": 8.15,
+      "amount": 16.3
+    },
+    {
+      "description": "Croissant, butter",
+      "qty": 3.0,
+      "unit_price": 4.63,
+      "amount": 13.89
+    },
+    {
+      "description": "Taxi fare, airport run",
+      "qty": 1.5,
+      "unit_price": 52.22,
+      "amount": 78.33
+    },
+    {
+      "description": "USB-C cable 1m",
+      "qty": 3.0,
+      "unit_price": 8.24,
+      "amount": 24.72
+    },
+    {
+      "description": "Sourdough loaf",
+      "qty": 1.0,
+      "unit_price": 8.66,
+      "amount": 8.66
+    },
+    {
+      "description": "Paneer tikka starter",
+      "qty": 0.5,
+      "unit_price": 5.36,
+      "amount": 2.68
+    },
+    {
+      "description": "Mineral water 500ml",
+      "qty": 4.0,
+      "unit_price": 1.77,
+      "amount": 7.08
+    }
+  ],
+  "subtotal": 151.66,
+  "discount": null,
+  "tax_total": 0.0,
+  "total": 151.65,
+  "amount_paid": 151.65,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "creases",
+    "faded_thermal",
+    "handwritten_note",
+    "handwritten_signature",
+    "rounding",
+    "skew_rotation"
+  ],
+  "difficulty": "hard",
+  "math_consistent": true,
+  "tax_rate_percent": 0.0,
+  "rounding_adjustment": -0.01,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD Mon YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "doc_id": "db-022",
+  "category": "invoice",
+  "vendor": "Casa Verde Catering",
+  "customer": "Nina Petrova",
+  "doc_number": "INV-2026-3107",
+  "date": "2026-01-06",
+  "due_date": "2026-02-05",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Printer paper A4, box of 5 reams",
+      "qty": 3.5,
+      "unit_price": 28.7,
+      "amount": 100.45
+    },
+    {
+      "description": "Translation, technical documents",
+      "qty": 7.0,
+      "unit_price": 333.93,
+      "amount": 2337.51
+    },
+    {
+      "description": "Cloud hosting — monthly plan",
+      "qty": 10.0,
+      "unit_price": 388.37,
+      "amount": 3883.7
+    },
+    {
+      "description": "Replacement laptop batteries",
+      "qty": 8.0,
+      "unit_price": 133.82,
+      "amount": 1070.56
+    },
+    {
+      "description": "Web design and development (hourly)",
+      "qty": 0.75,
+      "unit_price": 142.25,
+      "amount": 106.69
+    },
+    {
+      "description": "Network switch 24-port gigabit",
+      "qty": 3.0,
+      "unit_price": 210.65,
+      "amount": 631.95
+    }
+  ],
+  "subtotal": 8130.86,
+  "discount": null,
+  "tax_total": 609.81,
+  "total": 8740.67,
+  "amount_paid": 8740.67,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "creases",
+    "date_format_trap",
+    "handwritten_signature"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 7.5,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "MM/DD/YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "doc_id": "db-034",
+  "category": "invoice",
+  "vendor": "Copperline Design Co",
+  "customer": "Lucas Meyer",
+  "doc_number": "INV-2026-8440",
+  "date": "2026-04-19",
+  "due_date": "2026-06-03",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Brand identity design package",
+      "qty": 8.0,
+      "unit_price": 98823.4,
+      "amount": 790587.2
+    },
+    {
+      "description": "Cotton fabric rolls, 50m",
+      "qty": 7.0,
+      "unit_price": 13199.55,
+      "amount": 92396.85
+    },
+    {
+      "description": "Web design and development (hourly)",
+      "qty": 6.0,
+      "unit_price": 4085.5,
+      "amount": 24513.0
+    },
+    {
+      "description": "Catering for 40 guests, buffet",
+      "qty": 3.5,
+      "unit_price": 86860.48,
+      "amount": 304011.68
+    },
+    {
+      "description": "Landscaping maintenance, monthly",
+      "qty": 2.0,
+      "unit_price": 38898.75,
+      "amount": 77797.5
+    },
+    {
+      "description": "Printer paper A4, box of 5 reams",
+      "qty": 3.0,
+      "unit_price": 2575.03,
+      "amount": 7725.09
+    },
+    {
+      "description": "Office chairs, ergonomic mesh",
+      "qty": 5.0,
+      "unit_price": 22181.26,
+      "amount": 110906.3
+    }
+  ],
+  "subtotal": 1407937.62,
+  "discount": 140793.76,
+  "tax_total": 152057.26,
+  "total": 1419201.12,
+  "amount_paid": 0.0,
+  "balance": 1419201.12,
+  "edge_case_tags": [
+    "creases",
+    "discount",
+    "handwritten_signature",
+    "multi_currency",
+    "noise_blur_jpeg"
+  ],
+  "difficulty": "hard",
+  "math_consistent": true,
+  "tax_rate_percent": 12.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "YYYY-MM-DD",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

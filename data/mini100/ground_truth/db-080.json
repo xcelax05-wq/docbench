@@ -1,0 +1,57 @@
+{
+  "doc_id": "db-080",
+  "category": "invoice",
+  "vendor": "Vertex Office Goods",
+  "customer": "Omar Haddad",
+  "doc_number": "INV-2026-4598",
+  "date": "2026-08-21",
+  "due_date": "2026-10-05",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Cloud hosting — monthly plan",
+      "qty": 3.5,
+      "unit_price": 127.26,
+      "amount": 445.41
+    },
+    {
+      "description": "Software licence, annual seat",
+      "qty": 7.0,
+      "unit_price": 412.7,
+      "amount": 2888.9
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 2.5,
+      "unit_price": 371.62,
+      "amount": 929.05
+    },
+    {
+      "description": "Printer paper A4, box of 5 reams",
+      "qty": 5.0,
+      "unit_price": 35.68,
+      "amount": 178.4
+    }
+  ],
+  "subtotal": 4441.76,
+  "discount": null,
+  "tax_total": 222.09,
+  "total": 4663.85,
+  "amount_paid": 0.0,
+  "balance": 4663.85,
+  "edge_case_tags": [],
+  "difficulty": "easy",
+  "math_consistent": true,
+  "tax_rate_percent": 5.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD Mon YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

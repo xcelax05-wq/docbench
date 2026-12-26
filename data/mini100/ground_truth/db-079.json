@@ -1,0 +1,65 @@
+{
+  "doc_id": "db-079",
+  "category": "receipt",
+  "vendor": "Sakura Sushi Bar",
+  "customer": null,
+  "doc_number": "RCP-2026-2301",
+  "date": "2026-07-08",
+  "due_date": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Ballpoint pens, pack of 4",
+      "qty": 3.0,
+      "unit_price": 6.23,
+      "amount": 18.69
+    },
+    {
+      "description": "Croissant, butter",
+      "qty": 4.0,
+      "unit_price": 3.3,
+      "amount": 13.2
+    },
+    {
+      "description": "Paracetamol 500mg x24",
+      "qty": 1.0,
+      "unit_price": 4.11,
+      "amount": 4.11
+    },
+    {
+      "description": "Sourdough loaf",
+      "qty": 3.5,
+      "unit_price": 6.26,
+      "amount": 21.91
+    },
+    {
+      "description": "Masala dosa",
+      "qty": 2.5,
+      "unit_price": 5.3,
+      "amount": 13.25
+    }
+  ],
+  "subtotal": 71.16,
+  "discount": null,
+  "tax_total": 5.34,
+  "total": 76.5,
+  "amount_paid": 76.5,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "date_format_trap"
+  ],
+  "difficulty": "easy",
+  "math_consistent": true,
+  "tax_rate_percent": 7.5,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "MM/DD/YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

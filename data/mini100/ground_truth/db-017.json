@@ -1,0 +1,76 @@
+{
+  "doc_id": "db-017",
+  "category": "receipt",
+  "vendor": "Bakery Sonnenschein",
+  "customer": null,
+  "doc_number": "RCP-20260808-76201396-1",
+  "date": "2026-08-02",
+  "due_date": null,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Flat white coffee",
+      "qty": 2.0,
+      "unit_price": 156.42,
+      "amount": 312.84
+    },
+    {
+      "description": "Chicken burger meal",
+      "qty": 3.0,
+      "unit_price": 11.37,
+      "amount": 34.11
+    },
+    {
+      "description": "Sushi platter, 12 pieces",
+      "qty": 1.0,
+      "unit_price": 12.08,
+      "amount": 12.08
+    },
+    {
+      "description": "Sourdough loaf",
+      "qty": 2.5,
+      "unit_price": 8.11,
+      "amount": 20.28
+    },
+    {
+      "description": "Paracetamol 500mg x24",
+      "qty": 0.5,
+      "unit_price": 7.51,
+      "amount": 3.76
+    },
+    {
+      "description": "Masala chai",
+      "qty": 0.5,
+      "unit_price": 69.5,
+      "amount": 34.75
+    }
+  ],
+  "subtotal": 417.82,
+  "discount": null,
+  "tax_total": 41.78,
+  "total": 459.6,
+  "amount_paid": 528.54,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "date_format_trap",
+    "faded_thermal",
+    "handwritten_tip",
+    "long_numbers",
+    "multi_currency",
+    "skew_rotation"
+  ],
+  "difficulty": "hard",
+  "math_consistent": true,
+  "tax_rate_percent": 10.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": 68.94,
+  "printed_date_format": "MM/DD/YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

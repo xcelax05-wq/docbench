@@ -1,0 +1,79 @@
+{
+  "doc_id": "db-009",
+  "category": "receipt",
+  "vendor": "Hotel Lindenhof",
+  "customer": "Jordan Ellis",
+  "doc_number": "RCP-2026-1886",
+  "date": "2026-04-22",
+  "due_date": null,
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "USB-C cable 1m",
+      "qty": 3.0,
+      "unit_price": 8.09,
+      "amount": 24.27
+    },
+    {
+      "description": "Brake pad replacement",
+      "qty": 1.0,
+      "unit_price": 80.98,
+      "amount": 80.98
+    },
+    {
+      "description": "Chicken burger meal",
+      "qty": 3.0,
+      "unit_price": 11.87,
+      "amount": 35.61
+    },
+    {
+      "description": "Room night, double",
+      "qty": 3.0,
+      "unit_price": 145.73,
+      "amount": 437.19
+    },
+    {
+      "description": "Bouquet, seasonal flowers",
+      "qty": 2.0,
+      "unit_price": 35.5,
+      "amount": 71.0
+    },
+    {
+      "description": "Sushi platter, 12 pieces",
+      "qty": 4.0,
+      "unit_price": 15.4,
+      "amount": 61.6
+    },
+    {
+      "description": "Masala chai",
+      "qty": 2.0,
+      "unit_price": 41.77,
+      "amount": 83.54
+    }
+  ],
+  "subtotal": 794.19,
+  "discount": null,
+  "tax_total": 158.84,
+  "total": 953.03,
+  "amount_paid": 1095.98,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "faded_thermal",
+    "handwritten_tip",
+    "multi_currency"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 20.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": 142.95,
+  "printed_date_format": "Month DD, YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

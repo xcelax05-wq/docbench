@@ -1,0 +1,72 @@
+{
+  "doc_id": "db-003",
+  "category": "invoice",
+  "vendor": "Sharma Traders",
+  "customer": "Sarah Lindqvist",
+  "doc_number": "INV-2026-6870",
+  "date": "2026-05-08",
+  "due_date": "2026-06-07",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Consulting services — strategy workshop",
+      "qty": 0.75,
+      "unit_price": 546.34,
+      "amount": 409.76
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 2.5,
+      "unit_price": 1325.51,
+      "amount": 3313.78
+    },
+    {
+      "description": "Network switch 24-port gigabit",
+      "qty": 0.5,
+      "unit_price": 290.85,
+      "amount": 145.43
+    },
+    {
+      "description": "Freight shipping, palletised goods",
+      "qty": 8.0,
+      "unit_price": 315.31,
+      "amount": 2522.48
+    },
+    {
+      "description": "Printer paper A4, box of 5 reams",
+      "qty": 4.0,
+      "unit_price": 31.09,
+      "amount": 124.36
+    },
+    {
+      "description": "Credit: loyalty rebate applied",
+      "qty": 1.0,
+      "unit_price": -115.67,
+      "amount": -115.67
+    }
+  ],
+  "subtotal": 6400.14,
+  "discount": null,
+  "tax_total": 640.01,
+  "total": 7040.13,
+  "amount_paid": 0.0,
+  "balance": 7040.13,
+  "edge_case_tags": [
+    "negative_credit_line",
+    "rounding"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 10.0,
+  "rounding_adjustment": -0.02,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "YYYY-MM-DD",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

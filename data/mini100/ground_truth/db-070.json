@@ -1,0 +1,54 @@
+{
+  "doc_id": "db-070",
+  "category": "invoice",
+  "vendor": "Stonebridge Legal LLP",
+  "customer": "Lucas Meyer",
+  "doc_number": "INV-2026-4239",
+  "date": "2026-04-26",
+  "due_date": "2026-05-11",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Translation, technical documents",
+      "qty": 7.0,
+      "unit_price": 619.7,
+      "amount": 4337.9
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 12.0,
+      "unit_price": 942.47,
+      "amount": 11309.64
+    },
+    {
+      "description": "Catering for 40 guests, buffet",
+      "qty": 7.0,
+      "unit_price": 1365.74,
+      "amount": 9560.18
+    }
+  ],
+  "subtotal": 25207.72,
+  "discount": null,
+  "tax_total": 2520.77,
+  "total": 27728.49,
+  "amount_paid": 27728.49,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "multi_currency",
+    "stamp_overlapping_total"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 10.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "Month DD, YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "doc_id": "db-040",
+  "category": "invoice",
+  "vendor": "Pixelforge Software Inc",
+  "customer": "Cascade Fitness Clubs",
+  "doc_number": "INV-2026-5384",
+  "date": "2026-02-23",
+  "due_date": "2026-03-09",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Software licence, annual seat",
+      "qty": 3.5,
+      "unit_price": 421.74,
+      "amount": 1476.09
+    },
+    {
+      "description": "Brand identity design package",
+      "qty": 6.0,
+      "unit_price": 1404.92,
+      "amount": 8429.52
+    },
+    {
+      "description": "Cotton fabric rolls, 50m",
+      "qty": 11.0,
+      "unit_price": 160.28,
+      "amount": 1763.08
+    },
+    {
+      "description": "Cloud hosting — monthly plan",
+      "qty": 10.0,
+      "unit_price": 326.51,
+      "amount": 3265.1
+    },
+    {
+      "description": "Network switch 24-port gigabit",
+      "qty": 11.0,
+      "unit_price": 349.22,
+      "amount": 3841.42
+    }
+  ],
+  "subtotal": 18775.21,
+  "discount": null,
+  "tax_total": 1877.52,
+  "total": 20652.73,
+  "amount_paid": 0.0,
+  "balance": 20652.73,
+  "edge_case_tags": [],
+  "difficulty": "easy",
+  "math_consistent": true,
+  "tax_rate_percent": 10.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "Month DD, YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

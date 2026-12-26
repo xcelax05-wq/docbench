@@ -1,0 +1,51 @@
+{
+  "doc_id": "db-012",
+  "category": "invoice",
+  "vendor": "Brightpath Tutoring",
+  "customer": "Lucas Meyer",
+  "doc_number": "INV-2026-5580",
+  "date": "2026-09-28",
+  "due_date": "2026-11-12",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Replacement laptop batteries",
+      "qty": 3.0,
+      "unit_price": 80.6,
+      "amount": 241.8
+    },
+    {
+      "description": "Network switch 24-port gigabit",
+      "qty": 0.5,
+      "unit_price": 377.09,
+      "amount": 188.55
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 2.5,
+      "unit_price": 1677.63,
+      "amount": 4194.08
+    }
+  ],
+  "subtotal": 4624.43,
+  "discount": null,
+  "tax_total": 0.0,
+  "total": 4624.43,
+  "amount_paid": 4624.43,
+  "balance": 0.0,
+  "edge_case_tags": [],
+  "difficulty": "easy",
+  "math_consistent": true,
+  "tax_rate_percent": 0.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "Month DD, YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

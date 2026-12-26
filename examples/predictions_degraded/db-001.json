@@ -1,0 +1,72 @@
+{
+  "doc_id": "db-001",
+  "category": "bill",
+  "vendor": "Metro Water Authority",
+  "doc_number": "BILL-2026-4235",
+  "date": "2026-02-23",
+  "due_date": "2026-03-02",
+  "currency": "$",
+  "line_items": [
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 2.0,
+      "unit_price": 43.61,
+      "amount": 87.22
+    },
+    {
+      "description": "Equipment rental — router",
+      "qty": 2.0,
+      "unit_price": 14.85,
+      "amount": 29.7
+    },
+    {
+      "description": "Solar export credit adjustment",
+      "qty": 6.0,
+      "unit_price": 44.11,
+      "amount": 264.66
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 533.0,
+      "unit_price": 0.24,
+      "amount": 127.92
+    },
+    {
+      "description": "Sewerage services charge",
+      "qty": 9.0,
+      "unit_price": 31.88,
+      "amount": 286.92
+    },
+    {
+      "description": "Line rental, monthly",
+      "qty": 4.0,
+      "unit_price": 23.64,
+      "amount": 94.56
+    }
+  ],
+  "subtotal": "$828.75",
+  "discount": null,
+  "tax_total": 68.37,
+  "total": 897.12,
+  "amount_paid": 0.0,
+  "balance": 897.12,
+  "edge_case_tags": [
+    "negative_credit_line",
+    "skew_rotation",
+    "split_table"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 8.25,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "YYYY-MM-DD",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

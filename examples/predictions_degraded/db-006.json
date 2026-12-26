@@ -1,0 +1,72 @@
+{
+  "doc_id": "db-006",
+  "category": "receipt",
+  "vendor": "Burger Barn",
+  "customer": null,
+  "doc_number": "RCP-2026-6667",
+  "date": "2026-01-06",
+  "due_date": null,
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Notebook A5 ruled",
+      "qty": 2.0,
+      "unit_price": 5.34,
+      "amount": 10.68
+    },
+    {
+      "description": "Chicken burger meal",
+      "qty": 2.5,
+      "unit_price": 10.46,
+      "amount": 26.15
+    },
+    {
+      "description": "Paracetamol 500mg x24",
+      "qty": 2.0,
+      "unit_price": 7.79,
+      "amount": 15.58
+    },
+    {
+      "description": "Sushi platter, 12 pieces",
+      "qty": 3.0,
+      "unit_price": 27.33,
+      "amount": 81.99
+    },
+    {
+      "description": "USB-C cable 1m",
+      "qty": 2.0,
+      "unit_price": 14.21,
+      "amount": 28.42
+    },
+    {
+      "description": "Paneer tikka starter",
+      "qty": 3.0,
+      "unit_price": 4.3,
+      "amount": 12.9
+    }
+  ],
+  "subtotal": 175.72,
+  "discount": null,
+  "tax_total": 8.79,
+  "total": 184.51,
+  "amount_paid": 212.19,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "handwritten_tip",
+    "multi_currency"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 5.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": 27.68,
+  "printed_date_format": "YYYY-MM-DD",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

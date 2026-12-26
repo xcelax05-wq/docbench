@@ -1,0 +1,61 @@
+{
+  "doc_id": "db-030",
+  "category": "invoice",
+  "vendor": "Greenacre Landscaping",
+  "customer": "David Chen",
+  "doc_number": "INV-2026-6110",
+  "date": "2026-07-02",
+  "due_date": "2026-08-01",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Software licence, annual seat",
+      "qty": 3.0,
+      "unit_price": 32274.01,
+      "amount": 96822.03
+    },
+    {
+      "description": "Cotton fabric rolls, 50m",
+      "qty": 11.0,
+      "unit_price": 15062.76,
+      "amount": 165690.36
+    },
+    {
+      "description": "Landscaping maintenance, monthly",
+      "qty": 10.0,
+      "unit_price": 20167.04,
+      "amount": 201670.4
+    },
+    {
+      "description": "Cloud hosting — monthly plan",
+      "qty": 9.0,
+      "unit_price": 1782.2,
+      "amount": 16039.8
+    }
+  ],
+  "subtotal": 480222.59,
+  "discount": null,
+  "tax_total": 134462.33,
+  "total": 614684.92,
+  "amount_paid": 0.0,
+  "balance": 614684.92,
+  "edge_case_tags": [
+    "date_format_trap",
+    "multi_currency",
+    "noise_blur_jpeg"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 28.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD/MM/YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

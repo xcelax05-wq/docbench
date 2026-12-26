@@ -1,0 +1,67 @@
+{
+  "doc_id": "db-081",
+  "category": "receipt",
+  "vendor": "Hotel Lindenhof",
+  "customer": null,
+  "doc_number": "RCP-2026-2531",
+  "date": "2026-10-18",
+  "due_date": null,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Flat white coffee",
+      "qty": 3.0,
+      "unit_price": 6.34,
+      "amount": 19.02
+    },
+    {
+      "description": "Notebook A5 ruled",
+      "qty": 0.5,
+      "unit_price": 8.01,
+      "amount": 4.01
+    },
+    {
+      "description": "Filter coffee",
+      "qty": 4.0,
+      "unit_price": 31.76,
+      "amount": 127.04
+    },
+    {
+      "description": "Paracetamol 500mg x24",
+      "qty": 4.0,
+      "unit_price": 3.49,
+      "amount": 13.96
+    },
+    {
+      "description": "Croissant, butter",
+      "qty": 2.0,
+      "unit_price": 4.48,
+      "amount": 8.96
+    }
+  ],
+  "subtotal": 172.99,
+  "discount": null,
+  "tax_total": 36.33,
+  "total": 209.32,
+  "amount_paid": 209.32,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "low_contrast",
+    "multi_currency",
+    "skew_rotation"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 21.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "YYYY-MM-DD",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

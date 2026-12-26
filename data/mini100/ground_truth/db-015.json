@@ -1,0 +1,62 @@
+{
+  "doc_id": "db-015",
+  "category": "receipt",
+  "vendor": "City Books & Stationery",
+  "customer": "Jordan Ellis",
+  "doc_number": "RCP-2026-6016",
+  "date": "2026-07-03",
+  "due_date": null,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Croissant, butter",
+      "qty": 2.0,
+      "unit_price": 5.04,
+      "amount": 10.08
+    },
+    {
+      "description": "Masala chai",
+      "qty": 1.0,
+      "unit_price": 52.63,
+      "amount": 52.63
+    },
+    {
+      "description": "Masala dosa",
+      "qty": 2.0,
+      "unit_price": 3.16,
+      "amount": 6.32
+    },
+    {
+      "description": "Credit: overcharge reversal",
+      "qty": 1.0,
+      "unit_price": -1.44,
+      "amount": -1.44
+    }
+  ],
+  "subtotal": 67.59,
+  "discount": null,
+  "tax_total": 14.19,
+  "total": 81.78,
+  "amount_paid": 98.14,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "faded_thermal",
+    "handwritten_tip",
+    "multi_currency",
+    "negative_credit_line"
+  ],
+  "difficulty": "hard",
+  "math_consistent": true,
+  "tax_rate_percent": 21.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": 16.36,
+  "printed_date_format": "YYYY-MM-DD",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

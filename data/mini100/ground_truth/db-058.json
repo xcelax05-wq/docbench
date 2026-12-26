@@ -1,0 +1,79 @@
+{
+  "doc_id": "db-058",
+  "category": "bill",
+  "vendor": "SunGrid Solar Utilities",
+  "customer": "Elena Fischer",
+  "doc_number": "BILL-2026-9575",
+  "date": "2026-06-06",
+  "due_date": "2026-06-13",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Gas usage (therms)",
+      "qty": 512.0,
+      "unit_price": 1.93,
+      "amount": 988.16
+    },
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 2.5,
+      "unit_price": 40.68,
+      "amount": 101.7
+    },
+    {
+      "description": "Waste collection, weekly",
+      "qty": 8.0,
+      "unit_price": 12.91,
+      "amount": 103.28
+    },
+    {
+      "description": "Waste collection, weekly",
+      "qty": 8.0,
+      "unit_price": 12.91,
+      "amount": 103.28
+    },
+    {
+      "description": "Broadband fibre 500 Mbps, monthly",
+      "qty": 5.0,
+      "unit_price": 71.65,
+      "amount": 358.25
+    },
+    {
+      "description": "Line rental, monthly",
+      "qty": 2.0,
+      "unit_price": 28.93,
+      "amount": 57.86
+    },
+    {
+      "description": "Late payment fee",
+      "qty": 5.0,
+      "unit_price": 20.4,
+      "amount": 102.0
+    }
+  ],
+  "subtotal": 1814.53,
+  "discount": null,
+  "tax_total": 90.73,
+  "total": 1905.26,
+  "amount_paid": 0.0,
+  "balance": 1905.26,
+  "edge_case_tags": [
+    "duplicate_line_items",
+    "multi_currency",
+    "split_table"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 5.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD Mon YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

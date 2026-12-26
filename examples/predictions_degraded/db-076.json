@@ -1,0 +1,67 @@
+{
+  "doc_id": "db-076",
+  "category": "receipt",
+  "vendor": "Chai Point Kiosk",
+  "customer": null,
+  "doc_number": "RCP-2026-1911",
+  "date": "2026-10-12",
+  "due_date": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Masala dosa",
+      "qty": 1.5,
+      "unit_price": 4.03,
+      "amount": 6.05
+    },
+    {
+      "description": "Filter coffee",
+      "qty": 4.0,
+      "unit_price": 63.81,
+      "amount": 255.24
+    },
+    {
+      "description": "Flat white coffee",
+      "qty": 1.0,
+      "unit_price": 5.28,
+      "amount": 5.28
+    },
+    {
+      "description": "Notebook A5 ruled",
+      "qty": 4.0,
+      "unit_price": 11.21,
+      "amount": 44.84
+    },
+    {
+      "description": "Ballpoint pens, pack of 4",
+      "qty": 0.75,
+      "unit_price": 4.96,
+      "amount": 3.72
+    }
+  ],
+  "subtotal": 324.85,
+  "discount": null,
+  "tax_total": 32.49,
+  "total": 357.34,
+  "amount_paid": 362.34,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "date_format_trap",
+    "faded_thermal",
+    "tax_discrepancy"
+  ],
+  "difficulty": "medium",
+  "math_consistent": false,
+  "tax_rate_percent": 10.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 5.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD/MM/YYYY",
+  "notes": "Printed fields are truth. Printed total differs from subtotal - discount + tax by discrepancy_amount.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

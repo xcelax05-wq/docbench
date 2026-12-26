@@ -1,0 +1,60 @@
+{
+  "doc_id": "db-096",
+  "category": "invoice",
+  "vendor": "Vertex Office Goods",
+  "customer": "Claire Dubois",
+  "doc_number": "INV-2026-4850",
+  "date": "2026-07-05",
+  "due_date": "2026-08-04",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Software licence, annual seat",
+      "qty": 11.0,
+      "unit_price": 690.02,
+      "amount": 7590.22
+    },
+    {
+      "description": "Consulting services — strategy workshop",
+      "qty": 0.5,
+      "unit_price": 321.37,
+      "amount": 160.69
+    },
+    {
+      "description": "Cotton fabric rolls, 50m",
+      "qty": 11.0,
+      "unit_price": 316.06,
+      "amount": 3476.66
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 8.0,
+      "unit_price": 534.78,
+      "amount": 4278.24
+    }
+  ],
+  "subtotal": 15505.81,
+  "discount": null,
+  "tax_total": 3101.16,
+  "total": 18606.97,
+  "amount_paid": 9303.49,
+  "balance": 9303.48,
+  "edge_case_tags": [
+    "multi_currency",
+    "stamp_overlapping_total"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 20.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "YYYY-MM-DD",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

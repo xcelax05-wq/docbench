@@ -1,0 +1,72 @@
+{
+  "doc_id": "db-065",
+  "category": "invoice",
+  "vendor": "Stonebridge Legal LLP",
+  "customer": "Silverline Events",
+  "doc_number": "INV-2026-3888",
+  "date": "2026-11-07",
+  "due_date": "2026-11-22",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Network switch 24-port gigabit",
+      "qty": 3.0,
+      "unit_price": 491.78,
+      "amount": 1475.34
+    },
+    {
+      "description": "Office chairs, ergonomic mesh",
+      "qty": 6.0,
+      "unit_price": 401.37,
+      "amount": 2408.22
+    },
+    {
+      "description": "Printer paper A4, box of 5 reams",
+      "qty": 7.0,
+      "unit_price": 51.92,
+      "amount": 363.44
+    },
+    {
+      "description": "Freight shipping, palletised goods",
+      "qty": 7.0,
+      "unit_price": 697.11,
+      "amount": 4879.77
+    },
+    {
+      "description": "Landscaping maintenance, monthly",
+      "qty": 12.0,
+      "unit_price": 579.75,
+      "amount": 6957.0
+    },
+    {
+      "description": "Web design and development (hourly)",
+      "qty": 2.0,
+      "unit_price": 71.29,
+      "amount": 142.58
+    }
+  ],
+  "subtotal": 16226.35,
+  "discount": null,
+  "tax_total": 1622.64,
+  "total": 17848.99,
+  "amount_paid": 17848.99,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "multi_currency",
+    "noise_blur_jpeg"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 10.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "Month DD, YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

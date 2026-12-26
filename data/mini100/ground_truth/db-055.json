@@ -1,0 +1,54 @@
+{
+  "doc_id": "db-055",
+  "category": "invoice",
+  "vendor": "Stonebridge Legal LLP",
+  "customer": "David Chen",
+  "doc_number": "INV-20261125-57376886-4",
+  "date": "2026-11-25",
+  "due_date": "2026-12-10",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Translation, technical documents",
+      "qty": 7863.0,
+      "unit_price": 195.2,
+      "amount": 1534857.6
+    },
+    {
+      "description": "Printer paper A4, box of 5 reams",
+      "qty": 4.0,
+      "unit_price": 38.53,
+      "amount": 154.12
+    },
+    {
+      "description": "Software licence, annual seat",
+      "qty": 10.0,
+      "unit_price": 330.47,
+      "amount": 3304.7
+    }
+  ],
+  "subtotal": 1538316.42,
+  "discount": 230747.46,
+  "tax_total": 98067.67,
+  "total": 1405636.63,
+  "amount_paid": 351409.16,
+  "balance": 1054227.47,
+  "edge_case_tags": [
+    "discount",
+    "long_numbers"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 7.5,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "Month DD, YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

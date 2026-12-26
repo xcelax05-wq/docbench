@@ -1,0 +1,51 @@
+{
+  "doc_id": "db-050",
+  "category": "receipt",
+  "vendor": "Bakery Sonnenschein",
+  "customer": null,
+  "doc_number": "RCP-2026-3753",
+  "date": "2026-11-08",
+  "due_date": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Croissant, butter",
+      "qty": 1.0,
+      "unit_price": 4.35,
+      "amount": 4.35
+    },
+    {
+      "description": "Room night, double",
+      "qty": 0.75,
+      "unit_price": 218.17,
+      "amount": 163.63
+    },
+    {
+      "description": "Masala chai",
+      "qty": 3.0,
+      "unit_price": 61.08,
+      "amount": 183.24
+    }
+  ],
+  "subtotal": 351.22,
+  "discount": null,
+  "tax_total": 17.56,
+  "total": 368.78,
+  "amount_paid": 368.78,
+  "balance": 0.0,
+  "edge_case_tags": [],
+  "difficulty": "easy",
+  "math_consistent": true,
+  "tax_rate_percent": 5.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "YYYY-MM-DD",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

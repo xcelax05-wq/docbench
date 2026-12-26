@@ -1,0 +1,68 @@
+{
+  "doc_id": "db-061",
+  "category": "invoice",
+  "vendor": "Blue Peak Consulting LLC",
+  "doc_number": "INV-2026-9924",
+  "date": "2026-06-18",
+  "due_date": "2026-07-18",
+  "currency": "$",
+  "line_items": [
+    {
+      "description": "Cotton fabric rolls, 50m",
+      "qty": 2.0,
+      "unit_price": 302.77,
+      "amount": 605.54
+    },
+    {
+      "description": "Printer paper A4, box of 5 reams",
+      "qty": 5.0,
+      "unit_price": 45.05,
+      "amount": 225.25
+    },
+    {
+      "description": "Catering for 40 guests, buffet",
+      "qty": 0.5,
+      "unit_price": 529.57,
+      "amount": 264.79
+    },
+    {
+      "description": "Consulting services — strategy workshop",
+      "qty": 1.0,
+      "unit_price": 400.17,
+      "amount": 400.17
+    },
+    {
+      "description": "Web design and development (hourly)",
+      "qty": 0.75,
+      "unit_price": 64.96,
+      "amount": 48.72
+    }
+  ],
+  "subtotal": "$3,717.65",
+  "discount": 371.77,
+  "tax_total": 276.04,
+  "total": 3621.92,
+  "amount_paid": 3621.92,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "discount",
+    "noise_blur_jpeg",
+    "similar_vendor_names",
+    "skew_rotation",
+    "split_table"
+  ],
+  "difficulty": "hard",
+  "math_consistent": true,
+  "tax_rate_percent": 8.25,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "Month DD, YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

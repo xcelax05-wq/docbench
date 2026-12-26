@@ -1,0 +1,60 @@
+{
+  "doc_id": "db-057",
+  "category": "receipt",
+  "vendor": "Spice Route Restaurant",
+  "customer": null,
+  "doc_number": "RCP-2026-6808",
+  "date": "2026-06-22",
+  "due_date": null,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Sushi platter, 12 pieces",
+      "qty": 1.0,
+      "unit_price": 31.7,
+      "amount": 31.7
+    },
+    {
+      "description": "Paneer tikka starter",
+      "qty": 4.0,
+      "unit_price": 5.59,
+      "amount": 22.36
+    },
+    {
+      "description": "Bouquet, seasonal flowers",
+      "qty": 1.0,
+      "unit_price": 53.47,
+      "amount": 53.47
+    },
+    {
+      "description": "Mineral water 500ml",
+      "qty": 4.0,
+      "unit_price": 1.37,
+      "amount": 5.48
+    }
+  ],
+  "subtotal": 113.01,
+  "discount": null,
+  "tax_total": 23.73,
+  "total": 136.74,
+  "amount_paid": 136.74,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "handwritten_note",
+    "multi_currency"
+  ],
+  "difficulty": "medium",
+  "math_consistent": true,
+  "tax_rate_percent": 21.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD Mon YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "doc_id": "db-100",
+  "category": "bill",
+  "vendor": "City Power & Light",
+  "customer": "Grace Murphy",
+  "doc_number": "BILL-20260915-65263208-4",
+  "date": "2026-09-09",
+  "due_date": "2026-10-09",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Gas usage (therms)",
+      "qty": 763.0,
+      "unit_price": 13.68,
+      "amount": 10437.84
+    },
+    {
+      "description": "Standing charge, daily",
+      "qty": 11.0,
+      "unit_price": 0.45,
+      "amount": 4.95
+    },
+    {
+      "description": "Equipment rental — router",
+      "qty": 7.0,
+      "unit_price": 9.99,
+      "amount": 69.93
+    },
+    {
+      "description": "Solar export credit adjustment",
+      "qty": 3.0,
+      "unit_price": 41.32,
+      "amount": 123.96
+    },
+    {
+      "description": "Broadband fibre 500 Mbps, monthly",
+      "qty": 3.5,
+      "unit_price": 62.93,
+      "amount": 220.26
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 67.0,
+      "unit_price": 0.23,
+      "amount": 15.41
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 67.0,
+      "unit_price": 0.23,
+      "amount": 15.41
+    }
+  ],
+  "subtotal": 10887.76,
+  "discount": null,
+  "tax_total": 2177.55,
+  "total": 13065.31,
+  "amount_paid": 0.0,
+  "balance": 13065.31,
+  "edge_case_tags": [
+    "date_format_trap",
+    "duplicate_line_items",
+    "handwritten_note",
+    "long_numbers",
+    "multi_currency",
+    "split_table",
+    "stamp_overlapping_total"
+  ],
+  "difficulty": "hard",
+  "math_consistent": true,
+  "tax_rate_percent": 20.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "MM/DD/YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

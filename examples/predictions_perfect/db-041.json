@@ -1,0 +1,81 @@
+{
+  "doc_id": "db-041",
+  "category": "receipt",
+  "vendor": "Sakura Sushi Bar",
+  "customer": null,
+  "doc_number": "RCP-2026-2187",
+  "date": "2026-08-03",
+  "due_date": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Brake pad replacement",
+      "qty": 4.0,
+      "unit_price": 199.94,
+      "amount": 799.76
+    },
+    {
+      "description": "Flat white coffee",
+      "qty": 1.0,
+      "unit_price": 5.78,
+      "amount": 5.78
+    },
+    {
+      "description": "Notebook A5 ruled",
+      "qty": 2.5,
+      "unit_price": 8.65,
+      "amount": 21.63
+    },
+    {
+      "description": "Masala dosa",
+      "qty": 4.0,
+      "unit_price": 5.55,
+      "amount": 22.2
+    },
+    {
+      "description": "Taxi fare, airport run",
+      "qty": 4.0,
+      "unit_price": 18.57,
+      "amount": 74.28
+    },
+    {
+      "description": "Caesar salad bowl",
+      "qty": 3.0,
+      "unit_price": 12.24,
+      "amount": 36.72
+    },
+    {
+      "description": "Flat white coffee",
+      "qty": 1.0,
+      "unit_price": 5.78,
+      "amount": 5.78
+    }
+  ],
+  "subtotal": 966.15,
+  "discount": null,
+  "tax_total": 96.62,
+  "total": 1062.77,
+  "amount_paid": 1275.32,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "creases",
+    "duplicate_line_items",
+    "handwritten_tip",
+    "skew_rotation",
+    "split_table"
+  ],
+  "difficulty": "hard",
+  "math_consistent": true,
+  "tax_rate_percent": 10.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": 212.55,
+  "printed_date_format": "YYYY-MM-DD",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

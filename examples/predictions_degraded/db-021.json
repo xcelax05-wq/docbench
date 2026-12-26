@@ -1,0 +1,73 @@
+{
+  "doc_id": "db-021",
+  "category": "bill",
+  "vendor": "Vertex Office Goods Ltd",
+  "doc_number": "BILL-2026-6187",
+  "date": "21/05/2026",
+  "due_date": "2026-06-04",
+  "currency": "£",
+  "line_items": [
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 339.0,
+      "unit_price": 0.13,
+      "amount": 44.07
+    },
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 0.75,
+      "unit_price": 60.86,
+      "amount": 45.65
+    },
+    {
+      "description": "Sewerage services charge",
+      "qty": 1.5,
+      "unit_price": 19.78,
+      "amount": 29.67
+    },
+    {
+      "description": "Gas usage (therms)",
+      "qty": 737.0,
+      "unit_price": 1.45,
+      "amount": 1068.65
+    },
+    {
+      "description": "Standing charge, daily",
+      "qty": 8.0,
+      "unit_price": 0.95,
+      "amount": 7.6
+    },
+    {
+      "description": "Late payment fee",
+      "qty": 7.0,
+      "unit_price": 10.39,
+      "amount": 72.73
+    }
+  ],
+  "subtotal": "£1,268.37",
+  "discount": null,
+  "tax_total": 253.67,
+  "total": 1522.04,
+  "amount_paid": 1522.04,
+  "balance": 0.0,
+  "edge_case_tags": [
+    "handwritten_signature",
+    "multi_currency",
+    "similar_vendor_names",
+    "skew_rotation"
+  ],
+  "difficulty": "hard",
+  "math_consistent": true,
+  "tax_rate_percent": 20.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 0.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD Mon YYYY",
+  "notes": "Printed fields are truth.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

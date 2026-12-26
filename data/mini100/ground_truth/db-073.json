@@ -1,0 +1,67 @@
+{
+  "doc_id": "db-073",
+  "category": "invoice",
+  "vendor": "Vertex Office Goods",
+  "customer": "David Chen",
+  "doc_number": "INV-2026-1077",
+  "date": "2026-06-05",
+  "due_date": "2026-06-19",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Translation, technical documents",
+      "qty": 11.0,
+      "unit_price": 5074.36,
+      "amount": 55817.96
+    },
+    {
+      "description": "Freight shipping, palletised goods",
+      "qty": 2.0,
+      "unit_price": 25747.18,
+      "amount": 51494.36
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 2.0,
+      "unit_price": 59663.01,
+      "amount": 119326.02
+    },
+    {
+      "description": "Landscaping maintenance, monthly",
+      "qty": 11.0,
+      "unit_price": 37140.26,
+      "amount": 408542.86
+    },
+    {
+      "description": "Tutoring sessions, mathematics",
+      "qty": 9.0,
+      "unit_price": 3120.34,
+      "amount": 28083.06
+    }
+  ],
+  "subtotal": 663264.26,
+  "discount": null,
+  "tax_total": 33163.21,
+  "total": 696477.47,
+  "amount_paid": 348238.74,
+  "balance": 348238.73,
+  "edge_case_tags": [
+    "multi_currency",
+    "similar_vendor_names",
+    "tax_discrepancy"
+  ],
+  "difficulty": "medium",
+  "math_consistent": false,
+  "tax_rate_percent": 5.0,
+  "rounding_adjustment": 0.0,
+  "discrepancy_amount": 50.0,
+  "handwritten_tip": null,
+  "printed_date_format": "DD Mon YYYY",
+  "notes": "Printed fields are truth. Printed total differs from subtotal - discount + tax by discrepancy_amount.",
+  "generation": {
+    "synthetic": true,
+    "generated": "2026-12-25",
+    "seed": 20261225,
+    "generator": "generate_miniset.py v1.0.0"
+  }
+}

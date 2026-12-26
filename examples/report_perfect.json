@@ -1,0 +1,4894 @@
+{
+  "dataset_docs": 100,
+  "predictions_found": 20,
+  "missing_predictions": [
+    "db-002",
+    "db-003",
+    "db-004",
+    "db-005",
+    "db-007",
+    "db-008",
+    "db-009",
+    "db-010",
+    "db-012",
+    "db-013",
+    "db-014",
+    "db-015",
+    "db-017",
+    "db-018",
+    "db-019",
+    "db-020",
+    "db-022",
+    "db-023",
+    "db-024",
+    "db-025",
+    "db-027",
+    "db-028",
+    "db-029",
+    "db-030",
+    "db-032",
+    "db-033",
+    "db-034",
+    "db-035",
+    "db-037",
+    "db-038",
+    "db-039",
+    "db-040",
+    "db-042",
+    "db-043",
+    "db-044",
+    "db-045",
+    "db-047",
+    "db-048",
+    "db-049",
+    "db-050",
+    "db-052",
+    "db-053",
+    "db-054",
+    "db-055",
+    "db-057",
+    "db-058",
+    "db-059",
+    "db-060",
+    "db-062",
+    "db-063",
+    "db-064",
+    "db-065",
+    "db-067",
+    "db-068",
+    "db-069",
+    "db-070",
+    "db-072",
+    "db-073",
+    "db-074",
+    "db-075",
+    "db-077",
+    "db-078",
+    "db-079",
+    "db-080",
+    "db-082",
+    "db-083",
+    "db-084",
+    "db-085",
+    "db-087",
+    "db-088",
+    "db-089",
+    "db-090",
+    "db-092",
+    "db-093",
+    "db-094",
+    "db-095",
+    "db-097",
+    "db-098",
+    "db-099",
+    "db-100"
+  ],
+  "extra_predictions": [],
+  "load_errors": [],
+  "overall_score": 33.62,
+  "overall": {
+    "docs": 100,
+    "field_micro": {
+      "precision": 1.0,
+      "recall": 0.2032,
+      "f1": 0.3377,
+      "tp": 217,
+      "fp": 0,
+      "fn": 851
+    },
+    "fields": {
+      "vendor": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333,
+        "tp": 20,
+        "fp": 0,
+        "fn": 80
+      },
+      "customer": {
+        "precision": 1.0,
+        "recall": 0.1951,
+        "f1": 0.3265,
+        "tp": 16,
+        "fp": 0,
+        "fn": 66
+      },
+      "doc_number": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333,
+        "tp": 20,
+        "fp": 0,
+        "fn": 80
+      },
+      "date": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333,
+        "tp": 20,
+        "fp": 0,
+        "fn": 80
+      },
+      "due_date": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333,
+        "tp": 14,
+        "fp": 0,
+        "fn": 56
+      },
+      "currency": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333,
+        "tp": 20,
+        "fp": 0,
+        "fn": 80
+      },
+      "subtotal": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333,
+        "tp": 20,
+        "fp": 0,
+        "fn": 80
+      },
+      "discount": {
+        "precision": 1.0,
+        "recall": 0.4375,
+        "f1": 0.6087,
+        "tp": 7,
+        "fp": 0,
+        "fn": 9
+      },
+      "tax_total": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333,
+        "tp": 20,
+        "fp": 0,
+        "fn": 80
+      },
+      "total": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333,
+        "tp": 20,
+        "fp": 0,
+        "fn": 80
+      },
+      "amount_paid": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333,
+        "tp": 20,
+        "fp": 0,
+        "fn": 80
+      },
+      "balance": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333,
+        "tp": 20,
+        "fp": 0,
+        "fn": 80
+      }
+    },
+    "line_items": {
+      "precision": 1.0,
+      "recall": 0.2332,
+      "f1": 0.3782,
+      "tp": 118,
+      "fp": 0,
+      "fn": 388,
+      "amount_accuracy": 0.2332
+    }
+  },
+  "by_category": {
+    "bill": {
+      "docs": 30,
+      "field_micro": {
+        "precision": 1.0,
+        "recall": 0.2381,
+        "f1": 0.3846,
+        "tp": 80,
+        "fp": 0,
+        "fn": 256
+      },
+      "fields": {
+        "vendor": {
+          "precision": 1.0,
+          "recall": 0.2333,
+          "f1": 0.3784,
+          "tp": 7,
+          "fp": 0,
+          "fn": 23
+        },
+        "customer": {
+          "precision": 1.0,
+          "recall": 0.2333,
+          "f1": 0.3784,
+          "tp": 7,
+          "fp": 0,
+          "fn": 23
+        },
+        "doc_number": {
+          "precision": 1.0,
+          "recall": 0.2333,
+          "f1": 0.3784,
+          "tp": 7,
+          "fp": 0,
+          "fn": 23
+        },
+        "date": {
+          "precision": 1.0,
+          "recall": 0.2333,
+          "f1": 0.3784,
+          "tp": 7,
+          "fp": 0,
+          "fn": 23
+        },
+        "due_date": {
+          "precision": 1.0,
+          "recall": 0.2333,
+          "f1": 0.3784,
+          "tp": 7,
+          "fp": 0,
+          "fn": 23
+        },
+        "currency": {
+          "precision": 1.0,
+          "recall": 0.2333,
+          "f1": 0.3784,
+          "tp": 7,
+          "fp": 0,
+          "fn": 23
+        },
+        "subtotal": {
+          "precision": 1.0,
+          "recall": 0.2333,
+          "f1": 0.3784,
+          "tp": 7,
+          "fp": 0,
+          "fn": 23
+        },
+        "discount": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "tp": 3,
+          "fp": 0,
+          "fn": 3
+        },
+        "tax_total": {
+          "precision": 1.0,
+          "recall": 0.2333,
+          "f1": 0.3784,
+          "tp": 7,
+          "fp": 0,
+          "fn": 23
+        },
+        "total": {
+          "precision": 1.0,
+          "recall": 0.2333,
+          "f1": 0.3784,
+          "tp": 7,
+          "fp": 0,
+          "fn": 23
+        },
+        "amount_paid": {
+          "precision": 1.0,
+          "recall": 0.2333,
+          "f1": 0.3784,
+          "tp": 7,
+          "fp": 0,
+          "fn": 23
+        },
+        "balance": {
+          "precision": 1.0,
+          "recall": 0.2333,
+          "f1": 0.3784,
+          "tp": 7,
+          "fp": 0,
+          "fn": 23
+        }
+      },
+      "line_items": {
+        "precision": 1.0,
+        "recall": 0.2692,
+        "f1": 0.4242,
+        "tp": 42,
+        "fp": 0,
+        "fn": 114,
+        "amount_accuracy": 0.2692
+      }
+    },
+    "invoice": {
+      "docs": 40,
+      "field_micro": {
+        "precision": 1.0,
+        "recall": 0.1782,
+        "f1": 0.3025,
+        "tp": 80,
+        "fp": 0,
+        "fn": 369
+      },
+      "fields": {
+        "vendor": {
+          "precision": 1.0,
+          "recall": 0.175,
+          "f1": 0.2979,
+          "tp": 7,
+          "fp": 0,
+          "fn": 33
+        },
+        "customer": {
+          "precision": 1.0,
+          "recall": 0.175,
+          "f1": 0.2979,
+          "tp": 7,
+          "fp": 0,
+          "fn": 33
+        },
+        "doc_number": {
+          "precision": 1.0,
+          "recall": 0.175,
+          "f1": 0.2979,
+          "tp": 7,
+          "fp": 0,
+          "fn": 33
+        },
+        "date": {
+          "precision": 1.0,
+          "recall": 0.175,
+          "f1": 0.2979,
+          "tp": 7,
+          "fp": 0,
+          "fn": 33
+        },
+        "due_date": {
+          "precision": 1.0,
+          "recall": 0.175,
+          "f1": 0.2979,
+          "tp": 7,
+          "fp": 0,
+          "fn": 33
+        },
+        "currency": {
+          "precision": 1.0,
+          "recall": 0.175,
+          "f1": 0.2979,
+          "tp": 7,
+          "fp": 0,
+          "fn": 33
+        },
+        "subtotal": {
+          "precision": 1.0,
+          "recall": 0.175,
+          "f1": 0.2979,
+          "tp": 7,
+          "fp": 0,
+          "fn": 33
+        },
+        "discount": {
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1": 0.5,
+          "tp": 3,
+          "fp": 0,
+          "fn": 6
+        },
+        "tax_total": {
+          "precision": 1.0,
+          "recall": 0.175,
+          "f1": 0.2979,
+          "tp": 7,
+          "fp": 0,
+          "fn": 33
+        },
+        "total": {
+          "precision": 1.0,
+          "recall": 0.175,
+          "f1": 0.2979,
+          "tp": 7,
+          "fp": 0,
+          "fn": 33
+        },
+        "amount_paid": {
+          "precision": 1.0,
+          "recall": 0.175,
+          "f1": 0.2979,
+          "tp": 7,
+          "fp": 0,
+          "fn": 33
+        },
+        "balance": {
+          "precision": 1.0,
+          "recall": 0.175,
+          "f1": 0.2979,
+          "tp": 7,
+          "fp": 0,
+          "fn": 33
+        }
+      },
+      "line_items": {
+        "precision": 1.0,
+        "recall": 0.2063,
+        "f1": 0.3421,
+        "tp": 39,
+        "fp": 0,
+        "fn": 150,
+        "amount_accuracy": 0.2063
+      }
+    },
+    "receipt": {
+      "docs": 30,
+      "field_micro": {
+        "precision": 1.0,
+        "recall": 0.2014,
+        "f1": 0.3353,
+        "tp": 57,
+        "fp": 0,
+        "fn": 226
+      },
+      "fields": {
+        "vendor": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "tp": 6,
+          "fp": 0,
+          "fn": 24
+        },
+        "customer": {
+          "precision": 1.0,
+          "recall": 0.1667,
+          "f1": 0.2857,
+          "tp": 2,
+          "fp": 0,
+          "fn": 10
+        },
+        "doc_number": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "tp": 6,
+          "fp": 0,
+          "fn": 24
+        },
+        "date": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "tp": 6,
+          "fp": 0,
+          "fn": 24
+        },
+        "due_date": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "currency": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "tp": 6,
+          "fp": 0,
+          "fn": 24
+        },
+        "subtotal": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "tp": 6,
+          "fp": 0,
+          "fn": 24
+        },
+        "discount": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "tax_total": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "tp": 6,
+          "fp": 0,
+          "fn": 24
+        },
+        "total": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "tp": 6,
+          "fp": 0,
+          "fn": 24
+        },
+        "amount_paid": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "tp": 6,
+          "fp": 0,
+          "fn": 24
+        },
+        "balance": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "tp": 6,
+          "fp": 0,
+          "fn": 24
+        }
+      },
+      "line_items": {
+        "precision": 1.0,
+        "recall": 0.2298,
+        "f1": 0.3737,
+        "tp": 37,
+        "fp": 0,
+        "fn": 124,
+        "amount_accuracy": 0.2298
+      }
+    }
+  },
+  "by_edge_tag": {
+    "creases": {
+      "docs": 12,
+      "field_f1": 0.2685,
+      "line_item_f1": 0.3095,
+      "amount_accuracy": 0.1831
+    },
+    "date_format_trap": {
+      "docs": 22,
+      "field_f1": 0.3032,
+      "line_item_f1": 0.3478,
+      "amount_accuracy": 0.2105
+    },
+    "discount": {
+      "docs": 16,
+      "field_f1": 0.6058,
+      "line_item_f1": 0.6667,
+      "amount_accuracy": 0.5
+    },
+    "duplicate_line_items": {
+      "docs": 12,
+      "field_f1": 0.2897,
+      "line_item_f1": 0.3043,
+      "amount_accuracy": 0.1795
+    },
+    "faded_thermal": {
+      "docs": 10,
+      "field_f1": 0.3304,
+      "line_item_f1": 0.3582,
+      "amount_accuracy": 0.2182
+    },
+    "handwritten_note": {
+      "docs": 12,
+      "field_f1": 0.2857,
+      "line_item_f1": 0.3117,
+      "amount_accuracy": 0.1846
+    },
+    "handwritten_signature": {
+      "docs": 16,
+      "field_f1": 0.125,
+      "line_item_f1": 0.1379,
+      "amount_accuracy": 0.0741
+    },
+    "handwritten_tip": {
+      "docs": 10,
+      "field_f1": 0.3243,
+      "line_item_f1": 0.3768,
+      "amount_accuracy": 0.2321
+    },
+    "long_numbers": {
+      "docs": 10,
+      "field_f1": 0.1833,
+      "line_item_f1": 0.2545,
+      "amount_accuracy": 0.1458
+    },
+    "low_contrast": {
+      "docs": 10,
+      "field_f1": 0.3252,
+      "line_item_f1": 0.3492,
+      "amount_accuracy": 0.2115
+    },
+    "multi_currency": {
+      "docs": 45,
+      "field_f1": 0.3028,
+      "line_item_f1": 0.3127,
+      "amount_accuracy": 0.1853
+    },
+    "negative_credit_line": {
+      "docs": 11,
+      "field_f1": 0.5422,
+      "line_item_f1": 0.6067,
+      "amount_accuracy": 0.4355
+    },
+    "noise_blur_jpeg": {
+      "docs": 16,
+      "field_f1": 0.3269,
+      "line_item_f1": 0.367,
+      "amount_accuracy": 0.2247
+    },
+    "rounding": {
+      "docs": 10,
+      "field_f1": 0.4857,
+      "line_item_f1": 0.4286,
+      "amount_accuracy": 0.2727
+    },
+    "similar_vendor_names": {
+      "docs": 14,
+      "field_f1": 0.4646,
+      "line_item_f1": 0.4598,
+      "amount_accuracy": 0.2985
+    },
+    "skew_rotation": {
+      "docs": 18,
+      "field_f1": 0.5747,
+      "line_item_f1": 0.585,
+      "amount_accuracy": 0.4135
+    },
+    "split_table": {
+      "docs": 14,
+      "field_f1": 0.4513,
+      "line_item_f1": 0.4615,
+      "amount_accuracy": 0.3
+    },
+    "stamp_overlapping_total": {
+      "docs": 12,
+      "field_f1": 0.4146,
+      "line_item_f1": 0.4,
+      "amount_accuracy": 0.25
+    },
+    "tax_discrepancy": {
+      "docs": 9,
+      "field_f1": 0.6232,
+      "line_item_f1": 0.64,
+      "amount_accuracy": 0.4706
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "docs": 21,
+      "field_f1": 0.1017,
+      "line_item_f1": 0.1099
+    },
+    "hard": {
+      "docs": 36,
+      "field_f1": 0.3355,
+      "line_item_f1": 0.346
+    },
+    "medium": {
+      "docs": 43,
+      "field_f1": 0.4339,
+      "line_item_f1": 0.4865
+    }
+  },
+  "prediction_math_check": {
+    "checked": 20,
+    "passed": 16,
+    "pass_rate": 0.8
+  },
+  "per_doc": {
+    "db-001": {
+      "category": "bill",
+      "edge_case_tags": [
+        "negative_credit_line",
+        "skew_rotation",
+        "split_table"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 7,
+        "gt_count": 7,
+        "pred_count": 7,
+        "matches": [
+          {
+            "pred_idx": 6,
+            "gt_idx": 6,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-002": {
+      "category": "invoice",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-003": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "negative_credit_line",
+        "rounding"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-004": {
+      "category": "bill",
+      "edge_case_tags": [
+        "handwritten_note",
+        "handwritten_signature",
+        "multi_currency",
+        "split_table"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-005": {
+      "category": "invoice",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-006": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "handwritten_tip",
+        "multi_currency"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tn",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tn",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 6,
+        "gt_count": 6,
+        "pred_count": 6,
+        "matches": [
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-007": {
+      "category": "invoice",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-008": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "faded_thermal",
+        "handwritten_signature",
+        "handwritten_tip",
+        "similar_vendor_names",
+        "skew_rotation"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-009": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "faded_thermal",
+        "handwritten_tip",
+        "multi_currency"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "amount_correct": 0,
+        "gt_count": 7,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-010": {
+      "category": "receipt",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-011": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "long_numbers",
+        "noise_blur_jpeg"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 7,
+        "gt_count": 7,
+        "pred_count": 7,
+        "matches": [
+          {
+            "pred_idx": 6,
+            "gt_idx": 6,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-012": {
+      "category": "invoice",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-013": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "creases",
+        "duplicate_line_items",
+        "low_contrast",
+        "multi_currency",
+        "rounding"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "amount_correct": 0,
+        "gt_count": 8,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-014": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "date_format_trap",
+        "multi_currency"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-015": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "faded_thermal",
+        "handwritten_tip",
+        "multi_currency",
+        "negative_credit_line"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-016": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "date_format_trap",
+        "discount",
+        "noise_blur_jpeg",
+        "stamp_overlapping_total",
+        "tax_discrepancy"
+      ],
+      "difficulty": "hard",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tn",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tp",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 7,
+        "gt_count": 7,
+        "pred_count": 7,
+        "matches": [
+          {
+            "pred_idx": 6,
+            "gt_idx": 6,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": false,
+      "gt_math_consistent": false
+    },
+    "db-017": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "date_format_trap",
+        "faded_thermal",
+        "handwritten_tip",
+        "long_numbers",
+        "multi_currency",
+        "skew_rotation"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-018": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "creases",
+        "date_format_trap",
+        "handwritten_note",
+        "multi_currency",
+        "similar_vendor_names"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-019": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "creases",
+        "faded_thermal",
+        "handwritten_note",
+        "handwritten_signature",
+        "rounding",
+        "skew_rotation"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "amount_correct": 0,
+        "gt_count": 7,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-020": {
+      "category": "bill",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-021": {
+      "category": "bill",
+      "edge_case_tags": [
+        "handwritten_signature",
+        "multi_currency",
+        "similar_vendor_names",
+        "skew_rotation"
+      ],
+      "difficulty": "hard",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 6,
+        "gt_count": 6,
+        "pred_count": 6,
+        "matches": [
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-022": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "creases",
+        "date_format_trap",
+        "handwritten_signature"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-023": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "discount",
+        "long_numbers",
+        "similar_vendor_names",
+        "stamp_overlapping_total"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "fn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-024": {
+      "category": "bill",
+      "edge_case_tags": [
+        "multi_currency",
+        "noise_blur_jpeg",
+        "skew_rotation"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-025": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "date_format_trap",
+        "duplicate_line_items",
+        "handwritten_note",
+        "similar_vendor_names",
+        "skew_rotation"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-026": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "discount",
+        "similar_vendor_names",
+        "stamp_overlapping_total"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tp",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 4,
+        "gt_count": 4,
+        "pred_count": 4,
+        "matches": [
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-027": {
+      "category": "bill",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-028": {
+      "category": "bill",
+      "edge_case_tags": [
+        "creases",
+        "date_format_trap",
+        "discount",
+        "negative_credit_line"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "fn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-029": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "handwritten_signature",
+        "low_contrast",
+        "multi_currency",
+        "stamp_overlapping_total"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-030": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "date_format_trap",
+        "multi_currency",
+        "noise_blur_jpeg"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-031": {
+      "category": "bill",
+      "edge_case_tags": [
+        "discount"
+      ],
+      "difficulty": "easy",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tp",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 5,
+        "gt_count": 5,
+        "pred_count": 5,
+        "matches": [
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-032": {
+      "category": "bill",
+      "edge_case_tags": [
+        "split_table"
+      ],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-033": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "handwritten_signature",
+        "multi_currency"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-034": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "creases",
+        "discount",
+        "handwritten_signature",
+        "multi_currency",
+        "noise_blur_jpeg"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "fn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "amount_correct": 0,
+        "gt_count": 7,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-035": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "handwritten_signature",
+        "tax_discrepancy"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": false
+    },
+    "db-036": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "faded_thermal",
+        "handwritten_note"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tn",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 6,
+        "gt_count": 6,
+        "pred_count": 6,
+        "matches": [
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-037": {
+      "category": "bill",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-038": {
+      "category": "bill",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-039": {
+      "category": "bill",
+      "edge_case_tags": [
+        "long_numbers",
+        "low_contrast",
+        "multi_currency"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-040": {
+      "category": "invoice",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-041": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "creases",
+        "duplicate_line_items",
+        "handwritten_tip",
+        "skew_rotation",
+        "split_table"
+      ],
+      "difficulty": "hard",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tn",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tn",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 7,
+        "gt_count": 7,
+        "pred_count": 7,
+        "matches": [
+          {
+            "pred_idx": 6,
+            "gt_idx": 6,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-042": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "creases",
+        "discount",
+        "long_numbers",
+        "multi_currency",
+        "rounding"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "fn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-043": {
+      "category": "bill",
+      "edge_case_tags": [
+        "handwritten_note",
+        "handwritten_signature",
+        "similar_vendor_names"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-044": {
+      "category": "bill",
+      "edge_case_tags": [
+        "discount",
+        "multi_currency"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "fn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-045": {
+      "category": "bill",
+      "edge_case_tags": [
+        "multi_currency",
+        "split_table"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-046": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "date_format_trap",
+        "multi_currency",
+        "rounding",
+        "similar_vendor_names"
+      ],
+      "difficulty": "hard",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 4,
+        "gt_count": 4,
+        "pred_count": 4,
+        "matches": [
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-047": {
+      "category": "bill",
+      "edge_case_tags": [
+        "discount",
+        "multi_currency"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "fn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-048": {
+      "category": "bill",
+      "edge_case_tags": [
+        "multi_currency",
+        "skew_rotation"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-049": {
+      "category": "bill",
+      "edge_case_tags": [
+        "low_contrast",
+        "multi_currency"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-050": {
+      "category": "receipt",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-051": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "discount",
+        "duplicate_line_items",
+        "multi_currency"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tp",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 7,
+        "gt_count": 7,
+        "pred_count": 7,
+        "matches": [
+          {
+            "pred_idx": 6,
+            "gt_idx": 6,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-052": {
+      "category": "bill",
+      "edge_case_tags": [
+        "date_format_trap",
+        "handwritten_note",
+        "multi_currency",
+        "skew_rotation"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-053": {
+      "category": "receipt",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-054": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "date_format_trap",
+        "multi_currency"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-055": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "discount",
+        "long_numbers"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "fn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-056": {
+      "category": "bill",
+      "edge_case_tags": [
+        "creases",
+        "multi_currency",
+        "negative_credit_line",
+        "rounding",
+        "tax_discrepancy"
+      ],
+      "difficulty": "hard",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 6,
+        "gt_count": 6,
+        "pred_count": 6,
+        "matches": [
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": false,
+      "gt_math_consistent": false
+    },
+    "db-057": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "handwritten_note",
+        "multi_currency"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-058": {
+      "category": "bill",
+      "edge_case_tags": [
+        "duplicate_line_items",
+        "multi_currency",
+        "split_table"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "amount_correct": 0,
+        "gt_count": 7,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-059": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "date_format_trap",
+        "handwritten_signature",
+        "noise_blur_jpeg",
+        "stamp_overlapping_total"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-060": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "date_format_trap",
+        "duplicate_line_items",
+        "handwritten_note",
+        "long_numbers",
+        "noise_blur_jpeg",
+        "stamp_overlapping_total"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-061": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "discount",
+        "noise_blur_jpeg",
+        "similar_vendor_names",
+        "skew_rotation",
+        "split_table"
+      ],
+      "difficulty": "hard",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tp",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 6,
+        "gt_count": 6,
+        "pred_count": 6,
+        "matches": [
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-062": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "handwritten_signature",
+        "handwritten_tip",
+        "long_numbers",
+        "skew_rotation"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-063": {
+      "category": "bill",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-064": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "low_contrast",
+        "noise_blur_jpeg"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-065": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "multi_currency",
+        "noise_blur_jpeg"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-066": {
+      "category": "bill",
+      "edge_case_tags": [
+        "discount",
+        "negative_credit_line",
+        "split_table"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tp",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 7,
+        "gt_count": 7,
+        "pred_count": 7,
+        "matches": [
+          {
+            "pred_idx": 6,
+            "gt_idx": 6,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-067": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "long_numbers",
+        "rounding",
+        "skew_rotation",
+        "split_table",
+        "tax_discrepancy"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": false
+    },
+    "db-068": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "handwritten_signature",
+        "multi_currency",
+        "noise_blur_jpeg"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-069": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "creases",
+        "date_format_trap",
+        "faded_thermal",
+        "split_table"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-070": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "multi_currency",
+        "stamp_overlapping_total"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-071": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "date_format_trap",
+        "negative_credit_line",
+        "skew_rotation"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 7,
+        "gt_count": 7,
+        "pred_count": 7,
+        "matches": [
+          {
+            "pred_idx": 6,
+            "gt_idx": 6,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-072": {
+      "category": "bill",
+      "edge_case_tags": [
+        "multi_currency",
+        "negative_credit_line"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-073": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "multi_currency",
+        "similar_vendor_names",
+        "tax_discrepancy"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": false
+    },
+    "db-074": {
+      "category": "bill",
+      "edge_case_tags": [
+        "similar_vendor_names"
+      ],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-075": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "low_contrast",
+        "multi_currency",
+        "noise_blur_jpeg",
+        "stamp_overlapping_total"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "amount_correct": 0,
+        "gt_count": 7,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-076": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "date_format_trap",
+        "faded_thermal",
+        "tax_discrepancy"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tn",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tn",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 6,
+        "gt_count": 6,
+        "pred_count": 6,
+        "matches": [
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": false,
+      "gt_math_consistent": false
+    },
+    "db-077": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "date_format_trap",
+        "split_table"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-078": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "duplicate_line_items",
+        "faded_thermal",
+        "tax_discrepancy"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": false
+    },
+    "db-079": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "date_format_trap"
+      ],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-080": {
+      "category": "invoice",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-081": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "low_contrast",
+        "multi_currency",
+        "skew_rotation"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tn",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tn",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 5,
+        "gt_count": 5,
+        "pred_count": 5,
+        "matches": [
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-082": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "date_format_trap",
+        "negative_credit_line",
+        "noise_blur_jpeg",
+        "similar_vendor_names"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "amount_correct": 0,
+        "gt_count": 7,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-083": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "handwritten_signature",
+        "low_contrast",
+        "similar_vendor_names"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-084": {
+      "category": "bill",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-085": {
+      "category": "bill",
+      "edge_case_tags": [
+        "handwritten_note",
+        "multi_currency",
+        "split_table",
+        "stamp_overlapping_total"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "amount_correct": 0,
+        "gt_count": 6,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-086": {
+      "category": "bill",
+      "edge_case_tags": [
+        "handwritten_note",
+        "low_contrast"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 6,
+        "gt_count": 6,
+        "pred_count": 6,
+        "matches": [
+          {
+            "pred_idx": 5,
+            "gt_idx": 5,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-087": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "creases",
+        "duplicate_line_items",
+        "multi_currency",
+        "noise_blur_jpeg"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-088": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "duplicate_line_items",
+        "handwritten_tip",
+        "skew_rotation",
+        "tax_discrepancy"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "amount_correct": 0,
+        "gt_count": 7,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": false
+    },
+    "db-089": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "creases",
+        "discount",
+        "duplicate_line_items",
+        "multi_currency",
+        "skew_rotation"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "fn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "amount_correct": 0,
+        "gt_count": 7,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-090": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "duplicate_line_items",
+        "handwritten_signature",
+        "handwritten_tip",
+        "multi_currency",
+        "split_table",
+        "stamp_overlapping_total"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "tn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "amount_correct": 0,
+        "gt_count": 7,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-091": {
+      "category": "bill",
+      "edge_case_tags": [
+        "discount",
+        "multi_currency",
+        "rounding",
+        "skew_rotation",
+        "tax_discrepancy"
+      ],
+      "difficulty": "hard",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tp",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 5,
+        "gt_count": 5,
+        "pred_count": 5,
+        "matches": [
+          {
+            "pred_idx": 4,
+            "gt_idx": 4,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": false,
+      "gt_math_consistent": false
+    },
+    "db-092": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "date_format_trap",
+        "discount",
+        "multi_currency",
+        "noise_blur_jpeg"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "fn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-093": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "multi_currency",
+        "noise_blur_jpeg",
+        "rounding"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-094": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "handwritten_signature",
+        "handwritten_tip",
+        "rounding",
+        "similar_vendor_names"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "amount_correct": 0,
+        "gt_count": 5,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-095": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "negative_credit_line"
+      ],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-096": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "multi_currency",
+        "stamp_overlapping_total"
+      ],
+      "difficulty": "medium",
+      "prediction_present": true,
+      "fields": {
+        "vendor": "tp",
+        "customer": "tp",
+        "doc_number": "tp",
+        "date": "tp",
+        "due_date": "tp",
+        "currency": "tp",
+        "subtotal": "tp",
+        "discount": "tn",
+        "tax_total": "tp",
+        "total": "tp",
+        "amount_paid": "tp",
+        "balance": "tp"
+      },
+      "items": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "amount_correct": 4,
+        "gt_count": 4,
+        "pred_count": 4,
+        "matches": [
+          {
+            "pred_idx": 3,
+            "gt_idx": 3,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 2,
+            "gt_idx": 2,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 1,
+            "gt_idx": 1,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          },
+          {
+            "pred_idx": 0,
+            "gt_idx": 0,
+            "description_similarity": 1.0,
+            "amount_correct": true
+          }
+        ]
+      },
+      "math_check_pass": true,
+      "gt_math_consistent": true
+    },
+    "db-097": {
+      "category": "invoice",
+      "edge_case_tags": [
+        "date_format_trap",
+        "low_contrast"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-098": {
+      "category": "invoice",
+      "edge_case_tags": [],
+      "difficulty": "easy",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "amount_correct": 0,
+        "gt_count": 3,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-099": {
+      "category": "receipt",
+      "edge_case_tags": [
+        "faded_thermal",
+        "multi_currency",
+        "negative_credit_line"
+      ],
+      "difficulty": "medium",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "tn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "amount_correct": 0,
+        "gt_count": 4,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    },
+    "db-100": {
+      "category": "bill",
+      "edge_case_tags": [
+        "date_format_trap",
+        "duplicate_line_items",
+        "handwritten_note",
+        "long_numbers",
+        "multi_currency",
+        "split_table",
+        "stamp_overlapping_total"
+      ],
+      "difficulty": "hard",
+      "prediction_present": false,
+      "fields": {
+        "vendor": "fn",
+        "customer": "fn",
+        "doc_number": "fn",
+        "date": "fn",
+        "due_date": "fn",
+        "currency": "fn",
+        "subtotal": "fn",
+        "discount": "tn",
+        "tax_total": "fn",
+        "total": "fn",
+        "amount_paid": "fn",
+        "balance": "fn"
+      },
+      "items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "amount_correct": 0,
+        "gt_count": 7,
+        "pred_count": 0,
+        "matches": []
+      },
+      "math_check_pass": null,
+      "gt_math_consistent": true
+    }
+  }
+}
