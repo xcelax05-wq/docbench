@@ -1,0 +1,50 @@
+{
+  "doc_id": "db-076",
+  "vendor": "CHAI POINT KIOSK",
+  "doc_number": "RCP-2026-1911",
+  "date": "2026-10-12",
+  "currency": "USD",
+  "subtotal": 324.85,
+  "tax_total": 32.49,
+  "amount_paid": 362.34,
+  "balance": 0.0,
+  "total": 362.34,
+  "line_items": [
+    {
+      "description": "Masala dosa",
+      "qty": 1.5,
+      "unit_price": 4.03,
+      "amount": 6.05
+    },
+    {
+      "description": "Filter coffee",
+      "qty": 4.0,
+      "unit_price": 63.81,
+      "amount": 255.24
+    },
+    {
+      "description": "Flat white coffee",
+      "qty": 1.0,
+      "unit_price": 5.28,
+      "amount": 5.28
+    },
+    {
+      "description": "Notebook A5 ruled",
+      "qty": 4.0,
+      "unit_price": 11.21,
+      "amount": 44.84
+    },
+    {
+      "description": "Ballpoint pens, pack of 4",
+      "qty": 0.75,
+      "unit_price": 4.96,
+      "amount": 3.72
+    },
+    {
+      "description": "Mineral water 500ml",
+      "qty": 3.0,
+      "unit_price": 3.24,
+      "amount": 9.72
+    }
+  ]
+}

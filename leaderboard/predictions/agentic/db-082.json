@@ -1,0 +1,59 @@
+{
+ "vendor": "Northwind Traders Ltd",
+ "customer": "Nina Petrova",
+ "doc_number": "INV-2026-6360",
+ "date": "2026-01-07",
+ "due_date": "2026-01-21",
+ "currency": "USD",
+ "line_items": [
+  {
+   "description": "Tutoring sessions, mathematics",
+   "qty": 2.5,
+   "unit_price": 49.21,
+   "amount": 123.03
+  },
+  {
+   "description": "Legal review of supplier contract",
+   "qty": 10,
+   "unit_price": 385.0,
+   "amount": 3850.0
+  },
+  {
+   "description": "Software licence, annual seat",
+   "qty": 12,
+   "unit_price": 252.28,
+   "amount": 3027.36
+  },
+  {
+   "description": "Web design and development (hourly)",
+   "qty": 7,
+   "unit_price": 176.72,
+   "amount": 1237.04
+  },
+  {
+   "description": "Landscaping maintenance, monthly",
+   "qty": 0.75,
+   "unit_price": 439.99,
+   "amount": 329.99
+  },
+  {
+   "description": "Brand identity design package",
+   "qty": 3,
+   "unit_price": 1659.87,
+   "amount": 4979.61
+  },
+  {
+   "description": "Credit: overcharge reversal",
+   "qty": 1,
+   "unit_price": -119.42,
+   "amount": -119.42
+  }
+ ],
+ "subtotal": 13427.61,
+ "discount": null,
+ "tax_total": 1107.78,
+ "total": 14535.39,
+ "amount_paid": 3633.85,
+ "balance": 10901.54,
+ "doc_id": "db-082"
+}

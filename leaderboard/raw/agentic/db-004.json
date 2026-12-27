@@ -1,0 +1,17 @@
+{
+ "served_model": "deepseek-v4.1-flash-1214",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 701,
+  "total_tokens": 2094,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 433
+  }
+ },
+ "content": "{\"vendor\":\"Metro Water Authority\",\"customer\":\"Bluefin Accounting\",\"doc_number\":\"BILL-2026-6931\",\"date\":\"2026-05-28\",\"due_date\":\"2026-06-12\",\"currency\":\"INR\",\"line_items\":[{\"description\":\"Solar export credit adjustment\",\"qty\":3.5,\"unit_price\":644.22,\"amount\":2254.77},{\"description\":\"Mobile data plan, 50 GB\",\"qty\":0.75,\"unit_price\":1575.84,\"amount\":1181.88},{\"description\":\"Waste collection, weekly\",\"qty\":8,\"unit_price\":831.06,\"amount\":6648.48},{\"description\":\"Equipment rental \u2014 router\",\"qty\":7,\"unit_price\":459.22,\"amount\":3214.54},{\"description\":\"Gas usage (therms)\",\"qty\":633,\"unit_price\":120.86,\"amount\":76504.38},{\"description\":\"Water consumption (m\u00b3)\",\"qty\":172,\"unit_price\":146.23,\"amount\":25151.56}],\"subtotal\":114955.61,\"discount\":null,\"tax_total\":32187.57,\"total\":147143.18,\"amount_paid\":73571.59,\"balance\":73571.59}",
+ "latency_s": 39.23,
+ "attempt": 1
+}

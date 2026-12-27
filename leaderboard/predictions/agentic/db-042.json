@@ -1,0 +1,41 @@
+{
+ "vendor": "Kaveri Textiles Pvt Ltd",
+ "customer": "Omar Haddad",
+ "doc_number": "INV-20260827-60486134-1",
+ "date": "2026-08-27",
+ "due_date": "2026-09-26",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Web design and development (hourly)",
+   "qty": 8,
+   "unit_price": 1174.02,
+   "amount": 9392.16
+  },
+  {
+   "description": "Network switch 24-port gigabit",
+   "qty": 11,
+   "unit_price": 238.14,
+   "amount": 2619.54
+  },
+  {
+   "description": "Tutoring sessions, mathematics",
+   "qty": 6,
+   "unit_price": 54.04,
+   "amount": 324.24
+  },
+  {
+   "description": "Software licence, annual seat",
+   "qty": 10,
+   "unit_price": 168.56,
+   "amount": 1685.6
+  }
+ ],
+ "subtotal": 14021.54,
+ "discount": -2103.23,
+ "tax_total": 1191.83,
+ "total": 13110.15,
+ "amount_paid": 0,
+ "balance": 13110.15,
+ "doc_id": "db-042"
+}

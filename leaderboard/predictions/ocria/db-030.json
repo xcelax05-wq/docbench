@@ -1,0 +1,28 @@
+{
+  "doc_id": "db-030",
+  "vendor": "Greenacre Landscaping",
+  "customer": "David Chen",
+  "doc_number": "INV-2026-6110",
+  "date": "2026-07-02",
+  "due_date": "2026-08-01",
+  "currency": "INR",
+  "subtotal": 480222.59,
+  "tax_total": 134462.33,
+  "amount_paid": 0.0,
+  "balance": 614684.92,
+  "total": 614684.92,
+  "line_items": [
+    {
+      "description": "Cotton fabric rolls, 50m",
+      "qty": 11.0,
+      "unit_price": 15062.76,
+      "amount": 165690.36
+    },
+    {
+      "description": "Cloud hosting — monthly plan",
+      "qty": 9.0,
+      "unit_price": 1782.2,
+      "amount": 16039.8
+    }
+  ]
+}

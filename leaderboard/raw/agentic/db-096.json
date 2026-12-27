@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 410,
+  "total_tokens": 1803,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 196
+  }
+ },
+ "content": "{\"vendor\":\"Vertex Office Goods\",\"customer\":\"Claire Dubois\",\"doc_number\":\"INV-2026-4850\",\"date\":\"2026-07-05\",\"due_date\":\"2026-08-04\",\"currency\":\"GBP\",\"line_items\":[{\"description\":\"Software licence, annual seat\",\"qty\":11,\"unit_price\":690.02,\"amount\":7590.22},{\"description\":\"Consulting services \u2014 strategy workshop\",\"qty\":0.5,\"unit_price\":321.37,\"amount\":160.69},{\"description\":\"Cotton fabric rolls, 50m\",\"qty\":11,\"unit_price\":316.06,\"amount\":3476.66},{\"description\":\"Legal review of supplier contract\",\"qty\":8,\"unit_price\":534.78,\"amount\":4278.24}],\"subtotal\":15505.81,\"discount\":null,\"tax_total\":3101.16,\"total\":18606.97,\"amount_paid\":9303.49,\"balance\":9303.48}",
+ "latency_s": 5.81,
+ "attempt": 1
+}

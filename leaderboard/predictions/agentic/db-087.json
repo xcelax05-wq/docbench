@@ -1,0 +1,47 @@
+{
+ "vendor": "Vertex Office Goods",
+ "customer": "David Chen",
+ "doc_number": "INV-2026-5515",
+ "date": "2026-01-18",
+ "due_date": "2026-02-17",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Replacement laptop batteries",
+   "qty": 3.5,
+   "unit_price": 150.92,
+   "amount": 528.22
+  },
+  {
+   "description": "Translation, technical documents",
+   "qty": 5,
+   "unit_price": 421.16,
+   "amount": 2105.8
+  },
+  {
+   "description": "Replacement laptop batteries",
+   "qty": 3.5,
+   "unit_price": 150.92,
+   "amount": 528.22
+  },
+  {
+   "description": "Catering for 40 guests, buffet",
+   "qty": 1,
+   "unit_price": 1252.85,
+   "amount": 1252.85
+  },
+  {
+   "description": "Cloud hosting \u2014 monthly plan",
+   "qty": 4,
+   "unit_price": 345.23,
+   "amount": 1380.92
+  }
+ ],
+ "subtotal": 5796.01,
+ "discount": null,
+ "tax_total": 1101.24,
+ "total": 6897.25,
+ "amount_paid": 6897.25,
+ "balance": 0,
+ "doc_id": "db-087"
+}

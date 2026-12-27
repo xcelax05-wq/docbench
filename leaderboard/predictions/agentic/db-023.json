@@ -1,0 +1,41 @@
+{
+ "vendor": "Harbor Light Studio Ltd",
+ "customer": "Rahul Mehta",
+ "doc_number": "INV-20261119-38746321-2",
+ "date": "2026-11-19",
+ "due_date": "2026-11-26",
+ "currency": "USD",
+ "line_items": [
+  {
+   "description": "Network switch 24-port gigabit",
+   "qty": 6,
+   "unit_price": 149.15,
+   "amount": 894.9
+  },
+  {
+   "description": "Landscaping maintenance, monthly",
+   "qty": 0.5,
+   "unit_price": 4273.38,
+   "amount": 2136.69
+  },
+  {
+   "description": "Software licence, annual seat",
+   "qty": 11,
+   "unit_price": 539.78,
+   "amount": 5937.58
+  },
+  {
+   "description": "Office chairs, ergonomic mesh",
+   "qty": 12,
+   "unit_price": 356.23,
+   "amount": 4274.76
+  }
+ ],
+ "subtotal": 13243.93,
+ "discount": 1324.39,
+ "tax_total": 1191.95,
+ "total": 13111.49,
+ "amount_paid": 0.0,
+ "balance": 13111.49,
+ "doc_id": "db-023"
+}

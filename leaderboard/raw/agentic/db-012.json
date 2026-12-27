@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 377,
+  "total_tokens": 1770,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 194
+  }
+ },
+ "content": "{\"vendor\":\"Brightpath Tutoring\",\"customer\":\"Lucas Meyer\",\"doc_number\":\"INV-2026-5580\",\"date\":\"2026-09-28\",\"due_date\":\"2026-11-12\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Replacement laptop batteries\",\"qty\":3,\"unit_price\":80.60,\"amount\":241.80},{\"description\":\"Network switch 24-port gigabit\",\"qty\":0.5,\"unit_price\":377.09,\"amount\":188.55},{\"description\":\"Legal review of supplier contract\",\"qty\":2.5,\"unit_price\":1677.63,\"amount\":4194.08}],\"subtotal\":4624.43,\"discount\":null,\"tax_total\":0.00,\"total\":4624.43,\"amount_paid\":4624.43,\"balance\":0.00}",
+ "latency_s": 5.75,
+ "attempt": 1
+}

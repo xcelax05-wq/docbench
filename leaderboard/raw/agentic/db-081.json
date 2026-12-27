@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1306,
+  "completion_tokens": 424,
+  "total_tokens": 1730,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 203
+  }
+ },
+ "content": "{\"vendor\":\"HOTEL LINDENHOF\",\"customer\":null,\"doc_number\":\"RCP-2026-2531\",\"date\":\"2026-10-18\",\"due_date\":null,\"currency\":\"EUR\",\"line_items\":[{\"description\":\"Flat white coffee\",\"qty\":3,\"unit_price\":6.34,\"amount\":19.02},{\"description\":\"Notebook A5 ruled\",\"qty\":0.5,\"unit_price\":8.01,\"amount\":4.01},{\"description\":\"Filter coffee\",\"qty\":4,\"unit_price\":31.76,\"amount\":127.04},{\"description\":\"Paracetamol 500mg x24\",\"qty\":4,\"unit_price\":3.49,\"amount\":13.96},{\"description\":\"Croissant, butter\",\"qty\":2,\"unit_price\":4.48,\"amount\":8.96}],\"subtotal\":172.99,\"discount\":null,\"tax_total\":36.33,\"total\":209.32,\"amount_paid\":209.32,\"balance\":0.00}",
+ "latency_s": 6.03,
+ "attempt": 1
+}

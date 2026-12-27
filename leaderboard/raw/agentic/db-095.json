@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 394,
+  "total_tokens": 1787,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 184
+  }
+ },
+ "content": "{\"vendor\":\"Sharma Traders\",\"customer\":\"Silverline Events\",\"doc_number\":\"INV-2026-1487\",\"date\":\"2026-05-28\",\"due_date\":\"2026-06-11\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Landscaping maintenance, monthly\",\"qty\":6,\"unit_price\":497.66,\"amount\":2985.96},{\"description\":\"Cotton fabric rolls, 50m\",\"qty\":7,\"unit_price\":132.50,\"amount\":927.50},{\"description\":\"Brand identity design package\",\"qty\":6,\"unit_price\":619.27,\"amount\":3715.62},{\"description\":\"Credit: overcharge reversal\",\"qty\":1,\"unit_price\":-111.75,\"amount\":-111.75}],\"subtotal\":7517.33,\"discount\":null,\"tax_total\":0.00,\"total\":7517.33,\"amount_paid\":3758.67,\"balance\":3758.66}",
+ "latency_s": 5.09,
+ "attempt": 1
+}

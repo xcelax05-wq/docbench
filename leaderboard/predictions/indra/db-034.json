@@ -1,0 +1,53 @@
+{
+  "doc_id": "db-034",
+  "vendor": "Lucas Meyer",
+  "customer": "Lucas Meyer",
+  "doc_number": "INV-2026-8440",
+  "date": "2026-04-19",
+  "due_date": "2026-06-03",
+  "currency": "INR",
+  "subtotal": 1407937.62,
+  "discount": 140793.76,
+  "tax_total": 152057.26,
+  "amount_paid": 30.0,
+  "balance": 1419201.12,
+  "total": 1419201.12,
+  "line_items": [
+    {
+      "description": "Brand identity design package",
+      "qty": 8.0,
+      "unit_price": 98823.4,
+      "amount": 790587.2
+    },
+    {
+      "description": "Web design and development (hourly)",
+      "qty": 6.0,
+      "unit_price": 4085.5,
+      "amount": 24513.0
+    },
+    {
+      "description": "Catering for 40 guests, buffet",
+      "qty": 3.5,
+      "unit_price": 86860.48,
+      "amount": 304011.68
+    },
+    {
+      "description": "Landscaping maintenance, monthly",
+      "qty": 2.0,
+      "unit_price": 38898.75,
+      "amount": 77797.5
+    },
+    {
+      "description": "Printer paper A4, box of 5 reams",
+      "qty": 3.0,
+      "unit_price": 2575.03,
+      "amount": 7725.09
+    },
+    {
+      "description": "Office chairs, ergonomic mesh",
+      "qty": 5.0,
+      "unit_price": 22181.26,
+      "amount": 110906.3
+    }
+  ]
+}

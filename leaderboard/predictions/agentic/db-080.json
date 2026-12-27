@@ -1,0 +1,41 @@
+{
+ "vendor": "Vertex Office Goods",
+ "customer": "Omar Haddad",
+ "doc_number": "INV-2026-4598",
+ "date": "2026-08-21",
+ "due_date": "2026-10-05",
+ "currency": "USD",
+ "line_items": [
+  {
+   "description": "Cloud hosting \u2014 monthly plan",
+   "qty": 3.5,
+   "unit_price": 127.26,
+   "amount": 445.41
+  },
+  {
+   "description": "Software licence, annual seat",
+   "qty": 7,
+   "unit_price": 412.7,
+   "amount": 2888.9
+  },
+  {
+   "description": "Legal review of supplier contract",
+   "qty": 2.5,
+   "unit_price": 371.62,
+   "amount": 929.05
+  },
+  {
+   "description": "Printer paper A4, box of 5 reams",
+   "qty": 5,
+   "unit_price": 35.68,
+   "amount": 178.4
+  }
+ ],
+ "subtotal": 4441.76,
+ "discount": null,
+ "tax_total": 222.09,
+ "total": 4663.85,
+ "amount_paid": 0,
+ "balance": 4663.85,
+ "doc_id": "db-080"
+}

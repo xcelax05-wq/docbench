@@ -1,0 +1,52 @@
+{
+  "doc_id": "db-045",
+  "vendor": "Northgate Gas Supply",
+  "customer": "Anita Desai",
+  "doc_number": "BILL-2026-1806",
+  "date": "2026-04-15",
+  "due_date": "2026-04-29",
+  "currency": "EUR",
+  "subtotal": 1831.9,
+  "tax_total": 183.19,
+  "amount_paid": 503.77,
+  "balance": 1511.32,
+  "total": 2015.09,
+  "line_items": [
+    {
+      "description": "Gas usage (therms)",
+      "qty": 176.0,
+      "unit_price": 1.31,
+      "amount": 230.56
+    },
+    {
+      "description": "Water consumption (m3)",
+      "qty": 200.0,
+      "unit_price": 3.14,
+      "amount": 628.0
+    },
+    {
+      "description": "Sewerage services charge",
+      "qty": 12.0,
+      "unit_price": 17.16,
+      "amount": 205.92
+    },
+    {
+      "description": "Equipment rental — router",
+      "qty": 0.75,
+      "unit_price": 4.74,
+      "amount": 3.56
+    },
+    {
+      "description": "Waste collection, weekly",
+      "qty": 0.5,
+      "unit_price": 30.36,
+      "amount": 15.18
+    },
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 12.0,
+      "unit_price": 62.39,
+      "amount": 748.68
+    }
+  ]
+}

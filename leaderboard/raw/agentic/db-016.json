@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1213,
+  "completion_tokens": 1240,
+  "total_tokens": 2453,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 959
+  }
+ },
+ "content": "{\"vendor\":\"BURGER BARN\",\"customer\":\"Elena Fischer\",\"doc_number\":\"RCP-2026-4452\",\"date\":\"2026-10-02\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Croissant, butter\",\"qty\":2,\"unit_price\":3.03,\"amount\":6.06},{\"description\":\"Paracetamol 500mg x24\",\"qty\":1.5,\"unit_price\":2.81,\"amount\":4.22},{\"description\":\"Brake pad replacement\",\"qty\":1,\"unit_price\":99.38,\"amount\":99.38},{\"description\":\"Paneer tikka starter\",\"qty\":2,\"unit_price\":6.72,\"amount\":13.44},{\"description\":\"Ballpoint pens, pack of 4\",\"qty\":2,\"unit_price\":6.01,\"amount\":12.02},{\"description\":\"USB-C cable 1m\",\"qty\":4,\"unit_price\":21.82,\"amount\":87.28},{\"description\":\"Flat white coffee\",\"qty\":4,\"unit_price\":4.89,\"amount\":19.56}],\"subtotal\":241.96,\"discount\":-24.20,\"tax_total\":16.33,\"total\":235.09,\"amount_paid\":235.09,\"balance\":0.00}",
+ "latency_s": 12.51,
+ "attempt": 1
+}

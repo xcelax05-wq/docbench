@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 466,
+  "total_tokens": 1859,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 224
+  }
+ },
+ "content": "{\"vendor\":\"Orbitel Broadband\",\"customer\":\"Jordan Ellis\",\"doc_number\":\"BILL-2026-6963\",\"date\":\"2026-08-22\",\"due_date\":\"2026-09-05\",\"currency\":\"INR\",\"line_items\":[{\"description\":\"Mobile data plan, 50 GB\",\"qty\":11,\"unit_price\":3466.35,\"amount\":38129.85},{\"description\":\"Late payment fee\",\"qty\":9,\"unit_price\":319.12,\"amount\":2872.08},{\"description\":\"Sewerage services charge\",\"qty\":5,\"unit_price\":1854.06,\"amount\":9270.30},{\"description\":\"Electricity usage (kWh)\",\"qty\":842,\"unit_price\":10.49,\"amount\":8832.58},{\"description\":\"Credit: returned goods\",\"qty\":1,\"unit_price\":-1370.53,\"amount\":-1370.53}],\"subtotal\":57734.28,\"discount\":null,\"tax_total\":16165.60,\"total\":73899.88,\"amount_paid\":73899.88,\"balance\":0.00}",
+ "latency_s": 4.86,
+ "attempt": 1
+}

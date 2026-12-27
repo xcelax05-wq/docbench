@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 440,
+  "total_tokens": 1833,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 258
+  }
+ },
+ "content": "{\"vendor\":\"Stonebridge Legal LLP\",\"customer\":\"Lucas Meyer\",\"doc_number\":\"INV-2026-4239\",\"date\":\"2026-04-26\",\"due_date\":\"2026-05-11\",\"currency\":\"EUR\",\"line_items\":[{\"description\":\"Translation, technical documents\",\"qty\":7,\"unit_price\":619.70,\"amount\":4337.90},{\"description\":\"Legal review of supplier contract\",\"qty\":12,\"unit_price\":942.47,\"amount\":11309.64},{\"description\":\"Catering for 40 guests, buffet\",\"qty\":7,\"unit_price\":1365.74,\"amount\":9560.18}],\"subtotal\":25207.72,\"discount\":null,\"tax_total\":2520.77,\"total\":27728.49,\"amount_paid\":27728.49,\"balance\":0}",
+ "latency_s": 6.73,
+ "attempt": 1
+}

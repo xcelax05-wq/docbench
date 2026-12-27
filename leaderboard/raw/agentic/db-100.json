@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 643,
+  "total_tokens": 2036,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 351
+  }
+ },
+ "content": "{\"vendor\":\"City Power & Light\",\"customer\":\"Grace Murphy\",\"doc_number\":\"BILL-20260915-65263208-4\",\"date\":\"2026-09-09\",\"due_date\":\"2026-10-09\",\"currency\":\"GBP\",\"line_items\":[{\"description\":\"Gas usage (therms)\",\"qty\":763,\"unit_price\":13.68,\"amount\":10437.84},{\"description\":\"Standing charge, daily\",\"qty\":11,\"unit_price\":0.45,\"amount\":4.95},{\"description\":\"Equipment rental \u2014 router\",\"qty\":7,\"unit_price\":9.99,\"amount\":69.93},{\"description\":\"Solar export credit adjustment\",\"qty\":3,\"unit_price\":41.32,\"amount\":123.96},{\"description\":\"Broadband fibre 500 Mbps, monthly\",\"qty\":3.5,\"unit_price\":62.93,\"amount\":220.26},{\"description\":\"Electricity usage (kWh)\",\"qty\":67,\"unit_price\":0.23,\"amount\":15.41},{\"description\":\"Electricity usage (kWh)\",\"qty\":67,\"unit_price\":0.23,\"amount\":15.41}],\"subtotal\":10887.76,\"discount\":null,\"tax_total\":2177.55,\"total\":13065.31,\"amount_paid\":0,\"balance\":13065.31}",
+ "latency_s": 7.07,
+ "attempt": 1
+}

@@ -1,0 +1,40 @@
+{
+  "doc_id": "db-052",
+  "vendor": "City Power & Light",
+  "customer": "Sarah Lindqvist",
+  "doc_number": "BILL-2026-2530",
+  "date": "2026-03-11",
+  "due_date": "2026-10-04",
+  "currency": "INR",
+  "subtotal": 19522.57,
+  "tax_total": 3514.06,
+  "amount_paid": 0.0,
+  "balance": 23036.63,
+  "total": 23036.63,
+  "line_items": [
+    {
+      "description": "Sewerage services charge",
+      "qty": 8.0,
+      "unit_price": 822.21,
+      "amount": 6577.68
+    },
+    {
+      "description": "Line rental, monthly",
+      "qty": 7.0,
+      "unit_price": 966.82,
+      "amount": 6767.74
+    },
+    {
+      "description": "Standing charge, daily",
+      "qty": 3.0,
+      "unit_price": 53.45,
+      "amount": 160.35
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 690.0,
+      "unit_price": 8.72,
+      "amount": 6016.8
+    }
+  ]
+}

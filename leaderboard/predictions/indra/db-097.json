@@ -1,0 +1,40 @@
+{
+  "doc_id": "db-097",
+  "vendor": "Lumière Conseil SAS",
+  "customer": "Quantum Leap Tutoring",
+  "doc_number": "INV-2026-0052",
+  "date": "2026-09-01",
+  "due_date": "2026-09-15",
+  "currency": "USD",
+  "subtotal": 5551.73,
+  "tax_total": 458.02,
+  "amount_paid": 3004.88,
+  "balance": 3004.87,
+  "total": 6009.75,
+  "line_items": [
+    {
+      "description": "Software licence, annual seat",
+      "qty": 7.0,
+      "unit_price": 253.03,
+      "amount": 1771.21
+    },
+    {
+      "description": "Replacement laptop batteries",
+      "qty": 1.5,
+      "unit_price": 65.78,
+      "amount": 98.67
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 2.0,
+      "unit_price": 1095.39,
+      "amount": 2190.78
+    },
+    {
+      "description": "Office chairs, ergonomic mesh",
+      "qty": 7.0,
+      "unit_price": 213.01,
+      "amount": 1491.07
+    }
+  ]
+}

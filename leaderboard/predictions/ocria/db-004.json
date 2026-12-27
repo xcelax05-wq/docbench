@@ -1,0 +1,52 @@
+{
+  "doc_id": "db-004",
+  "vendor": "Metro Water Authority",
+  "customer": "Bluefin Accounting",
+  "doc_number": "BILL-2026-6931",
+  "date": "2026-05-28",
+  "due_date": "2026-06-12",
+  "currency": "INR",
+  "subtotal": 114955.61,
+  "tax_total": 32187.57,
+  "amount_paid": 73571.59,
+  "balance": 73571.59,
+  "total": 147143.18,
+  "line_items": [
+    {
+      "description": "Solar export credit adjustment",
+      "qty": 3.5,
+      "unit_price": 644.22,
+      "amount": 2254.77
+    },
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 0.75,
+      "unit_price": 1575.84,
+      "amount": 1181.88
+    },
+    {
+      "description": "Waste collection, weekly",
+      "qty": 8.0,
+      "unit_price": 831.06,
+      "amount": 6648.48
+    },
+    {
+      "description": "Equipment rental — router",
+      "qty": 7.0,
+      "unit_price": 459.22,
+      "amount": 3214.54
+    },
+    {
+      "description": "Gas usage (therms)",
+      "qty": 633.0,
+      "unit_price": 120.86,
+      "amount": 76504.38
+    },
+    {
+      "description": "Water consumption (m3)",
+      "qty": 172.0,
+      "unit_price": 146.23,
+      "amount": 25151.56
+    }
+  ]
+}

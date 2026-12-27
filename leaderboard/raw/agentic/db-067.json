@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1374,
+  "completion_tokens": 1405,
+  "total_tokens": 2779,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1134
+  }
+ },
+ "content": "{\"vendor\":\"Harborlight Studio Ltd\",\"customer\":\"Lucas Meyer\",\"doc_number\":\"INV-20260806-77268790-0\",\"date\":\"2026-08-06\",\"due_date\":\"2026-08-21\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Freight shipping, palletised goods\",\"qty\":9,\"unit_price\":1049.10,\"amount\":9441.90},{\"description\":\"Legal review of supplier contract\",\"qty\":3,\"unit_price\":8652.78,\"amount\":25958.34},{\"description\":\"Tutoring sessions, mathematics\",\"qty\":8,\"unit_price\":60.84,\"amount\":486.72},{\"description\":\"Network switch 24-port gigabit\",\"qty\":10,\"unit_price\":423.90,\"amount\":4239.00},{\"description\":\"Replacement laptop batteries\",\"qty\":8,\"unit_price\":151.25,\"amount\":1210.00},{\"description\":\"Brand identity design package\",\"qty\":11,\"unit_price\":1238.50,\"amount\":13623.50}],\"subtotal\":54959.46,\"discount\":null,\"tax_total\":5495.95,\"total\":60460.40,\"amount_paid\":0,\"balance\":60460.40}",
+ "latency_s": 11.3,
+ "attempt": 1
+}

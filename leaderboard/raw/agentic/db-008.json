@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1319,
+  "completion_tokens": 1214,
+  "total_tokens": 2533,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1019
+  }
+ },
+ "content": "{\"vendor\":\"THAMES PRINTING SERVICES\",\"customer\":null,\"doc_number\":\"RCP-2026-0520\",\"date\":\"2026-08-02\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Sushi platter, 12 pieces\",\"qty\":3,\"unit_price\":22.23,\"amount\":66.69},{\"description\":\"Sourdough loaf\",\"qty\":3,\"unit_price\":8.49,\"amount\":25.47},{\"description\":\"Mineral water 500ml\",\"qty\":1.5,\"unit_price\":2.64,\"amount\":3.96},{\"description\":\"Brake pad replacement\",\"qty\":4,\"unit_price\":140.15,\"amount\":560.60}],\"subtotal\":656.72,\"discount\":null,\"tax_total\":32.84,\"total\":689.56,\"amount_paid\":758.52,\"balance\":0}",
+ "latency_s": 10.55,
+ "attempt": 1
+}

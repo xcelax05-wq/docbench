@@ -1,0 +1,46 @@
+{
+  "doc_id": "db-027",
+  "vendor": "Metro Mobile Services",
+  "customer": "Ben Hartley",
+  "doc_number": "BILL-2026-8737",
+  "date": "2026-05-29",
+  "due_date": "2026-06-13",
+  "currency": "USD",
+  "subtotal": 1656.66,
+  "tax_total": 136.67,
+  "amount_paid": 0.0,
+  "balance": 1793.33,
+  "total": 1793.33,
+  "line_items": [
+    {
+      "description": "Equipment rental — router",
+      "qty": 0.5,
+      "unit_price": 12.01,
+      "amount": 6.01
+    },
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 8.0,
+      "unit_price": 39.59,
+      "amount": 316.72
+    },
+    {
+      "description": "Water consumption (m3 )",
+      "qty": 364.0,
+      "unit_price": 3.06,
+      "amount": 1113.84
+    },
+    {
+      "description": "Sewerage services charge",
+      "qty": 5.0,
+      "unit_price": 39.05,
+      "amount": 195.25
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 138.0,
+      "unit_price": 0.18,
+      "amount": 24.84
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "served_model": "deepseek-v4.1-flash-1214",
+ "usage": {
+  "prompt_tokens": 1087,
+  "completion_tokens": 661,
+  "total_tokens": 1748,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 488
+  }
+ },
+ "content": "{\"vendor\":\"BAKERY SONNENSCHEIN\",\"customer\":null,\"doc_number\":\"RCP-2026-8725\",\"date\":\"2026-08-31\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Flat white coffee\",\"qty\":1,\"unit_price\":3.67,\"amount\":3.67},{\"description\":\"USB-C cable 1m\",\"qty\":1.5,\"unit_price\":19.17,\"amount\":28.76},{\"description\":\"Bouquet, seasonal flowers\",\"qty\":3.5,\"unit_price\":38.21,\"amount\":133.74}],\"subtotal\":166.17,\"discount\":null,\"tax_total\":16.62,\"total\":182.79,\"amount_paid\":182.79,\"balance\":0}",
+ "latency_s": 24.94,
+ "attempt": 1
+}

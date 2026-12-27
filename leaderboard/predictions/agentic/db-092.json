@@ -1,0 +1,35 @@
+{
+ "vendor": "Stonebridge Legal LLP",
+ "customer": "Felix Wagner",
+ "doc_number": "INV-2026-4168",
+ "date": "2026-08-01",
+ "due_date": "2026-08-31",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "description": "Landscaping maintenance, monthly",
+   "qty": 3,
+   "unit_price": 711.3,
+   "amount": 2133.9
+  },
+  {
+   "description": "Catering for 40 guests, buffet",
+   "qty": 2,
+   "unit_price": 1251.86,
+   "amount": 2503.72
+  },
+  {
+   "description": "Printer paper A4, box of 5 reams",
+   "qty": 9,
+   "unit_price": 53.21,
+   "amount": 478.89
+  }
+ ],
+ "subtotal": 5116.51,
+ "discount": -511.65,
+ "tax_total": 920.97,
+ "total": 5525.83,
+ "amount_paid": 1381.46,
+ "balance": 4144.37,
+ "doc_id": "db-092"
+}

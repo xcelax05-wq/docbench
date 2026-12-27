@@ -1,0 +1,59 @@
+{
+ "vendor": "TAXI METRO CAB CO",
+ "customer": null,
+ "doc_number": "RCP-2026-9807",
+ "date": "2026-10-15",
+ "due_date": null,
+ "currency": "INR",
+ "line_items": [
+  {
+   "description": "Caesar salad bowl",
+   "qty": 2,
+   "unit_price": 526.71,
+   "amount": 1053.42
+  },
+  {
+   "description": "Chicken burger meal",
+   "qty": 3,
+   "unit_price": 830.63,
+   "amount": 2491.89
+  },
+  {
+   "description": "Flat white coffee",
+   "qty": 1.5,
+   "unit_price": 211.85,
+   "amount": 317.78
+  },
+  {
+   "description": "Paracetamol 500mg x24",
+   "qty": 3,
+   "unit_price": 442.74,
+   "amount": 1328.22
+  },
+  {
+   "description": "Chicken burger meal",
+   "qty": 3,
+   "unit_price": 830.63,
+   "amount": 2491.89
+  },
+  {
+   "description": "Filter coffee",
+   "qty": 2.5,
+   "unit_price": 46.78,
+   "amount": 116.95
+  },
+  {
+   "description": "Mineral water 500ml",
+   "qty": 3,
+   "unit_price": 145.37,
+   "amount": 436.11
+  }
+ ],
+ "subtotal": 8236.26,
+ "discount": null,
+ "tax_total": 1482.53,
+ "total": 9718.79,
+ "amount_paid": 10690.67,
+ "balance": 0,
+ "doc_id": "db-090"
+}

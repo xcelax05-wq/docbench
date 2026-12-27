@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 717,
+  "total_tokens": 2110,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 425
+  }
+ },
+ "content": "{\"vendor\":\"Metro Mobile Services\",\"customer\":\"Meera Krishnan\",\"doc_number\":\"BILL-2026-3978\",\"date\":\"2026-09-14\",\"due_date\":\"2026-09-28\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Line rental, monthly\",\"qty\":3,\"unit_price\":20.38,\"amount\":61.14},{\"description\":\"Waste collection, weekly\",\"qty\":11,\"unit_price\":23.77,\"amount\":261.47},{\"description\":\"Electricity usage (kWh)\",\"qty\":317,\"unit_price\":0.22,\"amount\":69.74},{\"description\":\"Broadband fibre 500 Mbps, monthly\",\"qty\":11,\"unit_price\":77.54,\"amount\":852.94},{\"description\":\"Gas usage (therms)\",\"qty\":878,\"unit_price\":1.90,\"amount\":1668.20},{\"description\":\"Sewerage services charge\",\"qty\":9,\"unit_price\":24.79,\"amount\":223.11},{\"description\":\"Credit: loyalty rebate applied\",\"qty\":1,\"unit_price\":-25.62,\"amount\":-25.62}],\"subtotal\":3110.98,\"discount\":-311.10,\"tax_total\":230.99,\"total\":3030.87,\"amount_paid\":3030.87,\"balance\":0}",
+ "latency_s": 7.26,
+ "attempt": 1
+}

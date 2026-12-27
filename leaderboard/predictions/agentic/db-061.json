@@ -1,0 +1,53 @@
+{
+ "vendor": "Blue Peak Consulting LLC",
+ "customer": "Mehta & Sons Exports",
+ "doc_number": "INV-2026-9924",
+ "date": "2026-06-18",
+ "due_date": "2026-07-18",
+ "currency": "USD",
+ "line_items": [
+  {
+   "description": "Cotton fabric rolls, 50m",
+   "qty": 2,
+   "unit_price": 302.77,
+   "amount": 605.54
+  },
+  {
+   "description": "Printer paper A4, box of 5 reams",
+   "qty": 5,
+   "unit_price": 45.05,
+   "amount": 225.25
+  },
+  {
+   "description": "Catering for 40 guests, buffet",
+   "qty": 0.5,
+   "unit_price": 529.57,
+   "amount": 264.79
+  },
+  {
+   "description": "Consulting services \u2014 strategy workshop",
+   "qty": 1,
+   "unit_price": 400.17,
+   "amount": 400.17
+  },
+  {
+   "description": "Web design and development (hourly)",
+   "qty": 0.75,
+   "unit_price": 64.96,
+   "amount": 48.72
+  },
+  {
+   "description": "Freight shipping, palletised goods",
+   "qty": 2,
+   "unit_price": 1086.59,
+   "amount": 2173.18
+  }
+ ],
+ "subtotal": 3717.65,
+ "discount": -371.77,
+ "tax_total": 276.04,
+ "total": 3621.92,
+ "amount_paid": 3621.92,
+ "balance": 0,
+ "doc_id": "db-061"
+}

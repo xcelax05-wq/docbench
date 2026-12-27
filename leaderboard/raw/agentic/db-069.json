@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1213,
+  "completion_tokens": 771,
+  "total_tokens": 1984,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 526
+  }
+ },
+ "content": "{\"vendor\":\"TAXI METRO CAB CO\",\"customer\":\"Grace Murphy\",\"doc_number\":\"RCP-2026-1628\",\"date\":\"2026-01-06\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Notebook A5 ruled\",\"qty\":1,\"unit_price\":5.12,\"amount\":5.12},{\"description\":\"Flat white coffee\",\"qty\":1.5,\"unit_price\":3.84,\"amount\":5.76},{\"description\":\"Masala chai\",\"qty\":2,\"unit_price\":48.72,\"amount\":97.44},{\"description\":\"Caesar salad bowl\",\"qty\":1,\"unit_price\":8.09,\"amount\":8.09},{\"description\":\"Filter coffee\",\"qty\":1.5,\"unit_price\":75.44,\"amount\":113.16},{\"description\":\"Mineral water 500ml\",\"qty\":0.5,\"unit_price\":1.80,\"amount\":0.90}],\"subtotal\":230.47,\"discount\":null,\"tax_total\":11.52,\"total\":241.99,\"amount_paid\":241.99,\"balance\":0}",
+ "latency_s": 6.55,
+ "attempt": 1
+}

@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 415,
+  "total_tokens": 1808,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 233
+  }
+ },
+ "content": "{\"vendor\":\"Clearwave Telecom\",\"customer\":\"Thameside Restaurants Ltd\",\"doc_number\":\"BILL-2026-7075\",\"date\":\"2026-10-26\",\"due_date\":\"2026-11-02\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Solar export credit adjustment\",\"qty\":11,\"unit_price\":27.83,\"amount\":306.13},{\"description\":\"Water consumption (m\u00b3)\",\"qty\":716,\"unit_price\":1.70,\"amount\":1217.20},{\"description\":\"Broadband fibre 500 Mbps, monthly\",\"qty\":1,\"unit_price\":63.40,\"amount\":63.40}],\"subtotal\":1586.73,\"discount\":null,\"tax_total\":130.91,\"total\":1717.64,\"amount_paid\":0.00,\"balance\":1717.64}",
+ "latency_s": 5.5,
+ "attempt": 1
+}

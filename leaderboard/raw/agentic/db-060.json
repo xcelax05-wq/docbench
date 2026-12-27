@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 556,
+  "total_tokens": 1949,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 313
+  }
+ },
+ "content": "{\"vendor\":\"Lumi\u00e8re Conseil SAS\",\"customer\":\"Marcus Webb\",\"doc_number\":\"INV-20260112-23426750-6\",\"date\":\"2026-01-06\",\"due_date\":\"2026-02-05\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Landscaping maintenance, monthly\",\"qty\":4,\"unit_price\":424.18,\"amount\":1696.72},{\"description\":\"Tutoring sessions, mathematics\",\"qty\":4,\"unit_price\":108.50,\"amount\":434.00},{\"description\":\"Replacement laptop batteries\",\"qty\":11,\"unit_price\":2648.25,\"amount\":29130.75},{\"description\":\"Replacement laptop batteries\",\"qty\":11,\"unit_price\":2648.25,\"amount\":29130.75},{\"description\":\"Web design and development (hourly)\",\"qty\":7,\"unit_price\":205.06,\"amount\":1435.42}],\"subtotal\":61827.64,\"discount\":null,\"tax_total\":3091.38,\"total\":64919.02,\"amount_paid\":32459.51,\"balance\":32459.51}",
+ "latency_s": 6.93,
+ "attempt": 1
+}

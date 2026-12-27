@@ -1,0 +1,47 @@
+{
+ "vendor": "Copperline Design Co",
+ "customer": "Northgate Logistics",
+ "doc_number": "INV-2026-9560",
+ "date": "2026-02-03",
+ "due_date": "2026-03-05",
+ "currency": "INR",
+ "line_items": [
+  {
+   "description": "Office chairs, ergonomic mesh",
+   "qty": 0.5,
+   "unit_price": 16833.59,
+   "amount": 8416.8
+  },
+  {
+   "description": "Web design and development (hourly)",
+   "qty": 1,
+   "unit_price": 11143.92,
+   "amount": 11143.92
+  },
+  {
+   "description": "Legal review of supplier contract",
+   "qty": 6,
+   "unit_price": 33449.96,
+   "amount": 200699.76
+  },
+  {
+   "description": "Landscaping maintenance, monthly",
+   "qty": 8,
+   "unit_price": 38972.87,
+   "amount": 311782.96
+  },
+  {
+   "description": "Translation, technical documents",
+   "qty": 10,
+   "unit_price": 29501.45,
+   "amount": 295014.5
+  }
+ ],
+ "subtotal": 827057.94,
+ "discount": null,
+ "tax_total": 99246.95,
+ "total": 926304.89,
+ "amount_paid": 926304.89,
+ "balance": 0,
+ "doc_id": "db-054"
+}

@@ -1,0 +1,23 @@
+{
+  "doc_id": "db-008",
+  "vendor": "THAMES PRINTING SERVICES",
+  "doc_number": "RCP-2026-0520",
+  "currency": "USD",
+  "subtotal": 32.84,
+  "tax_total": 689.56,
+  "amount_paid": 5750.2,
+  "line_items": [
+    {
+      "description": "sushi platter, 12 pieces sourdough loaf Mineral water 500ml",
+      "qty": 1.0,
+      "unit_price": 66.69,
+      "amount": 66.69
+    },
+    {
+      "description": "Brake pad replacement 4 x",
+      "qty": 1.0,
+      "unit_price": 140.15,
+      "amount": 140.15
+    }
+  ]
+}

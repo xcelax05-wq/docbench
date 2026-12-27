@@ -1,0 +1,35 @@
+{
+ "vendor": "Clearwave Telecom",
+ "customer": "Thameside Restaurants Ltd",
+ "doc_number": "BILL-2026-7075",
+ "date": "2026-10-26",
+ "due_date": "2026-11-02",
+ "currency": "USD",
+ "line_items": [
+  {
+   "description": "Solar export credit adjustment",
+   "qty": 11,
+   "unit_price": 27.83,
+   "amount": 306.13
+  },
+  {
+   "description": "Water consumption (m\u00b3)",
+   "qty": 716,
+   "unit_price": 1.7,
+   "amount": 1217.2
+  },
+  {
+   "description": "Broadband fibre 500 Mbps, monthly",
+   "qty": 1,
+   "unit_price": 63.4,
+   "amount": 63.4
+  }
+ ],
+ "subtotal": 1586.73,
+ "discount": null,
+ "tax_total": 130.91,
+ "total": 1717.64,
+ "amount_paid": 0.0,
+ "balance": 1717.64,
+ "doc_id": "db-038"
+}

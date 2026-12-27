@@ -1,0 +1,47 @@
+{
+  "doc_id": "db-031",
+  "vendor": "Metro Mobile Services",
+  "customer": "Omar Haddad",
+  "doc_number": "BILL-2026-2235",
+  "date": "2026-01-14",
+  "due_date": "2026-02-13",
+  "currency": "USD",
+  "subtotal": 2646.53,
+  "discount": 396.98,
+  "tax_total": 185.59,
+  "amount_paid": 1217.57,
+  "balance": 1217.57,
+  "total": 2435.14,
+  "line_items": [
+    {
+      "description": "Broadband fibre 500 Mbps, monthly",
+      "qty": 7.0,
+      "unit_price": 82.47,
+      "amount": 577.29
+    },
+    {
+      "description": "Line rental, monthly",
+      "qty": 2.0,
+      "unit_price": 34.25,
+      "amount": 68.5
+    },
+    {
+      "description": "Sewerage services charge",
+      "qty": 0.75,
+      "unit_price": 19.44,
+      "amount": 14.58
+    },
+    {
+      "description": "Late payment fee",
+      "qty": 0.5,
+      "unit_price": 16.8,
+      "amount": 8.4
+    },
+    {
+      "description": "Water consumption (m²)",
+      "qty": 526.0,
+      "unit_price": 3.76,
+      "amount": 1977.76
+    }
+  ]
+}

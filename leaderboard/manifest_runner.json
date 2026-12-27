@@ -1,0 +1,604 @@
+{
+  "documents": [
+    {
+      "doc_id": "db-001",
+      "pages": [
+        "../data/mini100/images/db-001.png"
+      ]
+    },
+    {
+      "doc_id": "db-002",
+      "pages": [
+        "../data/mini100/images/db-002.png"
+      ]
+    },
+    {
+      "doc_id": "db-003",
+      "pages": [
+        "../data/mini100/images/db-003.png"
+      ]
+    },
+    {
+      "doc_id": "db-004",
+      "pages": [
+        "../data/mini100/images/db-004.png"
+      ]
+    },
+    {
+      "doc_id": "db-005",
+      "pages": [
+        "../data/mini100/images/db-005.png"
+      ]
+    },
+    {
+      "doc_id": "db-006",
+      "pages": [
+        "../data/mini100/images/db-006.png"
+      ]
+    },
+    {
+      "doc_id": "db-007",
+      "pages": [
+        "../data/mini100/images/db-007.png"
+      ]
+    },
+    {
+      "doc_id": "db-008",
+      "pages": [
+        "../data/mini100/images/db-008.png"
+      ]
+    },
+    {
+      "doc_id": "db-009",
+      "pages": [
+        "../data/mini100/images/db-009.png"
+      ]
+    },
+    {
+      "doc_id": "db-010",
+      "pages": [
+        "../data/mini100/images/db-010.png"
+      ]
+    },
+    {
+      "doc_id": "db-011",
+      "pages": [
+        "../data/mini100/images/db-011.png"
+      ]
+    },
+    {
+      "doc_id": "db-012",
+      "pages": [
+        "../data/mini100/images/db-012.png"
+      ]
+    },
+    {
+      "doc_id": "db-013",
+      "pages": [
+        "../data/mini100/images/db-013.png"
+      ]
+    },
+    {
+      "doc_id": "db-014",
+      "pages": [
+        "../data/mini100/images/db-014.png"
+      ]
+    },
+    {
+      "doc_id": "db-015",
+      "pages": [
+        "../data/mini100/images/db-015.png"
+      ]
+    },
+    {
+      "doc_id": "db-016",
+      "pages": [
+        "../data/mini100/images/db-016.png"
+      ]
+    },
+    {
+      "doc_id": "db-017",
+      "pages": [
+        "../data/mini100/images/db-017.png"
+      ]
+    },
+    {
+      "doc_id": "db-018",
+      "pages": [
+        "../data/mini100/images/db-018.png"
+      ]
+    },
+    {
+      "doc_id": "db-019",
+      "pages": [
+        "../data/mini100/images/db-019.png"
+      ]
+    },
+    {
+      "doc_id": "db-020",
+      "pages": [
+        "../data/mini100/images/db-020.png"
+      ]
+    },
+    {
+      "doc_id": "db-021",
+      "pages": [
+        "../data/mini100/images/db-021.png"
+      ]
+    },
+    {
+      "doc_id": "db-022",
+      "pages": [
+        "../data/mini100/images/db-022.png"
+      ]
+    },
+    {
+      "doc_id": "db-023",
+      "pages": [
+        "../data/mini100/images/db-023.png"
+      ]
+    },
+    {
+      "doc_id": "db-024",
+      "pages": [
+        "../data/mini100/images/db-024.png"
+      ]
+    },
+    {
+      "doc_id": "db-025",
+      "pages": [
+        "../data/mini100/images/db-025.png"
+      ]
+    },
+    {
+      "doc_id": "db-026",
+      "pages": [
+        "../data/mini100/images/db-026.png"
+      ]
+    },
+    {
+      "doc_id": "db-027",
+      "pages": [
+        "../data/mini100/images/db-027.png"
+      ]
+    },
+    {
+      "doc_id": "db-028",
+      "pages": [
+        "../data/mini100/images/db-028.png"
+      ]
+    },
+    {
+      "doc_id": "db-029",
+      "pages": [
+        "../data/mini100/images/db-029.png"
+      ]
+    },
+    {
+      "doc_id": "db-030",
+      "pages": [
+        "../data/mini100/images/db-030.png"
+      ]
+    },
+    {
+      "doc_id": "db-031",
+      "pages": [
+        "../data/mini100/images/db-031.png"
+      ]
+    },
+    {
+      "doc_id": "db-032",
+      "pages": [
+        "../data/mini100/images/db-032.png"
+      ]
+    },
+    {
+      "doc_id": "db-033",
+      "pages": [
+        "../data/mini100/images/db-033.png"
+      ]
+    },
+    {
+      "doc_id": "db-034",
+      "pages": [
+        "../data/mini100/images/db-034.png"
+      ]
+    },
+    {
+      "doc_id": "db-035",
+      "pages": [
+        "../data/mini100/images/db-035.png"
+      ]
+    },
+    {
+      "doc_id": "db-036",
+      "pages": [
+        "../data/mini100/images/db-036.png"
+      ]
+    },
+    {
+      "doc_id": "db-037",
+      "pages": [
+        "../data/mini100/images/db-037.png"
+      ]
+    },
+    {
+      "doc_id": "db-038",
+      "pages": [
+        "../data/mini100/images/db-038.png"
+      ]
+    },
+    {
+      "doc_id": "db-039",
+      "pages": [
+        "../data/mini100/images/db-039.png"
+      ]
+    },
+    {
+      "doc_id": "db-040",
+      "pages": [
+        "../data/mini100/images/db-040.png"
+      ]
+    },
+    {
+      "doc_id": "db-041",
+      "pages": [
+        "../data/mini100/images/db-041.png"
+      ]
+    },
+    {
+      "doc_id": "db-042",
+      "pages": [
+        "../data/mini100/images/db-042.png"
+      ]
+    },
+    {
+      "doc_id": "db-043",
+      "pages": [
+        "../data/mini100/images/db-043.png"
+      ]
+    },
+    {
+      "doc_id": "db-044",
+      "pages": [
+        "../data/mini100/images/db-044.png"
+      ]
+    },
+    {
+      "doc_id": "db-045",
+      "pages": [
+        "../data/mini100/images/db-045.png"
+      ]
+    },
+    {
+      "doc_id": "db-046",
+      "pages": [
+        "../data/mini100/images/db-046.png"
+      ]
+    },
+    {
+      "doc_id": "db-047",
+      "pages": [
+        "../data/mini100/images/db-047.png"
+      ]
+    },
+    {
+      "doc_id": "db-048",
+      "pages": [
+        "../data/mini100/images/db-048.png"
+      ]
+    },
+    {
+      "doc_id": "db-049",
+      "pages": [
+        "../data/mini100/images/db-049.png"
+      ]
+    },
+    {
+      "doc_id": "db-050",
+      "pages": [
+        "../data/mini100/images/db-050.png"
+      ]
+    },
+    {
+      "doc_id": "db-051",
+      "pages": [
+        "../data/mini100/images/db-051.png"
+      ]
+    },
+    {
+      "doc_id": "db-052",
+      "pages": [
+        "../data/mini100/images/db-052.png"
+      ]
+    },
+    {
+      "doc_id": "db-053",
+      "pages": [
+        "../data/mini100/images/db-053.png"
+      ]
+    },
+    {
+      "doc_id": "db-054",
+      "pages": [
+        "../data/mini100/images/db-054.png"
+      ]
+    },
+    {
+      "doc_id": "db-055",
+      "pages": [
+        "../data/mini100/images/db-055.png"
+      ]
+    },
+    {
+      "doc_id": "db-056",
+      "pages": [
+        "../data/mini100/images/db-056.png"
+      ]
+    },
+    {
+      "doc_id": "db-057",
+      "pages": [
+        "../data/mini100/images/db-057.png"
+      ]
+    },
+    {
+      "doc_id": "db-058",
+      "pages": [
+        "../data/mini100/images/db-058.png"
+      ]
+    },
+    {
+      "doc_id": "db-059",
+      "pages": [
+        "../data/mini100/images/db-059.png"
+      ]
+    },
+    {
+      "doc_id": "db-060",
+      "pages": [
+        "../data/mini100/images/db-060.png"
+      ]
+    },
+    {
+      "doc_id": "db-061",
+      "pages": [
+        "../data/mini100/images/db-061.png"
+      ]
+    },
+    {
+      "doc_id": "db-062",
+      "pages": [
+        "../data/mini100/images/db-062.png"
+      ]
+    },
+    {
+      "doc_id": "db-063",
+      "pages": [
+        "../data/mini100/images/db-063.png"
+      ]
+    },
+    {
+      "doc_id": "db-064",
+      "pages": [
+        "../data/mini100/images/db-064.png"
+      ]
+    },
+    {
+      "doc_id": "db-065",
+      "pages": [
+        "../data/mini100/images/db-065.png"
+      ]
+    },
+    {
+      "doc_id": "db-066",
+      "pages": [
+        "../data/mini100/images/db-066.png"
+      ]
+    },
+    {
+      "doc_id": "db-067",
+      "pages": [
+        "../data/mini100/images/db-067.png"
+      ]
+    },
+    {
+      "doc_id": "db-068",
+      "pages": [
+        "../data/mini100/images/db-068.png"
+      ]
+    },
+    {
+      "doc_id": "db-069",
+      "pages": [
+        "../data/mini100/images/db-069.png"
+      ]
+    },
+    {
+      "doc_id": "db-070",
+      "pages": [
+        "../data/mini100/images/db-070.png"
+      ]
+    },
+    {
+      "doc_id": "db-071",
+      "pages": [
+        "../data/mini100/images/db-071.png"
+      ]
+    },
+    {
+      "doc_id": "db-072",
+      "pages": [
+        "../data/mini100/images/db-072.png"
+      ]
+    },
+    {
+      "doc_id": "db-073",
+      "pages": [
+        "../data/mini100/images/db-073.png"
+      ]
+    },
+    {
+      "doc_id": "db-074",
+      "pages": [
+        "../data/mini100/images/db-074.png"
+      ]
+    },
+    {
+      "doc_id": "db-075",
+      "pages": [
+        "../data/mini100/images/db-075.png"
+      ]
+    },
+    {
+      "doc_id": "db-076",
+      "pages": [
+        "../data/mini100/images/db-076.png"
+      ]
+    },
+    {
+      "doc_id": "db-077",
+      "pages": [
+        "../data/mini100/images/db-077.png"
+      ]
+    },
+    {
+      "doc_id": "db-078",
+      "pages": [
+        "../data/mini100/images/db-078.png"
+      ]
+    },
+    {
+      "doc_id": "db-079",
+      "pages": [
+        "../data/mini100/images/db-079.png"
+      ]
+    },
+    {
+      "doc_id": "db-080",
+      "pages": [
+        "../data/mini100/images/db-080.png"
+      ]
+    },
+    {
+      "doc_id": "db-081",
+      "pages": [
+        "../data/mini100/images/db-081.png"
+      ]
+    },
+    {
+      "doc_id": "db-082",
+      "pages": [
+        "../data/mini100/images/db-082.png"
+      ]
+    },
+    {
+      "doc_id": "db-083",
+      "pages": [
+        "../data/mini100/images/db-083.png"
+      ]
+    },
+    {
+      "doc_id": "db-084",
+      "pages": [
+        "../data/mini100/images/db-084.png"
+      ]
+    },
+    {
+      "doc_id": "db-085",
+      "pages": [
+        "../data/mini100/images/db-085.png"
+      ]
+    },
+    {
+      "doc_id": "db-086",
+      "pages": [
+        "../data/mini100/images/db-086.png"
+      ]
+    },
+    {
+      "doc_id": "db-087",
+      "pages": [
+        "../data/mini100/images/db-087.png"
+      ]
+    },
+    {
+      "doc_id": "db-088",
+      "pages": [
+        "../data/mini100/images/db-088.png"
+      ]
+    },
+    {
+      "doc_id": "db-089",
+      "pages": [
+        "../data/mini100/images/db-089.png"
+      ]
+    },
+    {
+      "doc_id": "db-090",
+      "pages": [
+        "../data/mini100/images/db-090.png"
+      ]
+    },
+    {
+      "doc_id": "db-091",
+      "pages": [
+        "../data/mini100/images/db-091.png"
+      ]
+    },
+    {
+      "doc_id": "db-092",
+      "pages": [
+        "../data/mini100/images/db-092.png"
+      ]
+    },
+    {
+      "doc_id": "db-093",
+      "pages": [
+        "../data/mini100/images/db-093.png"
+      ]
+    },
+    {
+      "doc_id": "db-094",
+      "pages": [
+        "../data/mini100/images/db-094.png"
+      ]
+    },
+    {
+      "doc_id": "db-095",
+      "pages": [
+        "../data/mini100/images/db-095.png"
+      ]
+    },
+    {
+      "doc_id": "db-096",
+      "pages": [
+        "../data/mini100/images/db-096.png"
+      ]
+    },
+    {
+      "doc_id": "db-097",
+      "pages": [
+        "../data/mini100/images/db-097.png"
+      ]
+    },
+    {
+      "doc_id": "db-098",
+      "pages": [
+        "../data/mini100/images/db-098.png"
+      ]
+    },
+    {
+      "doc_id": "db-099",
+      "pages": [
+        "../data/mini100/images/db-099.png"
+      ]
+    },
+    {
+      "doc_id": "db-100",
+      "pages": [
+        "../data/mini100/images/db-100.png"
+      ]
+    }
+  ]
+}

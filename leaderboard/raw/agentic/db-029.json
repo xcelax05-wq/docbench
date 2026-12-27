@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 368,
+  "total_tokens": 1761,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 185
+  }
+ },
+ "content": "{\"vendor\":\"Vertex Office Goods\",\"customer\":\"Mehta & Sons Exports\",\"doc_number\":\"INV-2026-0157\",\"date\":\"2026-09-23\",\"due_date\":\"2026-10-07\",\"currency\":\"EUR\",\"line_items\":[{\"description\":\"Software licence, annual seat\",\"qty\":1,\"unit_price\":412.57,\"amount\":412.57},{\"description\":\"Tutoring sessions, mathematics\",\"qty\":2.5,\"unit_price\":90.97,\"amount\":227.43},{\"description\":\"Cloud hosting \u2014 monthly plan\",\"qty\":9,\"unit_price\":484.34,\"amount\":4359.06}],\"subtotal\":4999.06,\"discount\":null,\"tax_total\":1049.80,\"total\":6048.86,\"amount_paid\":6048.86,\"balance\":0.00}",
+ "latency_s": 5.0,
+ "attempt": 1
+}

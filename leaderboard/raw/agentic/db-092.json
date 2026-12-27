@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 632,
+  "total_tokens": 2025,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 436
+  }
+ },
+ "content": "{\"vendor\":\"Stonebridge Legal LLP\",\"customer\":\"Felix Wagner\",\"doc_number\":\"INV-2026-4168\",\"date\":\"2026-08-01\",\"due_date\":\"2026-08-31\",\"currency\":\"GBP\",\"line_items\":[{\"description\":\"Landscaping maintenance, monthly\",\"qty\":3,\"unit_price\":711.30,\"amount\":2133.90},{\"description\":\"Catering for 40 guests, buffet\",\"qty\":2,\"unit_price\":1251.86,\"amount\":2503.72},{\"description\":\"Printer paper A4, box of 5 reams\",\"qty\":9,\"unit_price\":53.21,\"amount\":478.89}],\"subtotal\":5116.51,\"discount\":-511.65,\"tax_total\":920.97,\"total\":5525.83,\"amount_paid\":1381.46,\"balance\":4144.37}",
+ "latency_s": 6.55,
+ "attempt": 1
+}

@@ -1,0 +1,40 @@
+{
+  "doc_id": "db-007",
+  "vendor": "Greenacre Landscaping",
+  "customer": "Elena Fischer",
+  "doc_number": "INV-2026-7798",
+  "date": "2026-05-11",
+  "due_date": "2026-05-26",
+  "currency": "USD",
+  "subtotal": 4991.94,
+  "tax_total": 0.0,
+  "amount_paid": 1247.99,
+  "balance": 3743.95,
+  "total": 4991.94,
+  "line_items": [
+    {
+      "description": "Translation, technical documents",
+      "qty": 6.0,
+      "unit_price": 616.12,
+      "amount": 3696.72
+    },
+    {
+      "description": "Web design and development (hourly)",
+      "qty": 2.0,
+      "unit_price": 148.76,
+      "amount": 297.52
+    },
+    {
+      "description": "Printer paper A4, box of 5 reams",
+      "qty": 4.0,
+      "unit_price": 31.11,
+      "amount": 124.44
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 1.5,
+      "unit_price": 582.17,
+      "amount": 873.26
+    }
+  ]
+}

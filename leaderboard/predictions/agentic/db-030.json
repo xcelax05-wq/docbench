@@ -1,0 +1,41 @@
+{
+ "vendor": "Greenacre Landscaping",
+ "customer": "David Chen",
+ "doc_number": "INV-2026-6110",
+ "date": "2026-07-02",
+ "due_date": "2026-08-01",
+ "currency": "INR",
+ "line_items": [
+  {
+   "description": "Software licence, annual seat",
+   "qty": 3,
+   "unit_price": 32274.01,
+   "amount": 96822.03
+  },
+  {
+   "description": "Cotton fabric rolls, 50m",
+   "qty": 11,
+   "unit_price": 15062.76,
+   "amount": 165690.36
+  },
+  {
+   "description": "Landscaping maintenance, monthly",
+   "qty": 10,
+   "unit_price": 20167.04,
+   "amount": 201670.4
+  },
+  {
+   "description": "Cloud hosting \u2014 monthly plan",
+   "qty": 9,
+   "unit_price": 1782.2,
+   "amount": 16039.8
+  }
+ ],
+ "subtotal": 480222.59,
+ "discount": null,
+ "tax_total": 134462.33,
+ "total": 614684.92,
+ "amount_paid": 0,
+ "balance": 614684.92,
+ "doc_id": "db-030"
+}

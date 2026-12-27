@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1374,
+  "completion_tokens": 757,
+  "total_tokens": 2131,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 495
+  }
+ },
+ "content": "{\"vendor\":\"Harbor Internet Co\",\"customer\":\"Quantum Leap Tutoring\",\"doc_number\":\"BILL-2026-7465\",\"date\":\"2026-05-12\",\"due_date\":\"2026-06-26\",\"currency\":\"GBP\",\"line_items\":[{\"description\":\"Electricity usage (kWh)\",\"qty\":461,\"unit_price\":0.31,\"amount\":142.91},{\"description\":\"Equipment rental \u2014 router\",\"qty\":11,\"unit_price\":8.72,\"amount\":95.92},{\"description\":\"Water consumption (m\u00b3)\",\"qty\":382,\"unit_price\":1.39,\"amount\":530.98},{\"description\":\"Sewerage services charge\",\"qty\":1,\"unit_price\":14.89,\"amount\":14.89},{\"description\":\"Solar export credit adjustment\",\"qty\":1.5,\"unit_price\":42.02,\"amount\":63.03},{\"description\":\"Broadband fibre 500 Mbps, monthly\",\"qty\":2,\"unit_price\":78.28,\"amount\":156.56}],\"subtotal\":1004.29,\"discount\":null,\"tax_total\":200.86,\"total\":1205.15,\"amount_paid\":0,\"balance\":1205.15}",
+ "latency_s": 12.55,
+ "attempt": 1
+}

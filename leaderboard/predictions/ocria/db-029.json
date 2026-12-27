@@ -1,0 +1,34 @@
+{
+  "doc_id": "db-029",
+  "vendor": "Vertex Office Goods",
+  "customer": "Mehta & Sons Exports",
+  "doc_number": "INV-2026-0157",
+  "date": "2026-09-23",
+  "due_date": "2026-10-07",
+  "currency": "EUR",
+  "subtotal": 4999.06,
+  "tax_total": 1049.8,
+  "amount_paid": 6048.86,
+  "balance": 0.0,
+  "total": 6048.86,
+  "line_items": [
+    {
+      "description": "Software licence, annual seat",
+      "qty": 1.0,
+      "unit_price": 412.57,
+      "amount": 412.57
+    },
+    {
+      "description": "Tutoring sessions, mathematics",
+      "qty": 2.5,
+      "unit_price": 90.97,
+      "amount": 227.43
+    },
+    {
+      "description": "Cloud hosting — monthly plan",
+      "qty": 9.0,
+      "unit_price": 484.34,
+      "amount": 4359.06
+    }
+  ]
+}

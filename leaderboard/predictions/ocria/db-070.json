@@ -1,0 +1,34 @@
+{
+  "doc_id": "db-070",
+  "vendor": "Stonebridge Legal LLP",
+  "customer": "Lucas Meyer",
+  "doc_number": "INV-2026-4239",
+  "date": "2026-04-26",
+  "due_date": "2026-05-11",
+  "currency": "EUR",
+  "subtotal": 25207.72,
+  "tax_total": 2520.77,
+  "amount_paid": 27728.49,
+  "balance": 0.0,
+  "total": 27728.49,
+  "line_items": [
+    {
+      "description": "Translation, technical documents",
+      "qty": 7.0,
+      "unit_price": 619.7,
+      "amount": 4337.9
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 12.0,
+      "unit_price": 942.47,
+      "amount": 11309.64
+    },
+    {
+      "description": "Catering for 40 guests, buffet",
+      "qty": 7.0,
+      "unit_price": 1365.74,
+      "amount": 9560.18
+    }
+  ]
+}

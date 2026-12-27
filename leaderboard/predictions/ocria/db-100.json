@@ -1,0 +1,56 @@
+{
+  "doc_id": "db-100",
+  "vendor": "City Power & Light",
+  "customer": "Grace Murphy",
+  "doc_number": "BILL-2026-0915",
+  "date": "2026-09-09",
+  "due_date": "2026-09-10",
+  "currency": "GBP",
+  "subtotal": 10887.76,
+  "amount_paid": 0.0,
+  "balance": 13065.31,
+  "line_items": [
+    {
+      "description": "Gas usage (therms)",
+      "qty": 763.0,
+      "unit_price": 13.68,
+      "amount": 10437.84
+    },
+    {
+      "description": "Standing charge, daily",
+      "qty": 11.0,
+      "unit_price": 0.45,
+      "amount": 4.95
+    },
+    {
+      "description": "Equipment rental — router",
+      "qty": 7.0,
+      "unit_price": 9.99,
+      "amount": 69.93
+    },
+    {
+      "description": "Solar export credit adjustment",
+      "qty": 3.0,
+      "unit_price": 41.32,
+      "amount": 123.96
+    },
+    {
+      "description": "Broadband fibre 500 Mbps, monthly",
+      "qty": 3.5,
+      "unit_price": 62.93,
+      "amount": 220.26
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 67.0,
+      "unit_price": 0.23,
+      "amount": 15.41
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 67.0,
+      "unit_price": 0.23,
+      "amount": 15.41
+    }
+  ]
+}

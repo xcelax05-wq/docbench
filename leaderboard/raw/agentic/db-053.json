@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1087,
+  "completion_tokens": 341,
+  "total_tokens": 1428,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 166
+  }
+ },
+ "content": "{\"vendor\":\"SPICE ROUTE RESTAURANT\",\"customer\":null,\"doc_number\":\"RCP-2026-8599\",\"date\":\"2026-02-04\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Notebook A5 ruled\",\"qty\":2,\"unit_price\":6.23,\"amount\":12.46},{\"description\":\"Paracetamol 500mg x24\",\"qty\":3,\"unit_price\":5.33,\"amount\":15.99},{\"description\":\"Sushi platter, 12 pieces\",\"qty\":2,\"unit_price\":27.33,\"amount\":54.66}],\"subtotal\":83.11,\"discount\":null,\"tax_total\":6.86,\"total\":89.97,\"amount_paid\":89.97,\"balance\":0}",
+ "latency_s": 4.43,
+ "attempt": 1
+}

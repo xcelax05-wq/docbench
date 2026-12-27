@@ -1,0 +1,47 @@
+{
+ "vendor": "Acme Supplies Inc",
+ "customer": "David Chen",
+ "doc_number": "INV-2026-7232",
+ "date": "2026-07-11",
+ "due_date": "2026-07-18",
+ "currency": "USD",
+ "line_items": [
+  {
+   "description": "Cloud hosting \u2014 monthly plan",
+   "qty": 7,
+   "unit_price": 219.11,
+   "amount": 1533.77
+  },
+  {
+   "description": "Freight shipping, palletised goods",
+   "qty": 5,
+   "unit_price": 1021.21,
+   "amount": 5106.05
+  },
+  {
+   "description": "Legal review of supplier contract",
+   "qty": 5,
+   "unit_price": 1036.25,
+   "amount": 5181.25
+  },
+  {
+   "description": "Cotton fabric rolls, 50m",
+   "qty": 9,
+   "unit_price": 309.11,
+   "amount": 2781.99
+  },
+  {
+   "description": "Printer paper A4, box of 5 reams",
+   "qty": 7,
+   "unit_price": 37.13,
+   "amount": 259.91
+  }
+ ],
+ "subtotal": 14862.97,
+ "discount": null,
+ "tax_total": 0,
+ "total": 14862.97,
+ "amount_paid": 14862.97,
+ "balance": 0,
+ "doc_id": "db-002"
+}

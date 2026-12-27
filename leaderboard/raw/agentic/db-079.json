@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1129,
+  "completion_tokens": 616,
+  "total_tokens": 1745,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 389
+  }
+ },
+ "content": "{\"vendor\":\"SAKURA SUSHI BAR\",\"customer\":null,\"doc_number\":\"RCP-2026-2301\",\"date\":\"2026-07-08\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Ballpoint pens, pack of 4\",\"qty\":3,\"unit_price\":6.23,\"amount\":18.69},{\"description\":\"Croissant, butter\",\"qty\":4,\"unit_price\":3.30,\"amount\":13.20},{\"description\":\"Paracetamol 500mg x24\",\"qty\":1,\"unit_price\":4.11,\"amount\":4.11},{\"description\":\"Sourdough loaf\",\"qty\":3.5,\"unit_price\":6.26,\"amount\":21.91},{\"description\":\"Masala dosa\",\"qty\":2.5,\"unit_price\":5.30,\"amount\":13.25}],\"subtotal\":71.16,\"discount\":null,\"tax_total\":5.34,\"total\":76.50,\"amount_paid\":76.50,\"balance\":0.00}",
+ "latency_s": 5.17,
+ "attempt": 1
+}

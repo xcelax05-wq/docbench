@@ -1,0 +1,59 @@
+{
+ "vendor": "SAKURA SUSHI BAR",
+ "customer": null,
+ "doc_number": "RCP-2026-2187",
+ "date": "2026-08-03",
+ "due_date": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "description": "Brake pad replacement",
+   "qty": 4,
+   "unit_price": 199.94,
+   "amount": 799.76
+  },
+  {
+   "description": "Flat white coffee",
+   "qty": 1,
+   "unit_price": 5.78,
+   "amount": 5.78
+  },
+  {
+   "description": "Notebook A5 ruled",
+   "qty": 2.5,
+   "unit_price": 8.65,
+   "amount": 21.63
+  },
+  {
+   "description": "Masala dosa",
+   "qty": 4,
+   "unit_price": 5.55,
+   "amount": 22.2
+  },
+  {
+   "description": "Taxi fare, airport run",
+   "qty": 4,
+   "unit_price": 18.57,
+   "amount": 74.28
+  },
+  {
+   "description": "Caesar salad bowl",
+   "qty": 3,
+   "unit_price": 12.24,
+   "amount": 36.72
+  },
+  {
+   "description": "Flat white coffee",
+   "qty": 1,
+   "unit_price": 5.78,
+   "amount": 5.78
+  }
+ ],
+ "subtotal": 966.15,
+ "discount": null,
+ "tax_total": 96.62,
+ "total": 1062.77,
+ "amount_paid": 1275.32,
+ "balance": 0,
+ "doc_id": "db-041"
+}

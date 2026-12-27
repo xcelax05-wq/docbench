@@ -6,8 +6,7 @@
 <title>DocBench — Adversarial synthetic invoices, bills &amp; receipts for OCR / VLM evaluation</title>
 <meta name="description" content="DocBench is a free 100-document adversarial synthetic mini-set with an open grader, plus a paid 1,000-document holdout pack. Built to catch where OCR and VLM extraction silently fails on totals, tax, and line items.">
 <meta name="robots" content="index,follow">
-<!-- Cloudflare Pages ready: single self-contained file, no external requests.
-     Remaining before sales: wire Dodo checkout links into the two Buy buttons (data-placeholder attrs). -->
+<!-- Cloudflare Pages ready: single self-contained file, no external requests. -->
 <style>
 :root{
   --paper:#f6f1e7; --paper2:#efe7d7; --card:#fffdf7; --ink:#171310; --ink2:#2a241d;
@@ -401,12 +400,13 @@ footer .mono{font-size:12.5px}
     <div class="sec-head">
       <p class="eyebrow">Leaderboard</p>
       <h2>Real local runs. Receipts are where OCR breaks.</h2>
-      <p>First leaderboard, run locally by us on <b>2026-12-25</b> against the free
-      <b>mini-100</b> set — nothing copied from vendor marketing, nothing estimated.
-      Both rows are OCR engines feeding the same transparent regex parser
-      (<span class="mono">leaderboard/extract.py</span>), so they measure
-      <b>OCR + parser pipelines</b>, not pure models. Raw OCR output, predictions,
-      grader reports and timings ship with the mini-set so you can re-grade every number.</p>
+      <p>Run by us on <b>2026-12-25/27</b> against the free <b>mini-100</b> set —
+      nothing copied from vendor marketing, nothing estimated. Two rows are OCR
+      engines feeding the same transparent regex parser
+      (<span class="mono">leaderboard/extract.py</span>); the top row is a VLM
+      emitting JSON directly from one fixed prompt. Raw output, predictions,
+      grader reports, timings and bootstrap CIs ship with the mini-set so you
+      can re-grade every number.</p>
     </div>
     <div class="lb-wrap">
       <table class="lb">
@@ -415,13 +415,17 @@ footer .mono{font-size:12.5px}
           <th>Overall</th><th>Field F1</th><th>Line-item F1</th><th>Math pass</th><th>Notes</th>
         </tr></thead>
         <tbody>
-          <tr><td><b>OCRia-nano</b> (LlamaIndex) + parser</td><td>liteparse 2.26.0 · ocria-nano@1.5.2</td><td>2026-12-25</td><td>mini-100</td><td><b>96.89</b></td><td>0.968</td><td>0.973</td><td>87/96</td><td>~1.0s/doc CPU · receipts 0.968 field F1</td></tr>
-          <tr><td><b>Indra OCR</b> (Datalab) + parser</td><td>indra-ocr 1.3.1 · model v1.2.0</td><td>2026-12-25</td><td>mini-100</td><td><b>94.38</b></td><td>0.938</td><td>0.957</td><td>79/89</td><td>~2.2s/doc CPU · perfect bill line items, weak on faded receipts (0.851)</td></tr>
+          <tr><td><b>'agentic' combo VLM</b> (ValidOps gateway) direct JSON</td><td>combo agentic · served deepseek-v4.1-flash variants</td><td>2026-12-27</td><td>mini-100</td><td><b>99.34</b></td><td>0.987</td><td>1.000</td><td>77/100*</td><td>95% CI [99.02, 99.62] · perfect items; only errors = discount sign (printed −$ vs schema +$)</td></tr>
+          <tr><td><b>OCRia-nano</b> (LlamaIndex) + parser</td><td>liteparse 2.26.0 · ocria-nano@1.5.2</td><td>2026-12-25</td><td>mini-100</td><td><b>96.89</b></td><td>0.968</td><td>0.973</td><td>87/96</td><td>95% CI [96.06, 97.65] · ~1.0s/doc CPU · receipts 0.968 field F1</td></tr>
+          <tr><td><b>Indra OCR</b> (Datalab) + parser</td><td>indra-ocr 1.3.1 · model v1.2.0</td><td>2026-12-25</td><td>mini-100</td><td><b>94.38</b></td><td>0.938</td><td>0.957</td><td>79/89</td><td>95% CI [91.53, 96.69] · ~2.2s/doc CPU · perfect bill line items, weak on faded receipts (0.851)</td></tr>
         </tbody>
       </table>
     </div>
     <div class="lb-note"><span aria-hidden="true">⚠</span>
-      <p><b>How to read the math column:</b> 9 mini-100 documents deliberately print a total that
+      <p><b>How to read the math column:</b> *the VLM's 77/100 is 14 discount-sign
+      documents (it transcribed the printed <span class="mono">-$24.20</span>; the schema
+      stores discount as a positive magnitude) plus 9 deliberate traps below — 77/77 on
+      the rest. State sign conventions in your schema. Separately, 9 mini-100 documents deliberately print a total that
       does not reconcile (<span class="mono">tax_discrepancy</span>). Faithful transcription
       <i>should</i> fail the math check there — all 9 of OCRia's math failures are exactly those
       documents (100% on math-consistent docs). A pipeline that silently "fixes" totals scores
@@ -469,7 +473,7 @@ footer .mono{font-size:12.5px}
           <li>Upgrade credit toward Full</li>
         </ul>
         <a class="btn btn-ghost" href="https://checkout.dodopayments.com/buy/pdt_0Nuvx8mmZnyTjfWTCHrx0?redirect_url=https%3A%2F%2Fdocbench.pages.dev%2F">Buy Starter — $79</a>
-        <p class="fine">Secure checkout via Dodo Payments · instant ZIP delivery by email · tax may apply by country</p>
+        <p class="fine">Secure checkout via Dodo Payments · ZIP-part delivery by email · tax may apply by country</p>
       </div>
       <div class="price featured">
         <span class="flag">Full holdout</span>
@@ -485,7 +489,7 @@ footer .mono{font-size:12.5px}
           <li>Free corrected re-issue if we ship a labelling bug</li>
         </ul>
         <a class="btn btn-primary" href="https://checkout.dodopayments.com/buy/pdt_0Nuvx8ofgMLPnBLG3jKUi?redirect_url=https%3A%2F%2Fdocbench.pages.dev%2F">Buy Full pack — $149</a>
-        <p class="fine">Secure checkout via Dodo Payments · instant ZIP delivery by email · tax may apply by country</p>
+        <p class="fine">Secure checkout via Dodo Payments · ZIP-part delivery by email · tax may apply by country</p>
       </div>
       <div class="price">
         <h3>Custom schema pack</h3>
@@ -498,13 +502,47 @@ footer .mono{font-size:12.5px}
           <li>Written-only intake &amp; delivery</li>
           <li>Private holdout, commercial licence</li>
         </ul>
-        <a class="btn btn-ghost" href="#faq" data-placeholder="custom-intake-link">Request custom pack</a>
-        <p class="fine">xcelax05@gmail.com</p>
+        <a class="btn btn-ghost" href="#schema-sample">Get 10 free sample docs</a>
+        <p class="fine">Send your schema, samples in 48h · xcelax05@gmail.com</p>
       </div>
     </div>
     <p style="margin-top:22px;font-size:14.5px;color:var(--mute)">
-      Checkout via Dodo Payments (merchant of record) once links above go live. Prices in USD; taxes handled at checkout where applicable.
+      Checkout via Dodo Payments (merchant of record) — the Starter and Full buy links above are live. Prices in USD; taxes handled at checkout where applicable.
       Refund terms are in the FAQ — read them before buying, they're short and plain.</p>
+  </div>
+</section>
+
+<!-- ================= SCHEMA SAMPLE ================= -->
+<section id="schema-sample">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Custom schema pack</p>
+      <h2>Send your schema. Get 10 free sample documents in 48 hours.</h2>
+      <p>Not sure a custom pack matches your format? Send us your JSON schema and
+      document type, and within <b>48 hours</b> you get <b>10 synthetic sample
+      documents</b> — page images plus exact JSON ground truth in your schema —
+      free, no card, no call. If they grade cleanly on your stack, a full pack
+      is 500–1,000 private documents for a fixed $399–499.</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><span class="tag">You send</span><h3>Schema only</h3>
+        <p>Your JSON schema, document type, languages/currencies, and the edge
+        cases that bite you. <b>Never real customer documents</b> — we don't need
+        them and ask you not to send them.</p></div>
+      <div class="card"><span class="tag">You get</span><h3>10 documents + truth</h3>
+        <p>Synthetic, labelled documents rendered to your schema, with exact
+        ground truth and a README mapping every field — ready to grade with the
+        open grader.</p></div>
+      <div class="card"><span class="tag">Then</span><h3>Fixed quote, your call</h3>
+        <p>Samples arrive with a fixed $399–499 quote for the full private pack.
+        If the samples are off, tell us what's wrong — one revision is free.
+        Written-only, start to finish.</p></div>
+    </div>
+    <p style="margin-top:26px;text-align:center">
+      <a class="btn btn-primary" href="mailto:xcelax05@gmail.com?subject=DocBench%20schema%20sample%20request%20%E2%80%94%20%5BCompany%5D&amp;body=Hi%20DocBench%20team%2C%0A%0AI%27d%20like%20the%2010%20free%20sample%20documents%20in%20our%20schema.%0A%0AName%3A%0ACompany%20%2F%20project%3A%0ADocument%20type(s)%3A%0ALanguages%20%2F%20countries%20%2F%20currencies%3A%0ATop%20edge%20cases%20that%20bite%20us%20(optional)%3A%0ACurrent%20extractor%2C%20model%2FAPI%20%2B%20version%20(optional)%3A%0AWhat%20we%27d%20use%20a%20full%20pack%20for%20(optional)%3A%0ATimeline%20(optional)%3A%0A%0A%5B%20%5D%20I%20confirm%20this%20email%20contains%20our%20schema%20only%20%E2%80%94%20no%20real%20customer%20documents%20or%20personal%20data.%0A%0AOur%20JSON%20schema%20(paste%20below%20or%20attach%20a%20.json%20file)%3A%0A">Request my 10 free samples</a>
+    </p>
+    <p class="fine" style="text-align:center">Email intake via xcelax05@gmail.com · one free batch per company ·
+    your schema is used only for your samples/pack and deleted within 30 days if you don't order</p>
   </div>
 </section>
 
@@ -528,8 +566,9 @@ footer .mono{font-size:12.5px}
       <div class="card"><span class="tag">Licence</span><h3>Commercial, one company</h3>
         <p>Use it internally to evaluate, regression-test, and report accuracy. Don't redistribute the
         documents or publish them — that protects your holdout as much as ours. Full terms ship in the zip.</p></div>
-      <div class="card"><span class="tag">Delivery</span><h3>One zip, documented</h3>
-        <p>Organised folders by type, a manifest with per-document tags, schema documentation, grader source,
+      <div class="card"><span class="tag">Delivery</span><h3>ZIP parts, documented</h3>
+        <p>Delivered by email as split ZIP parts (download all parts, unzip into the same folder):
+        organised folders by type, a manifest with per-document tags, schema documentation, grader source,
         and a README that gets you to a first score without a support ticket.</p></div>
       <div class="card"><span class="tag">Honesty</span><h3>Synthetic, and labelled so</h3>
         <p>Generated Dec 2026 from our own generator. No real businesses, people, or transactions.
@@ -591,9 +630,9 @@ footer .mono{font-size:12.5px}
         <summary>How does a custom schema pack work?</summary>
         <div class="a"><p>Written-only, start to finish — no calls. You send: your JSON schema, document type(s),
         2–3 redacted or invented examples of the layout, locales/currencies/date formats, and the edge cases you
-        care about. We reply with a fixed quote in the $399–499 range, a sample batch for your approval, then
+        care about. We reply with <b>10 free sample documents in your schema within 48 hours</b> of a complete intake plus a fixed quote in the $399–499 range, then
         deliver the full pack (500–1,000 documents + ground truth + grader configured to your schema) as a zip.</p>
-        <p>Typical timeline: quote within 2 business days of a complete intake; sample batch within 3–5;
+        <p>Typical timeline: free 10-doc sample + quote within 48 hours of a complete intake;
         full delivery within 7–10 business days of sample approval. <span class="mono">xcelax05@gmail.com</span></p></div>
       </details>
       <details>
@@ -639,7 +678,7 @@ footer .mono{font-size:12.5px}
     </div>
     <div class="mono">
       Soumik Bose, Monoharpur, Gobra, Dankuni, West Bengal 712311, India · xcelax05@gmail.com<br>
-      <a href="https://github.com/xcelax05-wq/docbench">GitHub</a> · Hugging Face mirror coming soon · Licence ships in each download
+      <a href="https://github.com/xcelax05-wq/docbench">GitHub</a> · <a href="https://huggingface.co/datasets/sasasas635/docbench-mini100">Hugging Face dataset</a> · Licence ships in each download
     </div>
   </div>
 </footer>

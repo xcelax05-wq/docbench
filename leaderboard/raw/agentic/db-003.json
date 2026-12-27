@@ -1,0 +1,11 @@
+{
+ "served_model": "deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 709,
+  "total_tokens": 2102
+ },
+ "content": "{\"vendor\":\"Sharma Traders\",\"customer\":\"Sarah Lindqvist\",\"doc_number\":\"INV-2026-6870\",\"date\":\"2026-05-08\",\"due_date\":\"2026-06-07\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Consulting services \u2014 strategy workshop\",\"qty\":0.75,\"unit_price\":546.34,\"amount\":409.76},{\"description\":\"Legal review of supplier contract\",\"qty\":2.5,\"unit_price\":1325.51,\"amount\":3313.78},{\"description\":\"Network switch 24-port gigabit\",\"qty\":0.5,\"unit_price\":290.85,\"amount\":145.43},{\"description\":\"Freight shipping, palletised goods\",\"qty\":8,\"unit_price\":315.31,\"amount\":2522.48},{\"description\":\"Printer paper A4, box of 5 reams\",\"qty\":4,\"unit_price\":31.09,\"amount\":124.36},{\"description\":\"Credit: loyalty rebate applied\",\"qty\":1,\"unit_price\":-115.67,\"amount\":-115.67}],\"subtotal\":6400.14,\"discount\":null,\"tax_total\":640.01,\"total\":7040.13,\"amount_paid\":0,\"balance\":7040.13}",
+ "latency_s": 16.47,
+ "attempt": 1
+}

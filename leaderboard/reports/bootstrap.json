@@ -1,0 +1,478 @@
+{
+ "n_docs": 100,
+ "n_bootstrap": 10000,
+ "seed": 20261227,
+ "method": "paired percentile bootstrap over documents (same resample all models)",
+ "models": {
+  "ocria": {
+   "overall": 96.89,
+   "ci95": [
+    96.06,
+    97.65
+   ],
+   "field_f1": 0.9679,
+   "item_f1": 0.9731,
+   "amount_acc": 0.9625,
+   "math_pass": {
+    "checked": 96,
+    "passed": 87,
+    "pass_rate": 0.9062
+   },
+   "by_category": {
+    "bill": {
+     "field_f1": 0.9551,
+     "item_f1": 0.9655,
+     "amount_acc": 0.9872
+    },
+    "invoice": {
+     "field_f1": 0.9777,
+     "item_f1": 0.97,
+     "amount_acc": 0.9418
+    },
+    "receipt": {
+     "field_f1": 0.9675,
+     "item_f1": 0.9842,
+     "amount_acc": 0.9627
+    }
+   },
+   "by_edge_tag": {
+    "creases": {
+     "docs": 12,
+     "field_f1": 0.9572,
+     "line_item_f1": 0.971,
+     "amount_accuracy": 0.9437
+    },
+    "date_format_trap": {
+     "docs": 22,
+     "field_f1": 0.955,
+     "line_item_f1": 0.9636,
+     "amount_accuracy": 0.9298
+    },
+    "discount": {
+     "docs": 16,
+     "field_f1": 0.9711,
+     "line_item_f1": 0.9814,
+     "amount_accuracy": 0.9634
+    },
+    "duplicate_line_items": {
+     "docs": 12,
+     "field_f1": 0.9295,
+     "line_item_f1": 0.9935,
+     "amount_accuracy": 0.9872
+    },
+    "faded_thermal": {
+     "docs": 10,
+     "field_f1": 0.9574,
+     "line_item_f1": 0.9815,
+     "amount_accuracy": 0.9455
+    },
+    "handwritten_note": {
+     "docs": 12,
+     "field_f1": 0.936,
+     "line_item_f1": 0.9771,
+     "amount_accuracy": 0.9846
+    },
+    "handwritten_signature": {
+     "docs": 16,
+     "field_f1": 0.9568,
+     "line_item_f1": 0.9625,
+     "amount_accuracy": 0.9506
+    },
+    "handwritten_tip": {
+     "docs": 10,
+     "field_f1": 0.908,
+     "line_item_f1": 0.9818,
+     "amount_accuracy": 0.9643
+    },
+    "long_numbers": {
+     "docs": 10,
+     "field_f1": 0.8585,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "low_contrast": {
+     "docs": 10,
+     "field_f1": 0.9854,
+     "line_item_f1": 0.9903,
+     "amount_accuracy": 0.9808
+    },
+    "multi_currency": {
+     "docs": 45,
+     "field_f1": 0.9685,
+     "line_item_f1": 0.967,
+     "amount_accuracy": 0.944
+    },
+    "negative_credit_line": {
+     "docs": 11,
+     "field_f1": 0.9876,
+     "line_item_f1": 0.9836,
+     "amount_accuracy": 0.9516
+    },
+    "noise_blur_jpeg": {
+     "docs": 16,
+     "field_f1": 0.9798,
+     "line_item_f1": 0.9595,
+     "amount_accuracy": 0.9326
+    },
+    "rounding": {
+     "docs": 10,
+     "field_f1": 0.9763,
+     "line_item_f1": 0.9623,
+     "amount_accuracy": 0.9273
+    },
+    "similar_vendor_names": {
+     "docs": 14,
+     "field_f1": 0.9635,
+     "line_item_f1": 0.9474,
+     "amount_accuracy": 0.9403
+    },
+    "skew_rotation": {
+     "docs": 18,
+     "field_f1": 0.9508,
+     "line_item_f1": 0.9608,
+     "amount_accuracy": 0.9423
+    },
+    "split_table": {
+     "docs": 14,
+     "field_f1": 0.9459,
+     "line_item_f1": 0.9889,
+     "amount_accuracy": 0.9889
+    },
+    "stamp_overlapping_total": {
+     "docs": 12,
+     "field_f1": 0.9249,
+     "line_item_f1": 0.9833,
+     "amount_accuracy": 0.9833
+    },
+    "tax_discrepancy": {
+     "docs": 9,
+     "field_f1": 0.9841,
+     "line_item_f1": 0.9592,
+     "amount_accuracy": 0.9216
+    }
+   }
+  },
+  "indra": {
+   "overall": 94.38,
+   "ci95": [
+    91.53,
+    96.69
+   ],
+   "field_f1": 0.9376,
+   "item_f1": 0.9574,
+   "amount_acc": 0.9328,
+   "math_pass": {
+    "checked": 89,
+    "passed": 79,
+    "pass_rate": 0.8876
+   },
+   "by_category": {
+    "bill": {
+     "field_f1": 0.9716,
+     "item_f1": 1.0,
+     "amount_acc": 1.0
+    },
+    "invoice": {
+     "field_f1": 0.9642,
+     "item_f1": 0.9973,
+     "amount_acc": 0.9947
+    },
+    "receipt": {
+     "field_f1": 0.8507,
+     "item_f1": 0.862,
+     "amount_acc": 0.795
+    }
+   },
+   "by_edge_tag": {
+    "creases": {
+     "docs": 12,
+     "field_f1": 0.9012,
+     "line_item_f1": 0.8872,
+     "amount_accuracy": 0.831
+    },
+    "date_format_trap": {
+     "docs": 22,
+     "field_f1": 0.9067,
+     "line_item_f1": 0.9507,
+     "amount_accuracy": 0.9298
+    },
+    "discount": {
+     "docs": 16,
+     "field_f1": 0.9554,
+     "line_item_f1": 0.9939,
+     "amount_accuracy": 0.9878
+    },
+    "duplicate_line_items": {
+     "docs": 12,
+     "field_f1": 0.8926,
+     "line_item_f1": 0.9605,
+     "amount_accuracy": 0.9359
+    },
+    "faded_thermal": {
+     "docs": 10,
+     "field_f1": 0.791,
+     "line_item_f1": 0.7475,
+     "amount_accuracy": 0.6727
+    },
+    "handwritten_note": {
+     "docs": 12,
+     "field_f1": 0.8952,
+     "line_item_f1": 0.9206,
+     "amount_accuracy": 0.8923
+    },
+    "handwritten_signature": {
+     "docs": 16,
+     "field_f1": 0.8626,
+     "line_item_f1": 0.7972,
+     "amount_accuracy": 0.7037
+    },
+    "handwritten_tip": {
+     "docs": 10,
+     "field_f1": 0.7205,
+     "line_item_f1": 0.7292,
+     "amount_accuracy": 0.625
+    },
+    "long_numbers": {
+     "docs": 10,
+     "field_f1": 0.8038,
+     "line_item_f1": 0.8791,
+     "amount_accuracy": 0.8333
+    },
+    "low_contrast": {
+     "docs": 10,
+     "field_f1": 0.9417,
+     "line_item_f1": 0.9903,
+     "amount_accuracy": 0.9808
+    },
+    "multi_currency": {
+     "docs": 45,
+     "field_f1": 0.9312,
+     "line_item_f1": 0.9649,
+     "amount_accuracy": 0.9483
+    },
+    "negative_credit_line": {
+     "docs": 11,
+     "field_f1": 0.9623,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "noise_blur_jpeg": {
+     "docs": 16,
+     "field_f1": 0.9395,
+     "line_item_f1": 0.9829,
+     "amount_accuracy": 0.9663
+    },
+    "rounding": {
+     "docs": 10,
+     "field_f1": 0.867,
+     "line_item_f1": 0.8515,
+     "amount_accuracy": 0.7818
+    },
+    "similar_vendor_names": {
+     "docs": 14,
+     "field_f1": 0.9184,
+     "line_item_f1": 0.9291,
+     "amount_accuracy": 0.8806
+    },
+    "skew_rotation": {
+     "docs": 18,
+     "field_f1": 0.8466,
+     "line_item_f1": 0.8673,
+     "amount_accuracy": 0.8173
+    },
+    "split_table": {
+     "docs": 14,
+     "field_f1": 0.9428,
+     "line_item_f1": 0.948,
+     "amount_accuracy": 0.9111
+    },
+    "stamp_overlapping_total": {
+     "docs": 12,
+     "field_f1": 0.9183,
+     "line_item_f1": 0.9483,
+     "amount_accuracy": 0.9167
+    },
+    "tax_discrepancy": {
+     "docs": 9,
+     "field_f1": 0.9405,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    }
+   }
+  },
+  "agentic": {
+   "overall": 99.34,
+   "ci95": [
+    99.02,
+    99.62
+   ],
+   "field_f1": 0.9869,
+   "item_f1": 1.0,
+   "amount_acc": 1.0,
+   "math_pass": {
+    "checked": 100,
+    "passed": 77,
+    "pass_rate": 0.77
+   },
+   "by_category": {
+    "bill": {
+     "field_f1": 0.9851,
+     "item_f1": 1.0,
+     "amount_acc": 1.0
+    },
+    "invoice": {
+     "field_f1": 0.9822,
+     "item_f1": 1.0,
+     "amount_acc": 1.0
+    },
+    "receipt": {
+     "field_f1": 0.9965,
+     "item_f1": 1.0,
+     "amount_acc": 1.0
+    }
+   },
+   "by_edge_tag": {
+    "creases": {
+     "docs": 12,
+     "field_f1": 0.969,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "date_format_trap": {
+     "docs": 22,
+     "field_f1": 0.9872,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "discount": {
+     "docs": 16,
+     "field_f1": 0.9267,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "duplicate_line_items": {
+     "docs": 12,
+     "field_f1": 0.9839,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "faded_thermal": {
+     "docs": 10,
+     "field_f1": 1.0,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "handwritten_note": {
+     "docs": 12,
+     "field_f1": 1.0,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "handwritten_signature": {
+     "docs": 16,
+     "field_f1": 0.9939,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "handwritten_tip": {
+     "docs": 10,
+     "field_f1": 1.0,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "long_numbers": {
+     "docs": 10,
+     "field_f1": 0.9817,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "low_contrast": {
+     "docs": 10,
+     "field_f1": 1.0,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "multi_currency": {
+     "docs": 45,
+     "field_f1": 0.9855,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "negative_credit_line": {
+     "docs": 11,
+     "field_f1": 0.9835,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "noise_blur_jpeg": {
+     "docs": 16,
+     "field_f1": 0.977,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "rounding": {
+     "docs": 10,
+     "field_f1": 0.9906,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "similar_vendor_names": {
+     "docs": 14,
+     "field_f1": 0.9868,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "skew_rotation": {
+     "docs": 18,
+     "field_f1": 0.9892,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "split_table": {
+     "docs": 14,
+     "field_f1": 0.9868,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "stamp_overlapping_total": {
+     "docs": 12,
+     "field_f1": 0.9846,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    },
+    "tax_discrepancy": {
+     "docs": 9,
+     "field_f1": 0.9895,
+     "line_item_f1": 1.0,
+     "amount_accuracy": 1.0
+    }
+   }
+  }
+ },
+ "pairwise": {
+  "ocria - indra": {
+   "diff": 2.51,
+   "ci95": [
+    0.27,
+    5.25
+   ],
+   "p_a_gt_b": 0.9876
+  },
+  "ocria - agentic": {
+   "diff": -2.45,
+   "ci95": [
+    -3.38,
+    -1.6
+   ],
+   "p_a_gt_b": 0.0
+  },
+  "indra - agentic": {
+   "diff": -4.96,
+   "ci95": [
+    -7.87,
+    -2.58
+   ],
+   "p_a_gt_b": 0.0
+  }
+ }
+}

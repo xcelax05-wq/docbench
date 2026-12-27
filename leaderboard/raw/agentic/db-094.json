@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1171,
+  "completion_tokens": 1228,
+  "total_tokens": 2399,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1004
+  }
+ },
+ "content": "{\"vendor\":\"M\u00dcLLER BAU GMBH\",\"customer\":\"David Chen\",\"doc_number\":\"RCP-2026-8306\",\"date\":\"2026-01-29\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Masala dosa\",\"qty\":3.5,\"unit_price\":5.21,\"amount\":18.24},{\"description\":\"Masala chai\",\"qty\":4,\"unit_price\":52.88,\"amount\":211.52},{\"description\":\"Filter coffee\",\"qty\":2.5,\"unit_price\":76.64,\"amount\":191.6},{\"description\":\"Taxi fare, airport run\",\"qty\":3.5,\"unit_price\":23.84,\"amount\":83.44},{\"description\":\"Notebook A5 ruled\",\"qty\":4,\"unit_price\":8.38,\"amount\":33.52}],\"subtotal\":538.32,\"discount\":null,\"tax_total\":44.41,\"total\":582.75,\"amount_paid\":641.03,\"balance\":0}",
+ "latency_s": 8.97,
+ "attempt": 1
+}

@@ -1,0 +1,53 @@
+{
+  "doc_id": "db-056",
+  "vendor": "Metro Mobile Services",
+  "customer": "Tom Okafor",
+  "doc_number": "BILL-2026-1057",
+  "date": "2026-03-30",
+  "due_date": "2026-04-29",
+  "currency": "INR",
+  "subtotal": 71984.81,
+  "tax_total": 8638.18,
+  "rounding_adjustment": 0.01,
+  "amount_paid": 40316.5,
+  "balance": 40316.5,
+  "total": 80633.0,
+  "line_items": [
+    {
+      "description": "Waste collection, weekly",
+      "qty": 4.0,
+      "unit_price": 1740.66,
+      "amount": 6962.64
+    },
+    {
+      "description": "Sewerage services charge",
+      "qty": 4.0,
+      "unit_price": 867.51,
+      "amount": 3470.04
+    },
+    {
+      "description": "Line rental, monthly",
+      "qty": 6.0,
+      "unit_price": 1215.1,
+      "amount": 7290.6
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 58.0,
+      "unit_price": 24.32,
+      "amount": 1410.56
+    },
+    {
+      "description": "Water consumption (m3)",
+      "qty": 226.0,
+      "unit_price": 242.58,
+      "amount": 54823.08
+    },
+    {
+      "description": "Credit: service outage refund",
+      "qty": 1.0,
+      "unit_price": -1972.11,
+      "amount": -1972.11
+    }
+  ]
+}

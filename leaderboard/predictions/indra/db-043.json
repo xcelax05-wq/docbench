@@ -1,0 +1,46 @@
+{
+  "doc_id": "db-043",
+  "vendor": "Müller Bau GmbH",
+  "customer": "Bluefin Accounting",
+  "doc_number": "BILL-2026-3209",
+  "date": "2026-07-01",
+  "due_date": "2026-07-15",
+  "currency": "USD",
+  "subtotal": 500.95,
+  "tax_total": 37.57,
+  "amount_paid": 538.52,
+  "balance": 0.0,
+  "total": 538.52,
+  "line_items": [
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 171.0,
+      "unit_price": 0.26,
+      "amount": 44.46
+    },
+    {
+      "description": "Late payment fee",
+      "qty": 2.0,
+      "unit_price": 13.62,
+      "amount": 27.24
+    },
+    {
+      "description": "Waste collection, weekly",
+      "qty": 10.0,
+      "unit_price": 28.26,
+      "amount": 282.6
+    },
+    {
+      "description": "Gas usage (therms)",
+      "qty": 90.0,
+      "unit_price": 1.6,
+      "amount": 144.0
+    },
+    {
+      "description": "Standing charge, daily",
+      "qty": 5.0,
+      "unit_price": 0.53,
+      "amount": 2.65
+    }
+  ]
+}

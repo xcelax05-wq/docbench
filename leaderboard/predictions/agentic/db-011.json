@@ -1,0 +1,59 @@
+{
+ "vendor": "Brightpath Tutoring",
+ "customer": "Priya Nair",
+ "doc_number": "INV-20261119-17629745-7",
+ "date": "2026-11-19",
+ "due_date": "2026-11-26",
+ "currency": "USD",
+ "line_items": [
+  {
+   "description": "Replacement laptop batteries",
+   "qty": 3400,
+   "unit_price": 69.86,
+   "amount": 237524.0
+  },
+  {
+   "description": "Printer paper A4, box of 5 reams",
+   "qty": 1,
+   "unit_price": 49.17,
+   "amount": 49.17
+  },
+  {
+   "description": "Brand identity design package",
+   "qty": 7,
+   "unit_price": 1897.45,
+   "amount": 13282.15
+  },
+  {
+   "description": "Tutoring sessions, mathematics",
+   "qty": 2,
+   "unit_price": 88.9,
+   "amount": 177.8
+  },
+  {
+   "description": "Freight shipping, palletised goods",
+   "qty": 4,
+   "unit_price": 790.87,
+   "amount": 3163.48
+  },
+  {
+   "description": "Translation, technical documents",
+   "qty": 10,
+   "unit_price": 461.14,
+   "amount": 4611.4
+  },
+  {
+   "description": "Consulting services \u2014 strategy workshop",
+   "qty": 12,
+   "unit_price": 459.33,
+   "amount": 5511.96
+  }
+ ],
+ "subtotal": 264319.96,
+ "discount": null,
+ "tax_total": 26432.0,
+ "total": 290751.96,
+ "amount_paid": 290751.96,
+ "balance": 0.0,
+ "doc_id": "db-011"
+}

@@ -1,0 +1,41 @@
+{
+  "doc_id": "db-044",
+  "vendor": "Northgate Gas Supply",
+  "customer": "Meera Krishnan",
+  "doc_number": "BILL-2026-9043",
+  "date": "2026-08-26",
+  "due_date": "2026-09-25",
+  "currency": "INR",
+  "subtotal": 46541.13,
+  "discount": 4654.11,
+  "tax_total": 7539.66,
+  "amount_paid": 0.0,
+  "balance": 49426.68,
+  "total": 49426.68,
+  "line_items": [
+    {
+      "description": "Solar export credit adjustment",
+      "qty": 1.0,
+      "unit_price": 2821.01,
+      "amount": 2821.01
+    },
+    {
+      "description": "Late payment fee",
+      "qty": 4.0,
+      "unit_price": 519.41,
+      "amount": 2077.64
+    },
+    {
+      "description": "Line rental, monthly",
+      "qty": 2.0,
+      "unit_price": 860.44,
+      "amount": 1720.88
+    },
+    {
+      "description": "Water consumption (m³)",
+      "qty": 240.0,
+      "unit_price": 166.34,
+      "amount": 39921.6
+    }
+  ]
+}

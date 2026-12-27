@@ -1,0 +1,51 @@
+{
+  "doc_id": "db-025",
+  "vendor": "VERTEX OFFICE GOODS",
+  "customer": "Tom Okafor Currency: USD",
+  "doc_number": "RCP-2026-7618",
+  "date": "2026-10-03",
+  "currency": "USD",
+  "subtotal": 112.29,
+  "tax_total": 0.0,
+  "amount_paid": 112.29,
+  "balance": 0.0,
+  "total": 112.29,
+  "line_items": [
+    {
+      "description": "Sushi platter, 12 pieces",
+      "qty": 1.0,
+      "unit_price": 20.91,
+      "amount": 20.91
+    },
+    {
+      "description": "Flat white coffee",
+      "qty": 2.5,
+      "unit_price": 5.27,
+      "amount": 13.18
+    },
+    {
+      "description": "Sourdough loaf",
+      "qty": 3.0,
+      "unit_price": 5.76,
+      "amount": 17.28
+    },
+    {
+      "description": "Chicken burger meal",
+      "qty": 4.0,
+      "unit_price": 9.98,
+      "amount": 39.92
+    },
+    {
+      "description": "Sourdough loaf",
+      "qty": 3.0,
+      "unit_price": 5.76,
+      "amount": 17.28
+    },
+    {
+      "description": "Mineral water 500ml",
+      "qty": 3.0,
+      "unit_price": 1.24,
+      "amount": 3.72
+    }
+  ]
+}

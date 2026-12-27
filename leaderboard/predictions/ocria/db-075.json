@@ -1,0 +1,50 @@
+{
+  "doc_id": "db-075",
+  "vendor": "CITY BOOKS & STATIONERY",
+  "doc_number": "RCP-2026-9610",
+  "date": "2026-05-19",
+  "currency": "INR",
+  "subtotal": 3307.04,
+  "tax_total": 165.35,
+  "amount_paid": 3472.39,
+  "balance": 0.0,
+  "total": 3472.39,
+  "line_items": [
+    {
+      "description": "Mineral water 500ml",
+      "qty": 1.5,
+      "unit_price": 168.41,
+      "amount": 252.62
+    },
+    {
+      "description": "Flat white coffee",
+      "qty": 2.5,
+      "unit_price": 179.54,
+      "amount": 448.85
+    },
+    {
+      "description": "Caesar salad bowl",
+      "qty": 1.0,
+      "unit_price": 763.11,
+      "amount": 763.11
+    },
+    {
+      "description": "Masala dosa",
+      "qty": 2.0,
+      "unit_price": 220.22,
+      "amount": 440.44
+    },
+    {
+      "description": "Masala chai",
+      "qty": 2.5,
+      "unit_price": 18.07,
+      "amount": 224.61
+    },
+    {
+      "description": "Sourdough loaf",
+      "qty": 3.0,
+      "unit_price": 377.41,
+      "amount": 1132.23
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1394,
+  "completion_tokens": 2402,
+  "total_tokens": 3796,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2125
+  }
+ },
+ "content": "{\"vendor\":\"BURGER BARN\",\"customer\":null,\"doc_number\":\"RCP-2026-3239\",\"date\":\"2026-06-02\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Sushi platter, 12 pieces\",\"qty\":2,\"unit_price\":30.92,\"amount\":61.84},{\"description\":\"Paneer tikka starter\",\"qty\":2.5,\"unit_price\":7.50,\"amount\":18.75},{\"description\":\"Notebook A5 ruled\",\"qty\":4,\"unit_price\":7.28,\"amount\":29.12},{\"description\":\"Mineral water 500ml\",\"qty\":1,\"unit_price\":3.06,\"amount\":3.06},{\"description\":\"Filter coffee\",\"qty\":3,\"unit_price\":75.00,\"amount\":225.00},{\"description\":\"USB-C cable 1m\",\"qty\":2.5,\"unit_price\":18.60,\"amount\":46.50},{\"description\":\"Paneer tikka starter\",\"qty\":2.5,\"unit_price\":7.50,\"amount\":18.75}],\"subtotal\":403.02,\"discount\":null,\"tax_total\":33.25,\"total\":438.77,\"amount_paid\":526.52,\"balance\":0}",
+ "latency_s": 13.96,
+ "attempt": 1
+}

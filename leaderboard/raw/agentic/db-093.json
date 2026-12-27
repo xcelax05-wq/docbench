@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1150,
+  "completion_tokens": 496,
+  "total_tokens": 1646,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 303
+  }
+ },
+ "content": "{\"vendor\":\"BLOOM FLORIST\",\"customer\":\"Priya Nair\",\"doc_number\":\"RCP-2026-7882\",\"date\":\"2026-02-01\",\"due_date\":null,\"currency\":\"EUR\",\"line_items\":[{\"description\":\"Brake pad replacement\",\"qty\":3,\"unit_price\":98.24,\"amount\":294.72},{\"description\":\"Filter coffee\",\"qty\":2,\"unit_price\":83.02,\"amount\":166.04},{\"description\":\"Masala chai\",\"qty\":3.5,\"unit_price\":64.46,\"amount\":225.61},{\"description\":\"Chicken burger meal\",\"qty\":2,\"unit_price\":9.93,\"amount\":19.86}],\"subtotal\":706.23,\"discount\":null,\"tax_total\":141.25,\"total\":847.50,\"amount_paid\":847.50,\"balance\":0.00}",
+ "latency_s": 5.45,
+ "attempt": 1
+}

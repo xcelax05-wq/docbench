@@ -36,7 +36,7 @@ mini100/
 | `currency` | string | ISO code: `USD` `EUR` `GBP` `INR` |
 | `line_items` | array | `{description, qty, unit_price, amount}` as printed; credit lines have negative `unit_price`/`amount` |
 | `subtotal` | number | printed subtotal |
-| `discount` | number \| null | printed discount amount; null when no discount line is printed |
+| `discount` | number \| null | discount amount as a **positive magnitude** (the document prints it as `-$24.20`; ground truth stores `24.20`); null when no discount line is printed |
 | `tax_total` | number | printed tax amount |
 | `total` | number | **printed** total (see truth rule below) |
 | `amount_paid` | number | printed amount paid; on handwritten-tip receipts, the handwritten total incl. tip |
@@ -61,6 +61,11 @@ this, and silently "fixing" the total is scored as an error. Everywhere else,
 arithmetic is validated: `amount = qty × unit_price`,
 `subtotal = Σ amounts`, and
 `total = subtotal − discount + tax_total + rounding_adjustment`.
+
+Sign convention: `discount` is always a positive magnitude in ground truth and
+predictions, even though it is printed with a leading minus. Emitting the printed
+negative value is scored as a miss (this is exactly what a VLM row on our
+leaderboard did — see `../LEADERBOARD.md` finding 1).
 
 Handwritten tips: `total` stays the printed total; the tip is in
 `handwritten_tip` and `amount_paid = total + tip`.

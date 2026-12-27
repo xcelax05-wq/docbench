@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1087,
+  "completion_tokens": 482,
+  "total_tokens": 1569,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 314
+  }
+ },
+ "content": "{\"vendor\":\"BAKERY SONNENSCHEIN\",\"customer\":null,\"doc_number\":\"RCP-2026-3753\",\"date\":\"2026-11-08\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Croissant, butter\",\"qty\":1,\"unit_price\":4.35,\"amount\":4.35},{\"description\":\"Room night, double\",\"qty\":0.75,\"unit_price\":218.17,\"amount\":163.63},{\"description\":\"Masala chai\",\"qty\":3,\"unit_price\":61.08,\"amount\":183.24}],\"subtotal\":351.22,\"discount\":null,\"tax_total\":17.56,\"total\":368.78,\"amount_paid\":368.78,\"balance\":0}",
+ "latency_s": 5.05,
+ "attempt": 1
+}

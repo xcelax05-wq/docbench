@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 645,
+  "total_tokens": 2038,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 372
+  }
+ },
+ "content": "{\"vendor\":\"Casa Verde Catering\",\"customer\":\"Nina Petrova\",\"doc_number\":\"INV-2026-3107\",\"date\":\"2026-01-06\",\"due_date\":\"2026-02-05\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Printer paper A4, box of 5 reams\",\"qty\":3.5,\"unit_price\":28.70,\"amount\":100.45},{\"description\":\"Translation, technical documents\",\"qty\":7,\"unit_price\":333.93,\"amount\":2337.51},{\"description\":\"Cloud hosting \u2014 monthly plan\",\"qty\":10,\"unit_price\":388.37,\"amount\":3883.70},{\"description\":\"Replacement laptop batteries\",\"qty\":8,\"unit_price\":133.82,\"amount\":1070.56},{\"description\":\"Web design and development (hourly)\",\"qty\":0.75,\"unit_price\":142.25,\"amount\":106.69},{\"description\":\"Network switch 24-port gigabit\",\"qty\":3,\"unit_price\":210.65,\"amount\":631.95}],\"subtotal\":8130.86,\"discount\":null,\"tax_total\":609.81,\"total\":8740.67,\"amount_paid\":8740.67,\"balance\":0.00}",
+ "latency_s": 9.17,
+ "attempt": 1
+}

@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 471,
+  "total_tokens": 1864,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 293
+  }
+ },
+ "content": "{\"vendor\":\"M\u00fcller Bau GmbH\",\"customer\":\"Silverline Events\",\"doc_number\":\"INV-2026-5659\",\"date\":\"2026-11-08\",\"due_date\":\"2026-12-08\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Cloud hosting \u2014 monthly plan\",\"qty\":1,\"unit_price\":339.77,\"amount\":339.77},{\"description\":\"Translation, technical documents\",\"qty\":2,\"unit_price\":594.47,\"amount\":1188.94},{\"description\":\"Legal review of supplier contract\",\"qty\":4,\"unit_price\":1367.72,\"amount\":5470.88}],\"subtotal\":6999.59,\"discount\":null,\"tax_total\":349.98,\"total\":7349.57,\"amount_paid\":0.00,\"balance\":7349.57}",
+ "latency_s": 6.19,
+ "attempt": 1
+}

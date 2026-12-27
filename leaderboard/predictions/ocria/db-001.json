@@ -1,0 +1,58 @@
+{
+  "doc_id": "db-001",
+  "vendor": "Metro Water Authority",
+  "customer": "Claire Dubois",
+  "doc_number": "BILL-2026-4235",
+  "date": "2026-02-23",
+  "due_date": "2026-03-02",
+  "currency": "USD",
+  "subtotal": 828.75,
+  "tax_total": 68.37,
+  "amount_paid": 0.0,
+  "balance": 897.12,
+  "total": 897.12,
+  "line_items": [
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 2.0,
+      "unit_price": 43.61,
+      "amount": 87.22
+    },
+    {
+      "description": "Equipment rental — router",
+      "qty": 2.0,
+      "unit_price": 14.85,
+      "amount": 29.7
+    },
+    {
+      "description": "Solar export credit adjustment",
+      "qty": 6.0,
+      "unit_price": 44.11,
+      "amount": 264.66
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 533.0,
+      "unit_price": 0.24,
+      "amount": 127.92
+    },
+    {
+      "description": "Sewerage services charge",
+      "qty": 9.0,
+      "unit_price": 31.88,
+      "amount": 286.92
+    },
+    {
+      "description": "Line rental, monthly",
+      "qty": 4.0,
+      "unit_price": 23.64,
+      "amount": 94.56
+    },
+    {
+      "description": "Credit: service outage refund",
+      "qty": 1.0,
+      "unit_price": -62.23,
+      "amount": -62.23
+    }
+  ]
+}

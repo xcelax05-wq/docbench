@@ -1,0 +1,41 @@
+{
+  "doc_id": "db-047",
+  "vendor": "Thames Water Utilities",
+  "customer": "Omar Haddad",
+  "doc_number": "BILL-2026-2728",
+  "date": "2026-09-11",
+  "due_date": "2026-10-11",
+  "currency": "EUR",
+  "subtotal": 2041.47,
+  "discount": 102.07,
+  "tax_total": 193.94,
+  "amount_paid": 0.0,
+  "balance": 2133.34,
+  "total": 2133.34,
+  "line_items": [
+    {
+      "description": "Solar export credit adjustment",
+      "qty": 6.0,
+      "unit_price": 46.27,
+      "amount": 277.62
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 78.0,
+      "unit_price": 0.15,
+      "amount": 11.7
+    },
+    {
+      "description": "Water consumption (m3 )",
+      "qty": 488.0,
+      "unit_price": 3.4,
+      "amount": 1659.2
+    },
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 5.0,
+      "unit_price": 18.59,
+      "amount": 92.95
+    }
+  ]
+}

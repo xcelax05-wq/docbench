@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 714,
+  "total_tokens": 2107,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 461
+  }
+ },
+ "content": "{\"vendor\":\"Punjab Power Distribution\",\"customer\":\"Ben Hartley\",\"doc_number\":\"BILL-2026-4085\",\"date\":\"2026-11-15\",\"due_date\":\"2026-11-29\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Line rental, monthly\",\"qty\":6,\"unit_price\":13.48,\"amount\":80.88},{\"description\":\"Late payment fee\",\"qty\":7,\"unit_price\":21.78,\"amount\":152.46},{\"description\":\"Waste collection, weekly\",\"qty\":2,\"unit_price\":10.88,\"amount\":21.76},{\"description\":\"Water consumption (m\u00b3)\",\"qty\":50,\"unit_price\":3.19,\"amount\":159.50},{\"description\":\"Electricity usage (kWh)\",\"qty\":231,\"unit_price\":0.19,\"amount\":43.89},{\"description\":\"Gas usage (therms)\",\"qty\":206,\"unit_price\":2.27,\"amount\":467.62}],\"subtotal\":926.11,\"discount\":null,\"tax_total\":0.00,\"total\":926.11,\"amount_paid\":0.00,\"balance\":926.11}",
+ "latency_s": 5.9,
+ "attempt": 1
+}

@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 509,
+  "total_tokens": 1902,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 298
+  }
+ },
+ "content": "{\"vendor\":\"Northgate Gas Supply\",\"customer\":\"Meera Krishnan\",\"doc_number\":\"BILL-2026-9043\",\"date\":\"2026-08-26\",\"due_date\":\"2026-09-25\",\"currency\":\"INR\",\"line_items\":[{\"description\":\"Solar export credit adjustment\",\"qty\":1,\"unit_price\":2821.01,\"amount\":2821.01},{\"description\":\"Late payment fee\",\"qty\":4,\"unit_price\":519.41,\"amount\":2077.64},{\"description\":\"Line rental, monthly\",\"qty\":2,\"unit_price\":860.44,\"amount\":1720.88},{\"description\":\"Water consumption (m\u00b3)\",\"qty\":240,\"unit_price\":166.34,\"amount\":39921.60}],\"subtotal\":46541.13,\"discount\":-4654.11,\"tax_total\":7539.66,\"total\":49426.68,\"amount_paid\":0.00,\"balance\":49426.68}",
+ "latency_s": 5.36,
+ "attempt": 1
+}

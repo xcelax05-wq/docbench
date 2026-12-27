@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 443,
+  "total_tokens": 1836,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 211
+  }
+ },
+ "content": "{\"vendor\":\"Municipal Waste Services\",\"customer\":\"Mehta & Sons Exports\",\"doc_number\":\"BILL-2026-4147\",\"date\":\"2026-02-02\",\"due_date\":\"2026-03-04\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Gas usage (therms)\",\"qty\":374,\"unit_price\":0.83,\"amount\":310.42},{\"description\":\"Sewerage services charge\",\"qty\":12,\"unit_price\":19.06,\"amount\":228.72},{\"description\":\"Waste collection, weekly\",\"qty\":12,\"unit_price\":19.36,\"amount\":232.32},{\"description\":\"Late payment fee\",\"qty\":8,\"unit_price\":12.21,\"amount\":97.68},{\"description\":\"Water consumption (m\u00b3)\",\"qty\":146,\"unit_price\":2.87,\"amount\":419.02}],\"subtotal\":1288.16,\"discount\":null,\"tax_total\":0.00,\"total\":1288.16,\"amount_paid\":1288.16,\"balance\":0.00}",
+ "latency_s": 5.92,
+ "attempt": 1
+}

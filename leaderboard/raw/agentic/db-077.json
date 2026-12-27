@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 593,
+  "total_tokens": 1986,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 322
+  }
+ },
+ "content": "{\"vendor\":\"Brightpath Tutoring\",\"customer\":\"Thameside Restaurants Ltd\",\"doc_number\":\"INV-2026-9170\",\"date\":\"2026-08-09\",\"due_date\":\"2026-08-23\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Software licence, annual seat\",\"qty\":2.5,\"unit_price\":687.13,\"amount\":1717.83},{\"description\":\"Landscaping maintenance, monthly\",\"qty\":7,\"unit_price\":582.95,\"amount\":4080.65},{\"description\":\"Office chairs, ergonomic mesh\",\"qty\":1.5,\"unit_price\":104.17,\"amount\":156.26},{\"description\":\"Legal review of supplier contract\",\"qty\":2,\"unit_price\":1012.63,\"amount\":2025.26},{\"description\":\"Web design and development (hourly)\",\"qty\":2,\"unit_price\":66.43,\"amount\":132.86},{\"description\":\"Network switch 24-port gigabit\",\"qty\":5,\"unit_price\":283.03,\"amount\":1415.15}],\"subtotal\":9528.01,\"discount\":null,\"tax_total\":786.06,\"total\":10314.07,\"amount_paid\":10314.07,\"balance\":0}",
+ "latency_s": 6.75,
+ "attempt": 1
+}

@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 589,
+  "total_tokens": 1982,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 360
+  }
+ },
+ "content": "{\"vendor\":\"Metro Mobile Services\",\"customer\":\"Northgate Logistics\",\"doc_number\":\"BILL-2026-7907\",\"date\":\"2026-01-02\",\"due_date\":\"2026-02-01\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Line rental, monthly\",\"qty\":3,\"unit_price\":28.75,\"amount\":86.25},{\"description\":\"Sewerage services charge\",\"qty\":7,\"unit_price\":30.74,\"amount\":215.18},{\"description\":\"Late payment fee\",\"qty\":0.5,\"unit_price\":17.50,\"amount\":8.75},{\"description\":\"Solar export credit adjustment\",\"qty\":1,\"unit_price\":43.81,\"amount\":43.81},{\"description\":\"Credit: service outage refund\",\"qty\":1,\"unit_price\":-12.87,\"amount\":-12.87}],\"subtotal\":341.12,\"discount\":-17.06,\"tax_total\":32.41,\"total\":356.47,\"amount_paid\":0.00,\"balance\":356.47}",
+ "latency_s": 5.66,
+ "attempt": 1
+}

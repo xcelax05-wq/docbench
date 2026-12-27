@@ -1,0 +1,45 @@
+{
+  "doc_id": "db-083",
+  "vendor": "THAMES PRINTING SERVICES",
+  "customer": "Lucas Meyer Currency: USD",
+  "doc_number": "RCP-2026-7368",
+  "date": "2026-06-09",
+  "currency": "USD",
+  "subtotal": 210.89,
+  "tax_total": 21.09,
+  "amount_paid": 231.98,
+  "balance": 0.0,
+  "total": 231.98,
+  "line_items": [
+    {
+      "description": "Paracetamol 500mg x24",
+      "qty": 3.0,
+      "unit_price": 8.1,
+      "amount": 24.3
+    },
+    {
+      "description": "Masala chai",
+      "qty": 3.0,
+      "unit_price": 35.58,
+      "amount": 106.74
+    },
+    {
+      "description": "Flat white coffee",
+      "qty": 4.0,
+      "unit_price": 4.63,
+      "amount": 18.52
+    },
+    {
+      "description": "Masala dosa",
+      "qty": 1.0,
+      "unit_price": 3.01,
+      "amount": 3.01
+    },
+    {
+      "description": "Caesar salad bowl",
+      "qty": 4.0,
+      "unit_price": 14.58,
+      "amount": 58.32
+    }
+  ]
+}

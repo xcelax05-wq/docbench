@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1192,
+  "completion_tokens": 1048,
+  "total_tokens": 2240,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 772
+  }
+ },
+ "content": "{\"vendor\":\"HOTEL LINDENHOF\",\"customer\":\"Jordan Ellis\",\"doc_number\":\"RCP-2026-1886\",\"date\":\"2026-04-22\",\"due_date\":null,\"currency\":\"GBP\",\"line_items\":[{\"description\":\"USB-C cable 1m\",\"qty\":3,\"unit_price\":8.09,\"amount\":24.27},{\"description\":\"Brake pad replacement\",\"qty\":1,\"unit_price\":80.98,\"amount\":80.98},{\"description\":\"Chicken burger meal\",\"qty\":3,\"unit_price\":11.87,\"amount\":35.61},{\"description\":\"Room night, double\",\"qty\":3,\"unit_price\":145.73,\"amount\":437.19},{\"description\":\"Bouquet, seasonal flowers\",\"qty\":2,\"unit_price\":35.50,\"amount\":71.00},{\"description\":\"Sushi platter, 12 pieces\",\"qty\":4,\"unit_price\":15.40,\"amount\":61.60},{\"description\":\"Masala chai\",\"qty\":2,\"unit_price\":41.77,\"amount\":83.54}],\"subtotal\":794.19,\"discount\":null,\"tax_total\":158.84,\"total\":953.03,\"amount_paid\":1095.98,\"balance\":0}",
+ "latency_s": 7.71,
+ "attempt": 1
+}

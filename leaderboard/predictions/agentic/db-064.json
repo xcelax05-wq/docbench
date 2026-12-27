@@ -1,0 +1,53 @@
+{
+ "vendor": "M\u00fcller Bau GmbH",
+ "customer": "Priya Nair",
+ "doc_number": "INV-2026-2970",
+ "date": "2026-01-17",
+ "due_date": "2026-02-01",
+ "currency": "USD",
+ "line_items": [
+  {
+   "description": "Tutoring sessions, mathematics",
+   "qty": 9,
+   "unit_price": 83.72,
+   "amount": 753.48
+  },
+  {
+   "description": "Freight shipping, palletised goods",
+   "qty": 0.75,
+   "unit_price": 531.56,
+   "amount": 398.67
+  },
+  {
+   "description": "Network switch 24-port gigabit",
+   "qty": 5,
+   "unit_price": 612.08,
+   "amount": 3060.4
+  },
+  {
+   "description": "Consulting services \u2014 strategy workshop",
+   "qty": 3.5,
+   "unit_price": 785.14,
+   "amount": 2747.99
+  },
+  {
+   "description": "Translation, technical documents",
+   "qty": 4,
+   "unit_price": 557.29,
+   "amount": 2229.16
+  },
+  {
+   "description": "Brand identity design package",
+   "qty": 10,
+   "unit_price": 1978.61,
+   "amount": 19786.1
+  }
+ ],
+ "subtotal": 28975.8,
+ "discount": null,
+ "tax_total": 0.0,
+ "total": 28975.8,
+ "amount_paid": 0.0,
+ "balance": 28975.8,
+ "doc_id": "db-064"
+}

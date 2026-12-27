@@ -1,0 +1,42 @@
+{
+  "doc_id": "db-091",
+  "vendor": "Clearwave Telecom",
+  "customer": "Jordan Ellis",
+  "doc_number": "BILL-2026-2579",
+  "date": "2026-06-21",
+  "due_date": "2026-07-05",
+  "currency": "INR",
+  "subtotal": 138562.99,
+  "discount": 20784.45,
+  "tax_total": 21200.14,
+  "rounding_adjustment": 0.02,
+  "amount_paid": 138988.7,
+  "balance": 0.0,
+  "total": 138988.7,
+  "line_items": [
+    {
+      "description": "Late payment fee",
+      "qty": 11.0,
+      "unit_price": 965.84,
+      "amount": 10624.24
+    },
+    {
+      "description": "Equipment rental — router",
+      "qty": 12.0,
+      "unit_price": 272.93,
+      "amount": 3275.16
+    },
+    {
+      "description": "Waste collection, weekly",
+      "qty": 6.0,
+      "unit_price": 1863.44,
+      "amount": 11180.64
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 609.0,
+      "unit_price": 8.77,
+      "amount": 5340.93
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 1172,
+  "total_tokens": 2565,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 948
+  }
+ },
+ "content": "{\"vendor\":\"Harbor Light Studio Ltd\",\"customer\":\"Rahul Mehta\",\"doc_number\":\"INV-20261119-38746321-2\",\"date\":\"2026-11-19\",\"due_date\":\"2026-11-26\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Network switch 24-port gigabit\",\"qty\":6,\"unit_price\":149.15,\"amount\":894.90},{\"description\":\"Landscaping maintenance, monthly\",\"qty\":0.5,\"unit_price\":4273.38,\"amount\":2136.69},{\"description\":\"Software licence, annual seat\",\"qty\":11,\"unit_price\":539.78,\"amount\":5937.58},{\"description\":\"Office chairs, ergonomic mesh\",\"qty\":12,\"unit_price\":356.23,\"amount\":4274.76}],\"subtotal\":13243.93,\"discount\":1324.39,\"tax_total\":1191.95,\"total\":13111.49,\"amount_paid\":0.00,\"balance\":13111.49}",
+ "latency_s": 10.27,
+ "attempt": 1
+}

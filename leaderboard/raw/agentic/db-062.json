@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1294,
+  "completion_tokens": 1039,
+  "total_tokens": 2333,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 858
+  }
+ },
+ "content": "{\"vendor\":\"THE DAILY GRIND CAF\u00c9\",\"customer\":null,\"doc_number\":\"RCP-20260623-10797987-5\",\"date\":\"2026-06-23\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Brake pad replacement\",\"qty\":2372,\"unit_price\":142.09,\"amount\":337037.48},{\"description\":\"Mineral water 500ml\",\"qty\":3.5,\"unit_price\":1.18,\"amount\":4.13},{\"description\":\"Croissant, butter\",\"qty\":0.75,\"unit_price\":2.56,\"amount\":1.92}],\"subtotal\":337043.53,\"discount\":null,\"tax_total\":27806.09,\"total\":364849.62,\"amount_paid\":419577.06,\"balance\":0}",
+ "latency_s": 10.44,
+ "attempt": 1
+}

@@ -1,0 +1,44 @@
+{
+  "doc_id": "db-068",
+  "vendor": "PHARMAPLUS CHEMIST",
+  "doc_number": "RCP-2026-8286",
+  "date": "2026-01-11",
+  "currency": "GBP",
+  "subtotal": 499.72,
+  "tax_total": 24.99,
+  "amount_paid": 524.71,
+  "balance": 0.0,
+  "total": 524.71,
+  "line_items": [
+    {
+      "description": "Masala chai",
+      "qty": 1.0,
+      "unit_price": 36.91,
+      "amount": 36.91
+    },
+    {
+      "description": "Masala dosa",
+      "qty": 4.0,
+      "unit_price": 3.54,
+      "amount": 14.16
+    },
+    {
+      "description": "Engine oil change",
+      "qty": 4.0,
+      "unit_price": 96.13,
+      "amount": 384.52
+    },
+    {
+      "description": "Croissant, butter",
+      "qty": 0.5,
+      "unit_price": 3.26,
+      "amount": 1.63
+    },
+    {
+      "description": "USB-C cable 1m",
+      "qty": 3.0,
+      "unit_price": 19.02,
+      "amount": 57.06
+    }
+  ]
+}

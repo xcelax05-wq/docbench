@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1369,
+  "completion_tokens": 3119,
+  "total_tokens": 4488,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2861
+  }
+ },
+ "content": "{\"vendor\":\"BAKERY SONNENSCHEIN\",\"customer\":null,\"doc_number\":\"RCP-20260808-76201396-1\",\"date\":\"2026-08-02\",\"due_date\":null,\"currency\":\"EUR\",\"line_items\":[{\"description\":\"Flat white coffee\",\"qty\":2,\"unit_price\":156.42,\"amount\":312.84},{\"description\":\"Chicken burger meal\",\"qty\":3,\"unit_price\":11.37,\"amount\":34.11},{\"description\":\"Sushi platter, 12 pieces\",\"qty\":1,\"unit_price\":12.08,\"amount\":12.08},{\"description\":\"Sourdough loaf\",\"qty\":2.5,\"unit_price\":8.11,\"amount\":20.28},{\"description\":\"Paracetamol 500mg x24\",\"qty\":0.5,\"unit_price\":7.51,\"amount\":3.76},{\"description\":\"Masala chai\",\"qty\":0.5,\"unit_price\":69.50,\"amount\":34.75}],\"subtotal\":417.82,\"discount\":null,\"tax_total\":41.78,\"total\":459.60,\"amount_paid\":528.54,\"balance\":0}",
+ "latency_s": 27.62,
+ "attempt": 1
+}

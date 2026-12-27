@@ -44,8 +44,25 @@ python3 grader.py --pred examples/predictions_degraded --gt data/mini100/ground_
 | `grader.py` | MIT-licensed evaluator, stdlib only |
 | `generate_miniset.py` | reproducible seeded generator (Pillow only) |
 | `examples/` | perfect-copy subset + degraded predictions + sample reports |
+| `LEADERBOARD.md` | 3 real rows (VLM + 2 OCR pipelines), bootstrap CIs, per-perturbation breakdown |
+| `leaderboard/` | predictions, reports, timings, runner/bootstrap scripts for every row |
 | `tests/` | unit sanity checks (`python3 -m unittest discover tests`) |
 | `LICENSE-FREE-SET.md` | data CC BY 4.0, code MIT |
+
+Dataset mirror (images + ground truth, viewer): https://huggingface.co/datasets/sasasas635/docbench-mini100
+
+## Leaderboard (mini-100, real runs 2026-12-25/27)
+
+| Pipeline | Overall | 95% CI |
+|---|---|---|
+| 'agentic' combo VLM, direct JSON | **99.34** | [99.02, 99.62] |
+| OCRia-nano + shared parser | **96.89** | [96.06, 97.65] |
+| Indra OCR + shared parser | **94.38** | [91.53, 96.69] |
+
+Finding: the VLM was perfect on 11/12 fields and all 506 line items; its only
+errors were discount values returned negative (printed `-$24.20`) against a
+positive-magnitude schema. State sign conventions in your extraction schema.
+Details: [`LEADERBOARD.md`](LEADERBOARD.md).
 
 ## Paid tiers (not in this repo)
 
@@ -54,6 +71,9 @@ python3 grader.py --pred examples/predictions_degraded --gt data/mini100/ground_
   edge-case distribution at 10× scale, never published, commercial licence.
 - **Custom schema pack — $399–499:** synthetic documents in your exact JSON
   schema / document domain (freight BOLs, medical EOBs, EU VAT invoices…).
+  Send your schema first: **10 free sample documents in your schema within
+  48 hours**, no card, no call — see
+  https://docbench.pages.dev/?utm_source=github&utm_medium=repo&utm_campaign=docbench-launch-2026-12&utm_content=readme#schema-sample
 
 The free mini-set is the funnel: if your extractor survives it, the holdout
 tells you whether that generalizes.

@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1171,
+  "completion_tokens": 692,
+  "total_tokens": 1863,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 445
+  }
+ },
+ "content": "{\"vendor\":\"PHARMAPLUS CHEMIST\",\"customer\":null,\"doc_number\":\"RCP-2026-8286\",\"date\":\"2026-01-11\",\"due_date\":null,\"currency\":\"GBP\",\"line_items\":[{\"description\":\"Masala chai\",\"qty\":1,\"unit_price\":36.91,\"amount\":36.91},{\"description\":\"Masala dosa\",\"qty\":4,\"unit_price\":3.54,\"amount\":14.16},{\"description\":\"Engine oil change\",\"qty\":4,\"unit_price\":96.13,\"amount\":384.52},{\"description\":\"Croissant, butter\",\"qty\":0.5,\"unit_price\":3.26,\"amount\":1.63},{\"description\":\"USB-C cable 1m\",\"qty\":3,\"unit_price\":19.02,\"amount\":57.06},{\"description\":\"Ballpoint pens, pack of 4\",\"qty\":1,\"unit_price\":5.44,\"amount\":5.44}],\"subtotal\":499.72,\"discount\":null,\"tax_total\":24.99,\"total\":524.71,\"amount_paid\":524.71,\"balance\":0}",
+ "latency_s": 6.08,
+ "attempt": 1
+}

@@ -1,0 +1,51 @@
+{
+  "doc_id": "db-036",
+  "vendor": "AUTOCARE GARAGE",
+  "customer": "Priya Nair",
+  "doc_number": "RCP-2026-6916",
+  "date": "2026-04-25",
+  "currency": "USD",
+  "subtotal": 697.66,
+  "tax_total": 34.88,
+  "amount_paid": 732.54,
+  "balance": 0.0,
+  "total": 732.54,
+  "line_items": [
+    {
+      "description": "Bouquet, seasonal flowers",
+      "qty": 1.0,
+      "unit_price": 41.15,
+      "amount": 41.15
+    },
+    {
+      "description": "Chicken burger meal",
+      "qty": 1.0,
+      "unit_price": 10.84,
+      "amount": 10.84
+    },
+    {
+      "description": "Croissant, butter",
+      "qty": 1.5,
+      "unit_price": 2.52,
+      "amount": 3.78
+    },
+    {
+      "description": "Brake pad replacement",
+      "qty": 3.0,
+      "unit_price": 207.82,
+      "amount": 623.46
+    },
+    {
+      "description": "Paneer tikka starter",
+      "qty": 1.0,
+      "unit_price": 7.35,
+      "amount": 7.35
+    },
+    {
+      "description": "Paracetamol 500mg x24",
+      "qty": 4.0,
+      "unit_price": 2.77,
+      "amount": 11.08
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 596,
+  "total_tokens": 1989,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 378
+  }
+ },
+ "content": "{\"vendor\":\"Thames Print Services\",\"customer\":\"Mehta & Sons Exports\",\"doc_number\":\"INV-2026-1048\",\"date\":\"2026-10-17\",\"due_date\":\"2026-10-31\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Network switch 24-port gigabit\",\"qty\":5,\"unit_price\":402.14,\"amount\":2010.70},{\"description\":\"Cloud hosting \u2014 monthly plan\",\"qty\":12,\"unit_price\":498.65,\"amount\":5983.80},{\"description\":\"Cotton fabric rolls, 50m\",\"qty\":7,\"unit_price\":145.30,\"amount\":1017.10},{\"description\":\"Replacement laptop batteries\",\"qty\":0.5,\"unit_price\":134.17,\"amount\":67.09}],\"subtotal\":9078.69,\"discount\":-1815.74,\"tax_total\":726.30,\"total\":7989.25,\"amount_paid\":7989.25,\"balance\":0.00}",
+ "latency_s": 9.19,
+ "attempt": 1
+}

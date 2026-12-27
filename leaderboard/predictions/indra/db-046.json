@@ -1,0 +1,40 @@
+{
+  "doc_id": "db-046",
+  "vendor": "Vertex Office Goods Ltd",
+  "customer": "Quantum Leap Tutoring",
+  "doc_number": "INV-2026-5591",
+  "date": "2026-07-08",
+  "due_date": "2026-08-07",
+  "currency": "INR",
+  "subtotal": 211545.32,
+  "rounding_adjustment": -0.01,
+  "amount_paid": 30.0,
+  "balance": 236930.75,
+  "total": 236930.75,
+  "line_items": [
+    {
+      "description": "Office chairs, ergonomic mesh",
+      "qty": 6.0,
+      "unit_price": 8230.34,
+      "amount": 49382.04
+    },
+    {
+      "description": "Freight shipping, palletised goods",
+      "qty": 1.0,
+      "unit_price": 27282.97,
+      "amount": 27282.97
+    },
+    {
+      "description": "Network switch 24-port gigabit",
+      "qty": 0.5,
+      "unit_price": 15220.8,
+      "amount": 7610.4
+    },
+    {
+      "description": "Software licence, annual seat",
+      "qty": 3.5,
+      "unit_price": 36362.83,
+      "amount": 127269.91
+    }
+  ]
+}

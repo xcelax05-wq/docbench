@@ -1,0 +1,47 @@
+{
+ "vendor": "Vertex Office Goods",
+ "customer": "David Chen",
+ "doc_number": "INV-2026-1077",
+ "date": "2026-06-05",
+ "due_date": "2026-06-19",
+ "currency": "INR",
+ "line_items": [
+  {
+   "description": "Translation, technical documents",
+   "qty": 11,
+   "unit_price": 5074.36,
+   "amount": 55817.96
+  },
+  {
+   "description": "Freight shipping, palletised goods",
+   "qty": 2,
+   "unit_price": 25747.18,
+   "amount": 51494.36
+  },
+  {
+   "description": "Legal review of supplier contract",
+   "qty": 2,
+   "unit_price": 59663.01,
+   "amount": 119326.02
+  },
+  {
+   "description": "Landscaping maintenance, monthly",
+   "qty": 11,
+   "unit_price": 37140.26,
+   "amount": 408542.86
+  },
+  {
+   "description": "Tutoring sessions, mathematics",
+   "qty": 9,
+   "unit_price": 3120.34,
+   "amount": 28083.06
+  }
+ ],
+ "subtotal": 663264.26,
+ "discount": null,
+ "tax_total": 33163.21,
+ "total": 696477.47,
+ "amount_paid": 348238.74,
+ "balance": 348238.73,
+ "doc_id": "db-073"
+}

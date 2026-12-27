@@ -1,0 +1,59 @@
+{
+  "doc_id": "db-051",
+  "vendor": "Acme Supplies Inc",
+  "customer": "Meera Krishnan",
+  "doc_number": "INV-2026-0553",
+  "date": "2026-04-13",
+  "due_date": "2026-04-28",
+  "currency": "EUR",
+  "subtotal": 10954.59,
+  "discount": 2190.92,
+  "tax_total": 613.46,
+  "amount_paid": 0.0,
+  "balance": 9377.13,
+  "total": 9377.13,
+  "line_items": [
+    {
+      "description": "Translation, technical documents",
+      "qty": 0.5,
+      "unit_price": 191.04,
+      "amount": 95.52
+    },
+    {
+      "description": "Replacement laptop batteries",
+      "qty": 0.5,
+      "unit_price": 116.5,
+      "amount": 58.25
+    },
+    {
+      "description": "Network switch 24-port gigabit",
+      "qty": 8.0,
+      "unit_price": 551.62,
+      "amount": 4412.96
+    },
+    {
+      "description": "Freight shipping, palletised goods",
+      "qty": 1.5,
+      "unit_price": 364.26,
+      "amount": 546.39
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 9.0,
+      "unit_price": 274.54,
+      "amount": 2470.86
+    },
+    {
+      "description": "Legal review of supplier contract",
+      "qty": 9.0,
+      "unit_price": 274.54,
+      "amount": 2470.86
+    },
+    {
+      "description": "Cotton fabric rolls, 50m",
+      "qty": 5.0,
+      "unit_price": 179.95,
+      "amount": 899.75
+    }
+  ]
+}

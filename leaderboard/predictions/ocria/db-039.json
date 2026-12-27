@@ -1,0 +1,33 @@
+{
+  "doc_id": "db-039",
+  "vendor": "Northgate Gas Supply",
+  "doc_number": "BILL-2026-0811",
+  "date": "2026-08-11",
+  "due_date": "2026-09-10",
+  "currency": "EUR",
+  "subtotal": 1152.64,
+  "tax_total": 242.05,
+  "amount_paid": 0.0,
+  "balance": 1394.69,
+  "total": 1394.69,
+  "line_items": [
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 243.0,
+      "unit_price": 1.08,
+      "amount": 262.44
+    },
+    {
+      "description": "Gas usage (therms)",
+      "qty": 794.0,
+      "unit_price": 1.12,
+      "amount": 889.28
+    },
+    {
+      "description": "Standing charge, daily",
+      "qty": 1.0,
+      "unit_price": 0.92,
+      "amount": 0.92
+    }
+  ]
+}

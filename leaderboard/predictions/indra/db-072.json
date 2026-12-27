@@ -1,0 +1,45 @@
+{
+  "doc_id": "db-072",
+  "vendor": "Orbitel Broadband",
+  "customer": "Jordan Ellis",
+  "doc_number": "BILL-2026-6963",
+  "date": "2026-08-22",
+  "due_date": "2026-09-05",
+  "currency": "INR",
+  "tax_total": 16165.6,
+  "amount_paid": 73899.88,
+  "balance": 30.0,
+  "total": 3899.88,
+  "line_items": [
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 11.0,
+      "unit_price": 3466.35,
+      "amount": 38129.85
+    },
+    {
+      "description": "Late payment fee",
+      "qty": 9.0,
+      "unit_price": 319.12,
+      "amount": 2872.08
+    },
+    {
+      "description": "Sewerage services charge",
+      "qty": 5.0,
+      "unit_price": 1854.06,
+      "amount": 9270.3
+    },
+    {
+      "description": "Electricity usage (kWh)",
+      "qty": 842.0,
+      "unit_price": 10.49,
+      "amount": 8832.58
+    },
+    {
+      "description": "Credit: returned goods",
+      "qty": 1.0,
+      "unit_price": -1370.53,
+      "amount": -1370.53
+    }
+  ]
+}

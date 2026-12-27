@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 584,
+  "total_tokens": 1977,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 298
+  }
+ },
+ "content": "{\"vendor\":\"SunGrid Solar Utilities\",\"customer\":\"Elena Fischer\",\"doc_number\":\"BILL-2026-9575\",\"date\":\"2026-06-06\",\"due_date\":\"2026-06-13\",\"currency\":\"GBP\",\"line_items\":[{\"description\":\"Gas usage (therms)\",\"qty\":512,\"unit_price\":1.93,\"amount\":988.16},{\"description\":\"Mobile data plan, 50 GB\",\"qty\":2.5,\"unit_price\":40.68,\"amount\":101.70},{\"description\":\"Waste collection, weekly\",\"qty\":8,\"unit_price\":12.91,\"amount\":103.28},{\"description\":\"Waste collection, weekly\",\"qty\":8,\"unit_price\":12.91,\"amount\":103.28},{\"description\":\"Broadband fibre 500 Mbps, monthly\",\"qty\":5,\"unit_price\":71.65,\"amount\":358.25},{\"description\":\"Line rental, monthly\",\"qty\":2,\"unit_price\":28.93,\"amount\":57.86},{\"description\":\"Late payment fee\",\"qty\":5,\"unit_price\":20.40,\"amount\":102.00}],\"subtotal\":1814.53,\"discount\":null,\"tax_total\":90.73,\"total\":1905.26,\"amount_paid\":0.00,\"balance\":1905.26}",
+ "latency_s": 6.05,
+ "attempt": 1
+}

@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 503,
+  "total_tokens": 1896,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 259
+  }
+ },
+ "content": "{\"vendor\":\"Pixelforge Software Inc\",\"customer\":\"Cascade Fitness Clubs\",\"doc_number\":\"INV-2026-5384\",\"date\":\"2026-02-23\",\"due_date\":\"2026-03-09\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Software licence, annual seat\",\"qty\":3.5,\"unit_price\":421.74,\"amount\":1476.09},{\"description\":\"Brand identity design package\",\"qty\":6,\"unit_price\":1404.92,\"amount\":8429.52},{\"description\":\"Cotton fabric rolls, 50m\",\"qty\":11,\"unit_price\":160.28,\"amount\":1763.08},{\"description\":\"Cloud hosting \u2014 monthly plan\",\"qty\":10,\"unit_price\":326.51,\"amount\":3265.10},{\"description\":\"Network switch 24-port gigabit\",\"qty\":11,\"unit_price\":349.22,\"amount\":3841.42}],\"subtotal\":18775.21,\"discount\":null,\"tax_total\":1877.52,\"total\":20652.73,\"amount_paid\":0.00,\"balance\":20652.73}",
+ "latency_s": 5.07,
+ "attempt": 1
+}

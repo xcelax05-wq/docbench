@@ -1,0 +1,17 @@
+{
+ "served_model": "deepseek-v4.1-flash-1214",
+ "usage": {
+  "prompt_tokens": 1402,
+  "completion_tokens": 1716,
+  "total_tokens": 3118,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1481
+  }
+ },
+ "content": "{\"vendor\":\"Clearwave Telecom\",\"customer\":\"Jordan Ellis\",\"doc_number\":\"BILL-2026-2579\",\"date\":\"2026-06-21\",\"due_date\":\"2026-07-05\",\"currency\":\"INR\",\"line_items\":[{\"description\":\"Late payment fee\",\"qty\":11,\"unit_price\":965.84,\"amount\":10624.24},{\"description\":\"Equipment rental \u2014 router\",\"qty\":12,\"unit_price\":272.93,\"amount\":3275.16},{\"description\":\"Waste collection, weekly\",\"qty\":6,\"unit_price\":1863.44,\"amount\":11180.64},{\"description\":\"Water consumption (m\u00b3)\",\"qty\":603,\"unit_price\":179.34,\"amount\":108142.02},{\"description\":\"Electricity usage (kWh)\",\"qty\":609,\"unit_price\":8.77,\"amount\":5340.93}],\"subtotal\":138562.99,\"discount\":20784.45,\"tax_total\":21200.14,\"total\":138988.70,\"amount_paid\":138988.70,\"balance\":0.00}",
+ "latency_s": 35.76,
+ "attempt": 1
+}

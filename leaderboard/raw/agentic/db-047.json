@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 519,
+  "total_tokens": 1912,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 310
+  }
+ },
+ "content": "{\"vendor\":\"Thames Water Utilities\",\"customer\":\"Omar Haddad\",\"doc_number\":\"BILL-2026-2728\",\"date\":\"2026-09-11\",\"due_date\":\"2026-10-11\",\"currency\":\"EUR\",\"line_items\":[{\"description\":\"Solar export credit adjustment\",\"qty\":6,\"unit_price\":46.27,\"amount\":277.62},{\"description\":\"Electricity usage (kWh)\",\"qty\":78,\"unit_price\":0.15,\"amount\":11.70},{\"description\":\"Water consumption (m\u00b3)\",\"qty\":488,\"unit_price\":3.40,\"amount\":1659.20},{\"description\":\"Mobile data plan, 50 GB\",\"qty\":5,\"unit_price\":18.59,\"amount\":92.95}],\"subtotal\":2041.47,\"discount\":-102.07,\"tax_total\":193.94,\"total\":2133.34,\"amount_paid\":0,\"balance\":2133.34}",
+ "latency_s": 5.53,
+ "attempt": 1
+}

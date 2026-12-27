@@ -1,0 +1,52 @@
+{
+  "doc_id": "db-032",
+  "vendor": "Punjab Power Distribution",
+  "customer": "Tom Okafor",
+  "doc_number": "BILL-2026-7338",
+  "date": "2026-06-16",
+  "due_date": "2026-06-23",
+  "currency": "USD",
+  "subtotal": 2117.04,
+  "tax_total": 0.0,
+  "amount_paid": 0.0,
+  "balance": 2117.04,
+  "total": 2117.04,
+  "line_items": [
+    {
+      "description": "Solar export credit adjustment",
+      "qty": 5.0,
+      "unit_price": 49.28,
+      "amount": 246.4
+    },
+    {
+      "description": "Sewerage services charge",
+      "qty": 12.0,
+      "unit_price": 22.55,
+      "amount": 270.6
+    },
+    {
+      "description": "Water consumption (m3 )",
+      "qty": 496.0,
+      "unit_price": 2.9,
+      "amount": 1438.4
+    },
+    {
+      "description": "Mobile data plan, 50 GB",
+      "qty": 2.0,
+      "unit_price": 59.72,
+      "amount": 119.44
+    },
+    {
+      "description": "Equipment rental — router",
+      "qty": 2.5,
+      "unit_price": 9.9,
+      "amount": 24.75
+    },
+    {
+      "description": "Waste collection, weekly",
+      "qty": 0.5,
+      "unit_price": 34.89,
+      "amount": 17.45
+    }
+  ]
+}

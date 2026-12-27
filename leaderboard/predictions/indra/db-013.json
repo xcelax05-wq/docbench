@@ -1,0 +1,63 @@
+{
+  "doc_id": "db-013",
+  "vendor": "BLOOM FLORIST",
+  "doc_number": "RCP-2026-4473",
+  "date": "2026-03-29",
+  "currency": "INR",
+  "subtotal": 2832.08,
+  "tax_total": 792.98,
+  "rounding_adjustment": -0.01,
+  "amount_paid": 3625.05,
+  "balance": 30.0,
+  "total": 3625.05,
+  "line_items": [
+    {
+      "description": "Masala dosa",
+      "qty": 1.5,
+      "unit_price": 120.23,
+      "amount": 180.35
+    },
+    {
+      "description": "Chicken burger meal",
+      "qty": 1.5,
+      "unit_price": 585.33,
+      "amount": 878.0
+    },
+    {
+      "description": "Caesar salad bowl",
+      "qty": 0.5,
+      "unit_price": 401.96,
+      "amount": 200.98
+    },
+    {
+      "description": "Masala dosa",
+      "qty": 1.5,
+      "unit_price": 120.23,
+      "amount": 180.35
+    },
+    {
+      "description": "Bouquet, seasonal flowers",
+      "qty": 0.75,
+      "unit_price": 31.0,
+      "amount": 23.25
+    },
+    {
+      "description": "Masala chai",
+      "qty": 3.0,
+      "unit_price": 71.24,
+      "amount": 213.72
+    },
+    {
+      "description": "Ballpoint pens, pack of 4",
+      "qty": 3.0,
+      "unit_price": 184.67,
+      "amount": 554.01
+    },
+    {
+      "description": "Sourdough loaf",
+      "qty": 2.0,
+      "unit_price": 300.71,
+      "amount": 601.42
+    }
+  ]
+}

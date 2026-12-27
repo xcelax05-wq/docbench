@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1171,
+  "completion_tokens": 629,
+  "total_tokens": 1800,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 378
+  }
+ },
+ "content": "{\"vendor\":\"AUTOCARE GARAGE\",\"customer\":\"Priya Nair\",\"doc_number\":\"RCP-2026-6916\",\"date\":\"2026-04-25\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Bouquet, seasonal flowers\",\"qty\":1,\"unit_price\":41.15,\"amount\":41.15},{\"description\":\"Chicken burger meal\",\"qty\":1,\"unit_price\":10.84,\"amount\":10.84},{\"description\":\"Croissant, butter\",\"qty\":1.5,\"unit_price\":2.52,\"amount\":3.78},{\"description\":\"Brake pad replacement\",\"qty\":3,\"unit_price\":207.82,\"amount\":623.46},{\"description\":\"Paneer tikka starter\",\"qty\":1,\"unit_price\":7.35,\"amount\":7.35},{\"description\":\"Paracetamol 500mg x24\",\"qty\":4,\"unit_price\":2.77,\"amount\":11.08}],\"subtotal\":697.66,\"discount\":null,\"tax_total\":34.88,\"total\":732.54,\"amount_paid\":732.54,\"balance\":0}",
+ "latency_s": 6.33,
+ "attempt": 1
+}

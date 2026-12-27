@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1192,
+  "completion_tokens": 802,
+  "total_tokens": 1994,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 523
+  }
+ },
+ "content": "{\"vendor\":\"CITY BOOKS & STATIONERY\",\"customer\":null,\"doc_number\":\"RCP-2026-9610\",\"date\":\"2026-05-19\",\"due_date\":null,\"currency\":\"INR\",\"line_items\":[{\"description\":\"Mineral water 500ml\",\"qty\":1.5,\"unit_price\":168.41,\"amount\":252.62},{\"description\":\"Flat white coffee\",\"qty\":2.5,\"unit_price\":179.54,\"amount\":448.85},{\"description\":\"Caesar salad bowl\",\"qty\":1,\"unit_price\":763.11,\"amount\":763.11},{\"description\":\"Masala dosa\",\"qty\":2,\"unit_price\":220.22,\"amount\":440.44},{\"description\":\"Masala chai\",\"qty\":3,\"unit_price\":74.87,\"amount\":224.61},{\"description\":\"Taxi fare, airport run\",\"qty\":2.5,\"unit_price\":18.07,\"amount\":45.18},{\"description\":\"Sourdough loaf\",\"qty\":3,\"unit_price\":377.41,\"amount\":1132.23}],\"subtotal\":3307.04,\"discount\":null,\"tax_total\":165.35,\"total\":3472.39,\"amount_paid\":3472.39,\"balance\":0}",
+ "latency_s": 7.62,
+ "attempt": 1
+}

@@ -1,0 +1,44 @@
+{
+  "doc_id": "db-079",
+  "vendor": "SAKURA SUSHI BAR",
+  "doc_number": "RCP-2026-2301",
+  "date": "2026-07-08",
+  "currency": "USD",
+  "subtotal": 71.16,
+  "tax_total": 5.34,
+  "amount_paid": 76.5,
+  "balance": 0.0,
+  "total": 76.5,
+  "line_items": [
+    {
+      "description": "Ballpoint pens, pack of 4",
+      "qty": 3.0,
+      "unit_price": 6.23,
+      "amount": 18.69
+    },
+    {
+      "description": "Croissant, butter",
+      "qty": 4.0,
+      "unit_price": 3.3,
+      "amount": 13.2
+    },
+    {
+      "description": "Paracetamol 500mg x24",
+      "qty": 1.0,
+      "unit_price": 4.11,
+      "amount": 4.11
+    },
+    {
+      "description": "Sourdough loaf",
+      "qty": 3.5,
+      "unit_price": 6.26,
+      "amount": 21.91
+    },
+    {
+      "description": "Masala dosa",
+      "qty": 2.5,
+      "unit_price": 5.3,
+      "amount": 13.25
+    }
+  ]
+}

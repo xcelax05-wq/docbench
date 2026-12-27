@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 360,
+  "total_tokens": 1753,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 172
+  }
+ },
+ "content": "{\"vendor\":\"M\u00fcller Bau GmbH\",\"customer\":\"Fischer Immobilien GmbH\",\"doc_number\":\"INV-2026-6020\",\"date\":\"2026-02-13\",\"due_date\":\"2026-02-28\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Network switch 24-port gigabit\",\"qty\":5,\"unit_price\":471.24,\"amount\":2356.20},{\"description\":\"Replacement laptop batteries\",\"qty\":6,\"unit_price\":57.48,\"amount\":344.88},{\"description\":\"Printer paper A4, box of 5 reams\",\"qty\":11,\"unit_price\":26.75,\"amount\":294.25}],\"subtotal\":2995.33,\"discount\":null,\"tax_total\":0.00,\"total\":2995.33,\"amount_paid\":748.83,\"balance\":2246.50}",
+ "latency_s": 5.89,
+ "attempt": 1
+}

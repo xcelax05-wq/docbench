@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1374,
+  "completion_tokens": 713,
+  "total_tokens": 2087,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 414
+  }
+ },
+ "content": "{\"vendor\":\"Sharma Traders\",\"customer\":\"Tom Okafor\",\"doc_number\":\"INV-2026-3932\",\"date\":\"2026-06-20\",\"due_date\":\"2026-07-04\",\"currency\":\"GBP\",\"line_items\":[{\"description\":\"Landscaping maintenance, monthly\",\"qty\":4,\"unit_price\":485.00,\"amount\":1940.00},{\"description\":\"Replacement laptop batteries\",\"qty\":1.5,\"unit_price\":149.88,\"amount\":224.82},{\"description\":\"Office chairs, ergonomic mesh\",\"qty\":9,\"unit_price\":282.95,\"amount\":2546.55},{\"description\":\"Legal review of supplier contract\",\"qty\":2,\"unit_price\":887.40,\"amount\":1774.80},{\"description\":\"Replacement laptop batteries\",\"qty\":1.5,\"unit_price\":149.88,\"amount\":224.82},{\"description\":\"Brand identity design package\",\"qty\":0.75,\"unit_price\":683.62,\"amount\":512.72},{\"description\":\"Web design and development (hourly)\",\"qty\":12,\"unit_price\":157.88,\"amount\":1894.56}],\"subtotal\":9118.27,\"discount\":-1367.74,\"tax_total\":1550.11,\"total\":9300.64,\"amount_paid\":0.00,\"balance\":9300.64}",
+ "latency_s": 8.16,
+ "attempt": 1
+}

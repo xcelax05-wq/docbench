@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 639,
+  "total_tokens": 2032,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 376
+  }
+ },
+ "content": "{\"vendor\":\"Punjab Power Distribution\",\"customer\":\"Tom Okafor\",\"doc_number\":\"BILL-2026-7338\",\"date\":\"2026-06-16\",\"due_date\":\"2026-06-23\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Solar export credit adjustment\",\"qty\":5,\"unit_price\":49.28,\"amount\":246.40},{\"description\":\"Sewerage services charge\",\"qty\":12,\"unit_price\":22.55,\"amount\":270.60},{\"description\":\"Water consumption (m\u00b3)\",\"qty\":496,\"unit_price\":2.90,\"amount\":1438.40},{\"description\":\"Mobile data plan, 50 GB\",\"qty\":2,\"unit_price\":59.72,\"amount\":119.44},{\"description\":\"Equipment rental \u2014 router\",\"qty\":2.5,\"unit_price\":9.90,\"amount\":24.75},{\"description\":\"Waste collection, weekly\",\"qty\":0.5,\"unit_price\":34.89,\"amount\":17.45}],\"subtotal\":2117.04,\"discount\":null,\"tax_total\":0.00,\"total\":2117.04,\"amount_paid\":0.00,\"balance\":2117.04}",
+ "latency_s": 10.24,
+ "attempt": 1
+}

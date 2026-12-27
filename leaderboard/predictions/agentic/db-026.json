@@ -1,0 +1,41 @@
+{
+ "vendor": "Thames Print Services",
+ "customer": "Mehta & Sons Exports",
+ "doc_number": "INV-2026-1048",
+ "date": "2026-10-17",
+ "due_date": "2026-10-31",
+ "currency": "USD",
+ "line_items": [
+  {
+   "description": "Network switch 24-port gigabit",
+   "qty": 5,
+   "unit_price": 402.14,
+   "amount": 2010.7
+  },
+  {
+   "description": "Cloud hosting \u2014 monthly plan",
+   "qty": 12,
+   "unit_price": 498.65,
+   "amount": 5983.8
+  },
+  {
+   "description": "Cotton fabric rolls, 50m",
+   "qty": 7,
+   "unit_price": 145.3,
+   "amount": 1017.1
+  },
+  {
+   "description": "Replacement laptop batteries",
+   "qty": 0.5,
+   "unit_price": 134.17,
+   "amount": 67.09
+  }
+ ],
+ "subtotal": 9078.69,
+ "discount": -1815.74,
+ "tax_total": 726.3,
+ "total": 7989.25,
+ "amount_paid": 7989.25,
+ "balance": 0.0,
+ "doc_id": "db-026"
+}

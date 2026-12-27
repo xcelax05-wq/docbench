@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1171,
+  "completion_tokens": 577,
+  "total_tokens": 1748,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 330
+  }
+ },
+ "content": "{\"vendor\":\"CHAI POINT KIOSK\",\"customer\":null,\"doc_number\":\"RCP-2026-1911\",\"date\":\"2026-10-12\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Masala dosa\",\"qty\":1.5,\"unit_price\":4.03,\"amount\":6.05},{\"description\":\"Filter coffee\",\"qty\":4,\"unit_price\":63.81,\"amount\":255.24},{\"description\":\"Flat white coffee\",\"qty\":1,\"unit_price\":5.28,\"amount\":5.28},{\"description\":\"Notebook A5 ruled\",\"qty\":4,\"unit_price\":11.21,\"amount\":44.84},{\"description\":\"Ballpoint pens, pack of 4\",\"qty\":0.75,\"unit_price\":4.96,\"amount\":3.72},{\"description\":\"Mineral water 500ml\",\"qty\":3,\"unit_price\":3.24,\"amount\":9.72}],\"subtotal\":324.85,\"discount\":null,\"tax_total\":32.49,\"total\":362.34,\"amount_paid\":362.34,\"balance\":0}",
+ "latency_s": 5.96,
+ "attempt": 1
+}

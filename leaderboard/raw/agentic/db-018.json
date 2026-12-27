@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 429,
+  "total_tokens": 1822,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 248
+  }
+ },
+ "content": "{\"vendor\":\"Acme Supplies Inc\",\"customer\":\"Sarah Lindqvist\",\"doc_number\":\"INV-2026-9433\",\"date\":\"2026-07-07\",\"due_date\":\"2026-08-06\",\"currency\":\"EUR\",\"line_items\":[{\"description\":\"Translation, technical documents\",\"qty\":0.75,\"unit_price\":166.80,\"amount\":125.10},{\"description\":\"Cloud hosting \u2014 monthly plan\",\"qty\":7,\"unit_price\":203.94,\"amount\":1427.58},{\"description\":\"Legal review of supplier contract\",\"qty\":0.5,\"unit_price\":1661.37,\"amount\":830.69}],\"subtotal\":2383.37,\"discount\":null,\"tax_total\":452.84,\"total\":2836.21,\"amount_paid\":709.05,\"balance\":2127.16}",
+ "latency_s": 5.97,
+ "attempt": 1
+}

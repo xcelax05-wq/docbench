@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1129,
+  "completion_tokens": 678,
+  "total_tokens": 1807,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 459
+  }
+ },
+ "content": "{\"vendor\":\"THAMES PRINTING SERVICES\",\"customer\":\"Lucas Meyer\",\"doc_number\":\"RCP-2026-7368\",\"date\":\"2026-06-09\",\"due_date\":null,\"currency\":\"USD\",\"line_items\":[{\"description\":\"Paracetamol 500mg x24\",\"qty\":3,\"unit_price\":8.10,\"amount\":24.30},{\"description\":\"Masala chai\",\"qty\":3,\"unit_price\":35.58,\"amount\":106.74},{\"description\":\"Flat white coffee\",\"qty\":4,\"unit_price\":4.63,\"amount\":18.52},{\"description\":\"Masala dosa\",\"qty\":1,\"unit_price\":3.01,\"amount\":3.01},{\"description\":\"Caesar salad bowl\",\"qty\":4,\"unit_price\":14.58,\"amount\":58.32}],\"subtotal\":210.89,\"discount\":null,\"tax_total\":21.09,\"total\":231.98,\"amount_paid\":231.98,\"balance\":0.00}",
+ "latency_s": 6.12,
+ "attempt": 1
+}

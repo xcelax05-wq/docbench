@@ -1,0 +1,41 @@
+{
+ "vendor": "BAKERY SONNENSCHEIN",
+ "customer": "David Chen",
+ "doc_number": "RCP-2026-3955",
+ "date": "2026-09-17",
+ "due_date": null,
+ "currency": "INR",
+ "line_items": [
+  {
+   "description": "Notebook A5 ruled",
+   "qty": 3,
+   "unit_price": 503.61,
+   "amount": 1510.83
+  },
+  {
+   "description": "Masala chai",
+   "qty": 1,
+   "unit_price": 48.38,
+   "amount": 48.38
+  },
+  {
+   "description": "Ballpoint pens, pack of 4",
+   "qty": 2,
+   "unit_price": 151.37,
+   "amount": 302.74
+  },
+  {
+   "description": "Credit: service outage refund",
+   "qty": 1,
+   "unit_price": -32.6,
+   "amount": -32.6
+  }
+ ],
+ "subtotal": 1829.35,
+ "discount": null,
+ "tax_total": 91.47,
+ "total": 1920.82,
+ "amount_paid": 1920.82,
+ "balance": 0.0,
+ "doc_id": "db-099"
+}

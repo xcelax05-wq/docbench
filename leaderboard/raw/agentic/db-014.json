@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1129,
+  "completion_tokens": 619,
+  "total_tokens": 1748,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 401
+  }
+ },
+ "content": "{\"vendor\":\"PHARMAPLUS CHEMIST\",\"customer\":\"David Chen\",\"doc_number\":\"RCP-2026-0880\",\"date\":\"2026-12-09\",\"due_date\":null,\"currency\":\"EUR\",\"line_items\":[{\"description\":\"Brake pad replacement\",\"qty\":1,\"unit_price\":163.98,\"amount\":163.98},{\"description\":\"USB-C cable 1m\",\"qty\":2,\"unit_price\":13.87,\"amount\":27.74},{\"description\":\"Filter coffee\",\"qty\":3,\"unit_price\":52.91,\"amount\":158.73},{\"description\":\"Notebook A5 ruled\",\"qty\":3.5,\"unit_price\":7.13,\"amount\":24.96},{\"description\":\"Masala dosa\",\"qty\":4,\"unit_price\":2.88,\"amount\":11.52}],\"subtotal\":386.93,\"discount\":null,\"tax_total\":77.39,\"total\":464.32,\"amount_paid\":464.32,\"balance\":0}",
+ "latency_s": 7.29,
+ "attempt": 1
+}

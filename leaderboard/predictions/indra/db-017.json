@@ -1,0 +1,33 @@
+{
+  "doc_id": "db-017",
+  "vendor": "DAKERY SONNENSCHETH",
+  "currency": "EUR",
+  "subtotal": 41.78,
+  "tax_total": 459.6,
+  "line_items": [
+    {
+      "description": "Chicken burger meat 3 . 11.37",
+      "qty": 1.0,
+      "unit_price": 12.08,
+      "amount": 12.08
+    },
+    {
+      "description": "soch platter, 12 places",
+      "qty": 1.0,
+      "unit_price": 20.28,
+      "amount": 20.28
+    },
+    {
+      "description": "sourdough Loaf paracetant 500mg 224.",
+      "qty": 2.5,
+      "unit_price": 8.11,
+      "amount": 3.76
+    },
+    {
+      "description": "Masala chas",
+      "qty": 0.5,
+      "unit_price": 69.5,
+      "amount": 417.82
+    }
+  ]
+}

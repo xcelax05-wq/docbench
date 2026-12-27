@@ -1,0 +1,32 @@
+{
+  "doc_id": "db-053",
+  "vendor": "SPICE ROUTE RESTAURANT",
+  "doc_number": "RCP-2026-8599",
+  "date": "2026-02-04",
+  "currency": "USD",
+  "subtotal": 83.11,
+  "tax_total": 6.86,
+  "amount_paid": 89.97,
+  "balance": 0.0,
+  "total": 89.97,
+  "line_items": [
+    {
+      "description": "Notebook A5 ruled",
+      "qty": 2.0,
+      "unit_price": 6.23,
+      "amount": 12.46
+    },
+    {
+      "description": "Paracetamol 500mg x24",
+      "qty": 3.0,
+      "unit_price": 5.33,
+      "amount": 15.99
+    },
+    {
+      "description": "Sushi platter, 12 pieces",
+      "qty": 2.0,
+      "unit_price": 27.33,
+      "amount": 54.66
+    }
+  ]
+}

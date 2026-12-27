@@ -1,0 +1,17 @@
+{
+ "served_model": "openrelay/deepseek-v4.1-flash",
+ "usage": {
+  "prompt_tokens": 1393,
+  "completion_tokens": 447,
+  "total_tokens": 1840,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 239
+  }
+ },
+ "content": "{\"vendor\":\"Orbitel Broadband\",\"customer\":\"Bluefin Accounting\",\"doc_number\":\"BILL-2026-7263\",\"date\":\"2026-10-31\",\"due_date\":\"2026-11-14\",\"currency\":\"USD\",\"line_items\":[{\"description\":\"Waste collection, weekly\",\"qty\":0.5,\"unit_price\":14.50,\"amount\":7.25},{\"description\":\"Sewerage services charge\",\"qty\":9,\"unit_price\":17.22,\"amount\":154.98},{\"description\":\"Broadband fibre 500 Mbps, monthly\",\"qty\":10,\"unit_price\":56.44,\"amount\":564.40},{\"description\":\"Line rental, monthly\",\"qty\":8,\"unit_price\":36.99,\"amount\":295.92}],\"subtotal\":1022.55,\"discount\":null,\"tax_total\":0.00,\"total\":1022.55,\"amount_paid\":0.00,\"balance\":1022.55}",
+ "latency_s": 5.49,
+ "attempt": 1
+}

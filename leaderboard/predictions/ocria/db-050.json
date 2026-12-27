@@ -1,0 +1,32 @@
+{
+  "doc_id": "db-050",
+  "vendor": "BAKERY SONNENSCHEIN",
+  "doc_number": "RCP-2026-3753",
+  "date": "2026-11-08",
+  "currency": "USD",
+  "subtotal": 351.22,
+  "tax_total": 17.56,
+  "amount_paid": 368.78,
+  "balance": 0.0,
+  "total": 368.78,
+  "line_items": [
+    {
+      "description": "Croissant, butter",
+      "qty": 1.0,
+      "unit_price": 4.35,
+      "amount": 4.35
+    },
+    {
+      "description": "Room night, double",
+      "qty": 0.75,
+      "unit_price": 218.17,
+      "amount": 163.63
+    },
+    {
+      "description": "Masala chai",
+      "qty": 3.0,
+      "unit_price": 61.08,
+      "amount": 183.24
+    }
+  ]
+}

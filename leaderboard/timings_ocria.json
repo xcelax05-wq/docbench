@@ -1,0 +1,810 @@
+[
+  {
+    "doc_id": "db-001",
+    "page": 0,
+    "seconds": 2.7624,
+    "status": "ok",
+    "error": null,
+    "warmup": true
+  },
+  {
+    "doc_id": "db-001",
+    "page": 0,
+    "seconds": 1.2135,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-002",
+    "page": 0,
+    "seconds": 1.2297,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-003",
+    "page": 0,
+    "seconds": 1.2429,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-004",
+    "page": 0,
+    "seconds": 1.3429,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-005",
+    "page": 0,
+    "seconds": 0.9357,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-006",
+    "page": 0,
+    "seconds": 0.7707,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-007",
+    "page": 0,
+    "seconds": 0.937,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-008",
+    "page": 0,
+    "seconds": 1.0663,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-009",
+    "page": 0,
+    "seconds": 0.7839,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-010",
+    "page": 0,
+    "seconds": 0.9795,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-011",
+    "page": 0,
+    "seconds": 1.2006,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-012",
+    "page": 0,
+    "seconds": 0.9102,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-013",
+    "page": 0,
+    "seconds": 0.9038,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-014",
+    "page": 0,
+    "seconds": 0.8863,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-015",
+    "page": 0,
+    "seconds": 0.9006,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-016",
+    "page": 0,
+    "seconds": 0.7833,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-017",
+    "page": 0,
+    "seconds": 0.9707,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-018",
+    "page": 0,
+    "seconds": 0.918,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-019",
+    "page": 0,
+    "seconds": 0.8654,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-020",
+    "page": 0,
+    "seconds": 0.9422,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-021",
+    "page": 0,
+    "seconds": 1.2539,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-022",
+    "page": 0,
+    "seconds": 1.2814,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-023",
+    "page": 0,
+    "seconds": 1.1222,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-024",
+    "page": 0,
+    "seconds": 1.1198,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-025",
+    "page": 0,
+    "seconds": 0.769,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-026",
+    "page": 0,
+    "seconds": 0.995,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-027",
+    "page": 0,
+    "seconds": 0.9397,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-028",
+    "page": 0,
+    "seconds": 1.16,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-029",
+    "page": 0,
+    "seconds": 0.9084,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-030",
+    "page": 0,
+    "seconds": 1.1556,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-031",
+    "page": 0,
+    "seconds": 0.9155,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-032",
+    "page": 0,
+    "seconds": 0.9901,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-033",
+    "page": 0,
+    "seconds": 0.9305,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-034",
+    "page": 0,
+    "seconds": 1.4017,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-035",
+    "page": 0,
+    "seconds": 0.9318,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-036",
+    "page": 0,
+    "seconds": 0.7373,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-037",
+    "page": 0,
+    "seconds": 0.8476,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-038",
+    "page": 0,
+    "seconds": 1.0563,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-039",
+    "page": 0,
+    "seconds": 0.8222,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-040",
+    "page": 0,
+    "seconds": 0.9379,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-041",
+    "page": 0,
+    "seconds": 0.7602,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-042",
+    "page": 0,
+    "seconds": 0.9543,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-043",
+    "page": 0,
+    "seconds": 0.9427,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-044",
+    "page": 0,
+    "seconds": 0.8993,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-045",
+    "page": 0,
+    "seconds": 1.0561,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-046",
+    "page": 0,
+    "seconds": 1.0333,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-047",
+    "page": 0,
+    "seconds": 0.8896,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-048",
+    "page": 0,
+    "seconds": 0.8995,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-049",
+    "page": 0,
+    "seconds": 0.9839,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-050",
+    "page": 0,
+    "seconds": 0.8005,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-051",
+    "page": 0,
+    "seconds": 1.1844,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-052",
+    "page": 0,
+    "seconds": 1.093,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-053",
+    "page": 0,
+    "seconds": 0.7595,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-054",
+    "page": 0,
+    "seconds": 1.1258,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-055",
+    "page": 0,
+    "seconds": 0.9176,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-056",
+    "page": 0,
+    "seconds": 1.1137,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-057",
+    "page": 0,
+    "seconds": 0.832,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-058",
+    "page": 0,
+    "seconds": 1.0984,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-059",
+    "page": 0,
+    "seconds": 1.0489,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-060",
+    "page": 0,
+    "seconds": 1.1513,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-061",
+    "page": 0,
+    "seconds": 1.3361,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-062",
+    "page": 0,
+    "seconds": 0.924,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-063",
+    "page": 0,
+    "seconds": 0.9692,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-064",
+    "page": 0,
+    "seconds": 1.2085,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-065",
+    "page": 0,
+    "seconds": 1.0967,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-066",
+    "page": 0,
+    "seconds": 1.0705,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-067",
+    "page": 0,
+    "seconds": 1.2256,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-068",
+    "page": 0,
+    "seconds": 0.829,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-069",
+    "page": 0,
+    "seconds": 0.8687,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-070",
+    "page": 0,
+    "seconds": 0.9525,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-071",
+    "page": 0,
+    "seconds": 1.0215,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-072",
+    "page": 0,
+    "seconds": 0.9757,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-073",
+    "page": 0,
+    "seconds": 1.2201,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-074",
+    "page": 0,
+    "seconds": 0.849,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-075",
+    "page": 0,
+    "seconds": 0.79,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-076",
+    "page": 0,
+    "seconds": 0.7923,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-077",
+    "page": 0,
+    "seconds": 1.1162,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-078",
+    "page": 0,
+    "seconds": 0.765,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-079",
+    "page": 0,
+    "seconds": 0.8669,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-080",
+    "page": 0,
+    "seconds": 0.871,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-081",
+    "page": 0,
+    "seconds": 0.82,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-082",
+    "page": 0,
+    "seconds": 1.3027,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-083",
+    "page": 0,
+    "seconds": 0.8141,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-084",
+    "page": 0,
+    "seconds": 1.131,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-085",
+    "page": 0,
+    "seconds": 1.1134,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-086",
+    "page": 0,
+    "seconds": 1.0184,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-087",
+    "page": 0,
+    "seconds": 0.99,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-088",
+    "page": 0,
+    "seconds": 0.8338,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-089",
+    "page": 0,
+    "seconds": 1.1385,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-090",
+    "page": 0,
+    "seconds": 0.7552,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-091",
+    "page": 0,
+    "seconds": 1.0876,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-092",
+    "page": 0,
+    "seconds": 1.0568,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-093",
+    "page": 0,
+    "seconds": 0.9002,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-094",
+    "page": 0,
+    "seconds": 0.7704,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-095",
+    "page": 0,
+    "seconds": 0.963,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-096",
+    "page": 0,
+    "seconds": 1.0827,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-097",
+    "page": 0,
+    "seconds": 0.9831,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-098",
+    "page": 0,
+    "seconds": 0.9669,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-099",
+    "page": 0,
+    "seconds": 1.5061,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  },
+  {
+    "doc_id": "db-100",
+    "page": 0,
+    "seconds": 1.1073,
+    "status": "ok",
+    "error": null,
+    "warmup": false
+  }
+]

@@ -1,0 +1,41 @@
+{
+ "vendor": "Municipal Waste Services",
+ "customer": "Claire Dubois",
+ "doc_number": "BILL-2026-9954",
+ "date": "2026-02-18",
+ "due_date": "2026-03-20",
+ "currency": "USD",
+ "line_items": [
+  {
+   "description": "Line rental, monthly",
+   "qty": 3,
+   "unit_price": 27.2,
+   "amount": 81.6
+  },
+  {
+   "description": "Late payment fee",
+   "qty": 1,
+   "unit_price": 22.79,
+   "amount": 22.79
+  },
+  {
+   "description": "Electricity usage (kWh)",
+   "qty": 583,
+   "unit_price": 0.16,
+   "amount": 93.28
+  },
+  {
+   "description": "Standing charge, daily",
+   "qty": 5,
+   "unit_price": 1.1,
+   "amount": 5.5
+  }
+ ],
+ "subtotal": 203.17,
+ "discount": null,
+ "tax_total": 15.24,
+ "total": 218.41,
+ "amount_paid": 0.0,
+ "balance": 218.41,
+ "doc_id": "db-037"
+}
